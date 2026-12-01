@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Your Own Results Get You — Weeks 13 &amp; 14</title>
+<meta name="description" content="The sixteen ways each team's last two weeks can go, with exact seed odds for each.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="What Your Own Results Get You">
+<meta property="og:description" content="Every way your own last two weeks can go, and exactly what each one gets you.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --paper:#FAF8F5; --surface:#FFFFFF; --ink:#16201F; --muted:#5E6D68;
+    --line:#E2E0D9; --rule:#CFCDC4; --accent:#1F6F63;
+    --s1:#8C6F1E; --s2:#1F6F63; --s3:#3F6392; --sin:#3E7A4E; --sout:#A8502F;
+    --shadow:0 1px 2px rgba(22,32,31,.05), 0 8px 24px rgba(22,32,31,.05);
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --paper:#0F1413; --surface:#171E1C; --ink:#E8EDEA; --muted:#93A39E;
+      --line:#242E2B; --rule:#2F3B37; --accent:#5BC4AE;
+      --s1:#D4B158; --s2:#5BC4AE; --s3:#86A6D8; --sin:#74BC84; --sout:#DB8F68;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3); }
+  }
+  :root[data-theme="dark"]{ --paper:#0F1413; --surface:#171E1C; --ink:#E8EDEA;
+    --muted:#93A39E; --line:#242E2B; --rule:#2F3B37; --accent:#5BC4AE;
+    --s1:#D4B158; --s2:#5BC4AE; --s3:#86A6D8; --sin:#74BC84; --sout:#DB8F68;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3); }
+  :root[data-theme="light"]{ --paper:#FAF8F5; --surface:#FFFFFF; --ink:#16201F;
+    --muted:#5E6D68; --line:#E2E0D9; --rule:#CFCDC4; --accent:#1F6F63;
+    --s1:#8C6F1E; --s2:#1F6F63; --s3:#3F6392; --sin:#3E7A4E; --sout:#A8502F;
+    --shadow:0 1px 2px rgba(22,32,31,.05), 0 8px 24px rgba(22,32,31,.05); }
+
+  *{box-sizing:border-box;}
+  body{margin:0; background:var(--paper); color:var(--ink);
+       font:16px/1.55 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+       -webkit-text-size-adjust:100%; max-width:100%; overflow-x:hidden;}
+  .wrap{max-width:1120px; margin:0 auto; padding:34px 18px 72px;
+        display:flex; flex-direction:column; gap:30px;}
+  h1{font:600 clamp(26px,4.4vw,40px)/1.1 "Iowan Old Style",Palatino,"Palatino Linotype",
+     Georgia,serif; letter-spacing:-.012em; margin:0; text-wrap:balance;}
+  h2{font:600 clamp(18px,2.4vw,23px)/1.2 "Iowan Old Style",Palatino,Georgia,serif;
+     margin:0; letter-spacing:-.005em;}
+  p{margin:0;}
+  .eyebrow{font:600 11px/1 ui-sans-serif,system-ui; letter-spacing:.11em;
+           text-transform:uppercase; color:var(--accent);}
+  .lede{color:var(--muted); font-size:15.5px; max-width:66ch;}
+  header{display:flex; flex-direction:column; gap:11px;}
+
+  .picker{display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:4px;}
+  .picker label{font:600 11px/1 ui-sans-serif; letter-spacing:.09em;
+                text-transform:uppercase; color:var(--muted);}
+  .picker select{font:inherit; font-size:15.5px; padding:9px 12px; border-radius:9px;
+                 border:1px solid var(--rule); background:var(--surface);
+                 color:var(--ink); max-width:100%;}
+  .picker select:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
+
+  .sum{display:flex; flex-wrap:wrap; gap:8px;}
+  .chip{display:flex; flex-direction:column; gap:1px; padding:9px 13px;
+        border:1px solid var(--line); border-radius:10px; background:var(--surface);
+        min-width:104px;}
+  .chip i{font-style:normal; font:600 10.5px/1 ui-sans-serif; letter-spacing:.07em;
+          text-transform:uppercase; color:var(--muted);}
+  .chip b{font:600 19px/1.1 ui-monospace,Menlo,monospace;
+          font-variant-numeric:tabular-nums;}
+
+  .matrix{display:grid; grid-template-columns:auto repeat(4,1fr); gap:7px;}
+  .hd{font:600 10.5px/1.25 ui-sans-serif; letter-spacing:.06em; text-transform:uppercase;
+      color:var(--muted); align-self:end; padding:0 2px 3px;}
+  .hd.row{align-self:center; text-align:right; padding-right:8px; max-width:112px;}
+  .cell{background:var(--surface); border:1px solid var(--line); border-radius:10px;
+        padding:9px 10px 10px; display:flex; flex-direction:column; gap:6px;
+        box-shadow:var(--shadow);}
+  .cell.best{border-color:var(--accent);}
+  .cell .top{display:flex; align-items:baseline; justify-content:space-between; gap:6px;}
+  .cell .lead{font:600 13.5px/1.2 ui-sans-serif;}
+  .cell .odd{font:600 13px/1 ui-monospace,Menlo,monospace;
+             font-variant-numeric:tabular-nums; color:var(--muted);}
+  .bar{display:flex; height:9px; border-radius:5px; overflow:hidden; background:var(--line);}
+  .bar span{display:block;}
+  .brk{display:flex; flex-wrap:wrap; gap:2px 9px; font:11.5px/1.35 ui-monospace,Menlo,monospace;
+       font-variant-numeric:tabular-nums; color:var(--muted);}
+  .brk em{font-style:normal; color:var(--ink);}
+
+  .legend{display:flex; flex-wrap:wrap; gap:6px 16px; align-items:center;
+          font-size:12.5px; color:var(--muted);}
+  .legend b{display:inline-flex; align-items:center; gap:5px; font-weight:500;}
+  .sw{width:11px; height:11px; border-radius:3px; display:inline-block;}
+
+  .panel{background:var(--surface); border:1px solid var(--line); border-radius:13px;
+         padding:16px 18px; box-shadow:var(--shadow);
+         display:flex; flex-direction:column; gap:9px;}
+  .note{font-size:14px; color:var(--muted);}
+  .note b{color:var(--ink);}
+  footer{border-top:1px solid var(--rule); padding-top:16px; font-size:13.5px;
+         color:var(--muted); display:flex; flex-direction:column; gap:8px;}
+
+  @media (max-width:860px){
+    .matrix{grid-template-columns:1fr; gap:9px;}
+    .hd{display:none;}
+    .cell .when{font:600 11px/1 ui-sans-serif; letter-spacing:.05em;
+                text-transform:uppercase; color:var(--accent);}
+  }
+  @media (min-width:861px){ .cell .when{display:none;} }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">Weeks 13 and 14 · the part you control</span>
+  <p style="font-size:13.5px;margin:0"><a href="../" style="color:var(--accent)">&larr; back to the full playoff picture</a></p>
+  <h1>What your own results get you</h1>
+  <p class="lede">Four things can happen to you in a week: you win or lose your matchup,
+  and you finish above or below the league median. Both count the same. That is sixteen
+  combinations across the last two weeks, and every one of them is below — with the exact
+  chance of each seed, counted across all 81,432,576 ways the season can still finish.</p>
+  <div class="picker">
+    <label for="sel">Team</label>
+    <select id="sel"></select>
+  </div>
+</header>
+
+<section style="display:flex;flex-direction:column;gap:13px">
+  <div class="sum" id="sum"></div>
+  <div class="legend" id="leg"></div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:13px">
+  <h2>The sixteen cells</h2>
+  <p class="note" id="axes"></p>
+  <div class="matrix" id="grid"></div>
+</section>
+
+<section class="panel">
+  <h2>How to read it</h2>
+  <p class="note">Each cell is one way your own two weeks can go. The bar splits that
+  cell by where you finish, and the percentages are conditional — they assume that cell
+  happened, then count every way the other eleven teams can finish around you.</p>
+  <p class="note" id="insight"></p>
+</section>
+
+<footer>
+  <p><b>Seeds 4, 5 and 6 are collapsed.</b> They all mean the same thing: you are in the
+  playoffs with no bye and no choice of opponent. Seeds 1 and 2 get a bye; seed 3 picks
+  its week-15 opponent.</p>
+  <p>Assumes no tied matchups and no tied medians. With two weeks left there are 81,432,576
+  schedule-legal finishes, so none of this is simulated — every number is counted. Outcomes
+  are weighted by how many of the 12! weekly orderings produce them, which is why a cell's
+  share of futures is not simply one sixteenth.</p>
+</footer>
+
+</div>
+
+<script>
+const D={"weeks":[13,14],"teams":{"Rock You Like a Burrowcane":{"rec":"20-4","cells":[{"w13":0,"w14":0,"p":[0.13615581036336102,0.46852932349410353,0.3346930684038321,0.060621797738703326,0.0],"share":0.14927685950413222},{"w13":0,"w14":1,"p":[0.600578981592637,0.3619139322395625,0.037507086167800456,0.0,0.0],"share":0.04390495867768595},{"w13":0,"w14":2,"p":[0.5207003634787248,0.4187299919967987,0.060569644524476454,0.0,0.0],"share":0.04390495867768595},{"w13":0,"w14":3,"p":[0.8502499038831218,0.14975009611687812,0.0,0.0,0.0],"share":0.14927685950413222},{"w13":1,"w14":0,"p":[0.600578981592637,0.3619139322395625,0.037507086167800456,0.0,0.0],"share":0.04390495867768595},{"w13":1,"w14":1,"p":[0.8888888888888888,0.1111111111111111,0.0,0.0,0.0],"share":0.012913223140495868},{"w13":1,"w14":2,"p":[0.8555555555555555,0.14444444444444443,0.0,0.0,0.0],"share":0.012913223140495868},{"w13":1,"w14":3,"p":[1.0,0.0,0.0,0.0,0.0],"share":0.04390495867768595},{"w13":2,"w14":0,"p":[0.5207003634787248,0.4187299919967987,0.060569644524476454,0.0,0.0],"share":0.04390495867768595},{"w13":2,"w14":1,"p":[0.8555555555555555,0.14444444444444443,0.0,0.0,0.0],"share":0.012913223140495868},{"w13":2,"w14":2,"p":[0.8122222222222222,0.18777777777777777,0.0,0.0,0.0],"share":0.012913223140495868},{"w13":2,"w14":3,"p":[1.0,0.0,0.0,0.0,0.0],"share":0.04390495867768595},{"w13":3,"w14":0,"p":[0.8502499038831218,0.14975009611687812,0.0,0.0,0.0],"share":0.14927685950413222},{"w13":3,"w14":1,"p":[1.0,0.0,0.0,0.0,0.0],"share":0.04390495867768595},{"w13":3,"w14":2,"p":[1.0,0.0,0.0,0.0,0.0],"share":0.04390495867768595},{"w13":3,"w14":3,"p":[1.0,0.0,0.0,0.0,0.0],"share":0.14927685950413222}],"opp13":"Flowers For Charlie","opp14":"Swap's Team","overall":[0.7415891104634003,0.19078741818697176,0.05857403976569967,0.009049431583928336,0.0],"seed":1},"Showtime":{"rec":"18-6","cells":[{"w13":0,"w14":0,"p":[0.0,0.02485179120667875,0.2569896218291238,0.7181585869641974,0.0],"share":0.14927685950413222},{"w13":0,"w14":1,"p":[0.0,0.3581140789649193,0.5010921035080699,0.1407938175270108,0.0],"share":0.04390495867768595},{"w13":0,"w14":2,"p":[0.0,0.2608043217286915,0.5329665199413098,0.20622915832999866,0.0],"share":0.04390495867768595},{"w13":0,"w14":3,"p":[0.07918032409042049,0.6302399636325118,0.26822285286663683,0.02235685941043084,0.0],"share":0.14927685950413222},{"w13":1,"w14":0,"p":[0.0,0.23631911097772443,0.5704990329465119,0.19318185607576363,0.0],"share":0.04390495867768595},{"w13":1,"w14":1,"p":[0.10521116780045352,0.6160728458049887,0.2622208049886621,0.016495181405895693,0.0],"share":0.012913223140495868},{"w13":1,"w14":2,"p":[0.06729733560090703,0.5725325963718821,0.3297094671201814,0.03046060090702948,0.0],"share":0.012913223140495868},{"w13":1,"w14":3,"p":[0.3166479091636655,0.6082074496465253,0.07514464118980926,0.0,0.0],"share":0.04390495867768595},{"w13":2,"w14":0,"p":[0.0,0.1765968887555022,0.5673944577831133,0.25600865346138457,0.0],"share":0.04390495867768595},{"w13":2,"w14":1,"p":[0.06717545351473923,0.5728982426303855,0.329343820861678,0.03058248299319728,0.0],"share":0.012913223140495868},{"w13":2,"w14":2,"p":[0.03991638321995465,0.5071159297052155,0.39935232426303857,0.053615362811791384,0.0],"share":0.012913223140495868},{"w13":2,"w14":3,"p":[0.25129426770708285,0.6389147325596906,0.10979099973322662,0.0,0.0],"share":0.04390495867768595},{"w13":3,"w14":0,"p":[0.06911821100989415,0.569020868151182,0.33020916700013336,0.03165175383879042,0.0],"share":0.14927685950413222},{"w13":3,"w14":1,"p":[0.3166479091636655,0.6082074496465253,0.07514464118980926,0.0,0.0],"share":0.04390495867768595},{"w13":3,"w14":2,"p":[0.25129426770708285,0.6389147325596906,0.10979099973322662,0.0,0.0],"share":0.04390495867768595},{"w13":3,"w14":3,"p":[0.6931949250288351,0.30680507497116494,0.0,0.0,0.0],"share":0.14927685950413222}],"opp13":"You Give Love A Brad Name","opp14":"It's Allen The Hips","overall":[0.17909699821733102,0.41263811987863325,0.25634685100365906,0.15191803090037667,0.0],"seed":2},"Omarion my wayward son":{"rec":"17-7","cells":[{"w13":0,"w14":0,"p":[0.0,0.0,0.04785161613665074,0.9521483838633492,0.0],"share":0.14927685950413222},{"w13":0,"w14":1,"p":[0.0,0.056294392757102844,0.400234468787515,0.5434711384553822,0.0],"share":0.04390495867768595},{"w13":0,"w14":2,"p":[0.0,0.029197303921568628,0.3058079481792717,0.6649947478991597,0.0],"share":0.04390495867768595},{"w13":0,"w14":3,"p":[0.0,0.24439224219099404,0.6018537316887539,0.15375402612025202,0.0],"share":0.14927685950413222},{"w13":1,"w14":0,"p":[0.0,0.03611006902761105,0.3050505618914232,0.6588393690809657,0.0],"share":0.04390495867768595},{"w13":1,"w14":1,"p":[0.0,0.28078089569160997,0.5617715419501134,0.15744756235827664,0.0],"share":0.012913223140495868},{"w13":1,"w14":2,"p":[0.0,0.21383645124716552,0.5723270975056689,0.21383645124716552,0.0],"share":0.012913223140495868},{"w13":1,"w14":3,"p":[0.09159038615446179,0.6015593737494997,0.2858355842336935,0.02101465586234494,0.0],"share":0.04390495867768595},{"w13":2,"w14":0,"p":[0.0,0.01953844037615046,0.23228645624916633,0.7481751033746832,0.0],"share":0.04390495867768595},{"w13":2,"w14":1,"p":[0.0,0.21383645124716552,0.5723270975056689,0.21383645124716552,0.0],"share":0.012913223140495868},{"w13":2,"w14":2,"p":[0.0,0.15744756235827664,0.5617715419501134,0.28078089569160997,0.0],"share":0.012913223140495868},{"w13":2,"w14":3,"p":[0.05708408363345338,0.5504389255702281,0.3543404861944778,0.03813650460184074,0.0],"share":0.04390495867768595},{"w13":3,"w14":0,"p":[0.0,0.15375402612025202,0.6018537316887539,0.24439224219099404,0.0],"share":0.14927685950413222},{"w13":3,"w14":1,"p":[0.07345438175270108,0.5143882553021208,0.3805989062291583,0.03155845671601974,0.0],"share":0.04390495867768595},{"w13":3,"w14":2,"p":[0.04125900360144057,0.42918167266906765,0.4701472255568894,0.05941209817260237,0.0],"share":0.04390495867768595},{"w13":3,"w14":3,"p":[0.29204806922769105,0.6199599938014422,0.08799193697086678,0.0,0.0],"share":0.14927685950413222}],"opp13":"It's Allen The Hips","opp14":"You Give Love A Brad Name","overall":[0.05516005149477146,0.261363874277328,0.3493031068746369,0.33417296735326363,0.0],"seed":3},"Flowers For Charlie":{"rec":"16-8","cells":[{"w13":0,"w14":0,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.14927685950413222},{"w13":0,"w14":1,"p":[0.0,0.0,0.06718937575030012,0.9328106242496998,0.0],"share":0.04390495867768595},{"w13":0,"w14":2,"p":[0.0,0.0,0.037283663465386155,0.9627163365346139,0.0],"share":0.04390495867768595},{"w13":0,"w14":3,"p":[0.0,0.029725799633578923,0.2783908293709641,0.691883370995457,0.0],"share":0.14927685950413222},{"w13":1,"w14":0,"p":[0.0,0.0,0.06445786647992531,0.9355421335200746,0.0],"share":0.04390495867768595},{"w13":1,"w14":1,"p":[0.0,0.05133361678004535,0.3534608843537415,0.5952054988662131,0.0],"share":0.012913223140495868},{"w13":1,"w14":2,"p":[0.0,0.028791808390022676,0.2794593253968254,0.6917488662131519,0.0],"share":0.012913223140495868},{"w13":1,"w14":3,"p":[0.0,0.25600865346138457,0.5673944577831133,0.1765968887555022,0.0],"share":0.04390495867768595},{"w13":2,"w14":0,"p":[0.0,0.0,0.03896767040149393,0.961032329598506,0.0],"share":0.04390495867768595},{"w13":2,"w14":1,"p":[0.0,0.028791808390022676,0.2794593253968254,0.6917488662131519,0.0],"share":0.012913223140495868},{"w13":2,"w14":2,"p":[0.0,0.015200538548752834,0.208328373015873,0.7764710884353742,0.0],"share":0.012913223140495868},{"w13":2,"w14":3,"p":[0.0,0.19318185607576363,0.5704990329465119,0.23631911097772443,0.0],"share":0.04390495867768595},{"w13":3,"w14":0,"p":[0.0,0.02094839161154658,0.22877159442208256,0.7502800139663709,0.0],"share":0.14927685950413222},{"w13":3,"w14":1,"p":[0.0,0.20622915832999866,0.5329665199413098,0.2608043217286915,0.0],"share":0.04390495867768595},{"w13":3,"w14":2,"p":[0.0,0.1407938175270108,0.5010921035080699,0.3581140789649193,0.0],"share":0.04390495867768595},{"w13":3,"w14":3,"p":[0.16180565363400262,0.5411761518332824,0.27036991267095073,0.026648281861764312,0.0],"share":0.14927685950413222}],"opp13":"Rock You Like a Burrowcane","opp14":"Jahmyrs For Fears","overall":[0.024153839824497293,0.12491004117297745,0.2350267828593214,0.6159093361432039,0.0],"seed":4},"The Nightman Re-Cometh":{"rec":"14-10","cells":[{"w13":0,"w14":0,"p":[0.0,0.0,0.0,0.8384275278738946,0.16157247212610534],"share":0.14927685950413222},{"w13":0,"w14":1,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.04390495867768595},{"w13":0,"w14":2,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.04390495867768595},{"w13":0,"w14":3,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.14927685950413222},{"w13":1,"w14":0,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.04390495867768595},{"w13":1,"w14":1,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.012913223140495868},{"w13":1,"w14":2,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.012913223140495868},{"w13":1,"w14":3,"p":[0.0,0.0,0.036191768374016275,0.9638082316259837,0.0],"share":0.04390495867768595},{"w13":2,"w14":0,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.04390495867768595},{"w13":2,"w14":1,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.012913223140495868},{"w13":2,"w14":2,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.012913223140495868},{"w13":2,"w14":3,"p":[0.0,0.0,0.037507086167800456,0.9624929138321996,0.0],"share":0.04390495867768595},{"w13":3,"w14":0,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.14927685950413222},{"w13":3,"w14":1,"p":[0.0,0.0,0.05303267140189409,0.946967328598106,0.0],"share":0.04390495867768595},{"w13":3,"w14":2,"p":[0.0,0.0,0.03160014005602241,0.9683998599439776,0.0],"share":0.04390495867768595},{"w13":3,"w14":3,"p":[0.0,0.03450148441729633,0.2908894562727052,0.6746090593099985,0.0],"share":0.14927685950413222}],"opp13":"Flush It Down","opp14":"XXI","overall":[0.0,0.005150273242044752,0.05037460974834149,0.9203560857883099,0.02411903122130395],"seed":5},"Flush It Down":{"rec":"14-10","cells":[{"w13":0,"w14":0,"p":[0.0,0.0,0.0,0.8384275278738946,0.16157247212610534],"share":0.14927685950413222},{"w13":0,"w14":1,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.04390495867768595},{"w13":0,"w14":2,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.04390495867768595},{"w13":0,"w14":3,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.14927685950413222},{"w13":1,"w14":0,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.04390495867768595},{"w13":1,"w14":1,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.012913223140495868},{"w13":1,"w14":2,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.012913223140495868},{"w13":1,"w14":3,"p":[0.0,0.0,0.036191768374016275,0.9638082316259837,0.0],"share":0.04390495867768595},{"w13":2,"w14":0,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.04390495867768595},{"w13":2,"w14":1,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.012913223140495868},{"w13":2,"w14":2,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.012913223140495868},{"w13":2,"w14":3,"p":[0.0,0.0,0.037507086167800456,0.9624929138321996,0.0],"share":0.04390495867768595},{"w13":3,"w14":0,"p":[0.0,0.0,0.0,1.0,0.0],"share":0.14927685950413222},{"w13":3,"w14":1,"p":[0.0,0.0,0.05303267140189409,0.946967328598106,0.0],"share":0.04390495867768595},{"w13":3,"w14":2,"p":[0.0,0.0,0.03160014005602241,0.9683998599439776,0.0],"share":0.04390495867768595},{"w13":3,"w14":3,"p":[0.0,0.03450148441729633,0.2908894562727052,0.6746090593099985,0.0],"share":0.14927685950413222}],"opp13":"The Nightman Re-Cometh","opp14":"Chasing Nabors","overall":[0.0,0.005150273242044752,0.05037460974834149,0.9203560857883099,0.02411903122130395],"seed":6},"Jahmyrs For Fears":{"rec":"10-14","cells":[{"w13":0,"w14":0,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.14927685950413222},{"w13":0,"w14":1,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.04390495867768595},{"w13":0,"w14":2,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.04390495867768595},{"w13":0,"w14":3,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.14927685950413222},{"w13":1,"w14":0,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.04390495867768595},{"w13":1,"w14":1,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.012913223140495868},{"w13":1,"w14":2,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.012913223140495868},{"w13":1,"w14":3,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.04390495867768595},{"w13":2,"w14":0,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.04390495867768595},{"w13":2,"w14":1,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.012913223140495868},{"w13":2,"w14":2,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.012913223140495868},{"w13":2,"w14":3,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.04390495867768595},{"w13":3,"w14":0,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.14927685950413222},{"w13":3,"w14":1,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.04390495867768595},{"w13":3,"w14":2,"p":[0.0,0.0,0.0,0.0,1.0],"share":0.04390495867768595},{"w13":3,"w14":3,"p":[0.0,0.0,0.0,0.3231449442522107,0.6768550557477893],"share":0.14927685950413222}],"opp13":"Swap's Team","opp14":"Flowers For Charlie","overall":[0.0,0.0,0.0,0.0482380624426079,0.9517619375573921],"seed":7}}};
+const OWN=["lose / below median","lose / above median","win / below median","win / above median"];
+const SHORT=["L / below","L / above","W / below","W / above"];
+const KEY=[["1 seed","var(--s1)"],["2 seed","var(--s2)"],["3 seed","var(--s3)"],
+           ["seed 4-6","var(--sin)"],["missed","var(--sout)"]];
+const sel=document.getElementById("sel");
+const order=Object.keys(D.teams).sort((a,b)=>D.teams[a].seed-D.teams[b].seed);
+for(const t of order){
+  const o=document.createElement("option");
+  o.value=t; o.textContent=`${D.teams[t].seed}. ${t} (${D.teams[t].rec})`;
+  sel.appendChild(o);
+}
+const pc=p=>{
+  if(p<=0) return "0%";
+  if(p>=1) return "100%";
+  const x=100*p, tail=100-x, ref=Math.min(x,tail);
+  let d=Math.max(1,2-Math.floor(Math.log10(ref)));
+  let s=x.toFixed(d).replace(/0+$/,"").replace(/\.$/,"");
+  return (s.includes(".")?s:s+".0")+"%";
+};
+document.getElementById("leg").innerHTML=
+  KEY.map(([n,c])=>`<b><span class="sw" style="background:${c}"></span>${n}</b>`).join("");
+
+function draw(t){
+  const v=D.teams[t];
+  document.getElementById("sum").innerHTML=
+    KEY.map(([n,c],i)=>`<div class="chip"><i>${n}</i>`+
+      `<b style="color:${v.overall[i]>0?c:'var(--muted)'}">${pc(v.overall[i])}</b></div>`).join("")+
+    `<div class="chip"><i>currently</i><b>${v.seed} seed</b></div>`;
+  document.getElementById("axes").innerHTML=
+    `Columns are week ${D.weeks[0]}, when you play <b>${v.opp13}</b>. `+
+    `Rows are week ${D.weeks[1]}, when you play <b>${v.opp14}</b>. `+
+    `Both run worst to best, so the grid improves as you move right and down.`;
+  const g=document.getElementById("grid");
+  let h=`<div></div>`+SHORT.map(s=>`<div class="hd">wk ${D.weeks[0]} &middot; ${s}</div>`).join("");
+  for(let b=0;b<4;b++){
+    h+=`<div class="hd row">wk ${D.weeks[1]}<br>${SHORT[b]}</div>`;
+    for(let a=0;a<4;a++){
+      const c=v.cells.find(x=>x.w13===a&&x.w14===b);
+      let bi=0; for(let i=1;i<5;i++) if(c.p[i]>c.p[bi]) bi=i;
+      const bar=KEY.map(([n,col],i)=>c.p[i]>0
+        ?`<span style="width:${(c.p[i]*100).toFixed(3)}%;background:${col}"></span>`:"").join("");
+      const brk=KEY.map(([n,col],i)=>c.p[i]>0
+        ?`<span><em style="color:${col}">${n.replace("seed ","")}</em> ${pc(c.p[i])}</span>`:"")
+        .join("");
+      h+=`<div class="cell${bi===0?' best':''}">`+
+         `<div class="when">wk${D.weeks[0]} ${SHORT[a]} &rarr; wk${D.weeks[1]} ${SHORT[b]}</div>`+
+         `<div class="top"><span class="lead" style="color:${KEY[bi][1]}">${KEY[bi][0]}</span>`+
+         `<span class="odd">${pc(c.share)} likely</span></div>`+
+         `<div class="bar">${bar}</div><div class="brk">${brk}</div></div>`;
+    }
+  }
+  g.innerHTML=h;
+  const win=v.cells.find(x=>x.w13===3&&x.w14===3);
+  const lose=v.cells.find(x=>x.w13===0&&x.w14===0);
+  const la=v.cells.find(x=>x.w13===1&&x.w14===1);
+  const wb=v.cells.find(x=>x.w13===2&&x.w14===2);
+  const bye=p=>p[0]+p[1];
+  let msg=`Run the table and ${t} gets a bye ${pc(bye(win.p))} of the time; `+
+          `lose everything and it is ${pc(bye(lose.p))}.`;
+  if(bye(la.p)>bye(wb.p))
+    msg+=` Note that <b>clearing the median matters more than winning the matchup</b> — `+
+         `losing both games while finishing above the median twice is worth `+
+         `${pc(bye(la.p))} for a bye, against ${pc(bye(wb.p))} for winning both `+
+         `matchups while finishing below it.`;
+  document.getElementById("insight").innerHTML=msg;
+}
+sel.addEventListener("change",()=>{
+  draw(sel.value);
+  try{ const u=new URL(location.href); u.searchParams.set("team",sel.value);
+       history.replaceState(null,"",u); }catch(e){}
+});
+let init=""; try{ init=new URLSearchParams(location.search).get("team")||""; }catch(e){}
+if(!order.includes(init)) init=order[0];
+sel.value=init; draw(init);
+</script>
+</body>
+</html>
