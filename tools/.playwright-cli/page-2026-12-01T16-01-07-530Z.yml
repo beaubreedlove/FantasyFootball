@@ -1,0 +1,1022 @@
+- generic [ref=e3]:
+  - banner [ref=e8]:
+    - generic [ref=e9]:
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - generic [ref=e13]:
+            - heading "Yahoo Sports" [level=1] [ref=e14]
+            - link "Yahoo Sports" [ref=e15] [cursor=pointer]:
+              - /url: https://sports.yahoo.com/
+              - img [ref=e16]
+              - text: Yahoo Sports
+          - search [ref=e20]:
+            - generic [ref=e21]: Search query
+            - combobox "Search query" [ref=e22]
+            - generic:
+              - img
+            - button "Search" [ref=e24] [cursor=pointer]:
+              - img [ref=e25]
+        - navigation [ref=e28]:
+          - list [ref=e29]:
+            - listitem [ref=e30]:
+              - link "Home" [ref=e31] [cursor=pointer]:
+                - /url: https://www.yahoo.com/
+            - listitem [ref=e32]:
+              - link "News" [ref=e33] [cursor=pointer]:
+                - /url: https://www.yahoo.com/news/
+            - listitem [ref=e34]:
+              - link "Finance" [ref=e35] [cursor=pointer]:
+                - /url: https://finance.yahoo.com/
+            - listitem [ref=e36]:
+              - link "Sports" [ref=e37] [cursor=pointer]:
+                - /url: https://sports.yahoo.com/
+            - listitem [ref=e38]:
+              - button "More" [ref=e39] [cursor=pointer]:
+                - generic [ref=e40]: More
+                - img [ref=e41]
+        - toolbar [ref=e43]:
+          - link "Check your mail" [ref=e47] [cursor=pointer]:
+            - /url: https://mail.yahoo.com/
+            - img [ref=e48]
+            - generic [ref=e51]: Mail
+          - link "Sign in" [ref=e55] [cursor=pointer]:
+            - /url: https://login.yahoo.com/?.lang=en-US&src=sports&.done=https%3A%2F%2Ffootball.fantasysports.yahoo.com%2Ff1%2F765761%3Fmatchup_week%3D10&pspid=782200945&activity=ybar-signin
+      - generic [ref=e58]:
+        - link "Fantasy Football" [ref=e59] [cursor=pointer]:
+          - /url: https://football.fantasysports.yahoo.com
+          - img [ref=e60]
+          - text: Fantasy Football
+        - img [ref=e61]
+        - link "Sign Up Now" [ref=e63] [cursor=pointer]:
+          - /url: /f1/signup
+        - link "2026 Rankings" [ref=e64] [cursor=pointer]:
+          - /url: /f1/draftanalysis
+        - link "Mock Draft Lobby" [ref=e65] [cursor=pointer]:
+          - /url: /f1/mock_lobby
+        - link "More" [ref=e66] [cursor=pointer]:
+          - /url: /f1
+        - list [ref=e69]:
+          - listitem [ref=e70]:
+            - link "Fantasy" [ref=e73] [cursor=pointer]:
+              - /url: https://sports.yahoo.com/fantasy/
+              - img [ref=e75]
+              - text: Fantasy
+              - img [ref=e77]
+          - listitem [ref=e79]:
+            - link "Network" [ref=e82] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e84]
+              - text: Network
+              - img [ref=e86]
+          - listitem [ref=e88]:
+            - link "Fantasy Plus" [ref=e92] [cursor=pointer]:
+              - /url: https://fantasysports.yahoo.com/lp/plus?ncid=navbar
+              - img [ref=e93]
+              - generic [ref=e95]: Fantasy Plus
+  - generic [ref=e99]:
+    - banner [ref=e100]:
+      - heading "Yahoo Sports Fantasy Football" [level=2] [ref=e103]:
+        - link "Yahoo Sports Fantasy Football" [ref=e104] [cursor=pointer]:
+          - /url: /f1
+    - generic [ref=e109]:
+      - heading "team logo The Gang Fixes The Draft" [level=1] [ref=e118]:
+        - img "team logo" [ref=e121] [cursor=pointer]
+        - generic [ref=e124]: The Gang Fixes The Draft
+      - generic [ref=e125]:
+        - generic [ref=e129]:
+          - generic [ref=e130]:
+            - generic [ref=e131]:
+              - heading "Matchups" [level=2] [ref=e132]
+              - generic [ref=e134]:
+                - link "" [ref=e135] [cursor=pointer]:
+                  - /url: "?matchup_week=9&module=matchups&lhst=matchups"
+                - link "Week 10" [ref=e136] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e138]: Week 10
+                - link "" [ref=e139] [cursor=pointer]:
+                  - /url: "?matchup_week=11&module=matchups&lhst=matchups"
+            - generic [ref=e141]:
+              - generic [ref=e142]:
+                - generic [ref=e143]:
+                  - generic [ref=e144]: 
+                  - generic [ref=e145]: Week 10 Matchups
+                - generic [ref=e147]: "Median Score: 119.29"
+                - generic [ref=e148]: Final results
+              - list [ref=e149]:
+                - listitem [ref=e150] [cursor=pointer]:
+                  - generic [ref=e151]:
+                    - generic [ref=e153]:
+                      - generic [ref=e155]:
+                        - generic [ref=e156]:
+                          - link "Flowers For Charlie" [ref=e158]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                          - generic [ref=e159]: 16-8-0 | 4th
+                        - link "logo" [ref=e161]:
+                          - /url: /f1/765761/1
+                          - img "logo" [ref=e162]
+                      - generic [ref=e164]:
+                        - generic [ref=e165]: "124.98"
+                        - generic [ref=e166]: "123.06"
+                    - generic [ref=e168]: vs
+                    - generic [ref=e170]:
+                      - generic [ref=e172]:
+                        - generic [ref=e173]: "116.56"
+                        - generic [ref=e174]: "111.01"
+                      - generic [ref=e176]:
+                        - link "logo" [ref=e178]:
+                          - /url: /f1/765761/7
+                          - img "logo" [ref=e179]
+                        - generic [ref=e180]:
+                          - link "Flush It Down" [ref=e182]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/7
+                          - generic [ref=e183]: 14-10-0 | 6th
+                - listitem [ref=e184] [cursor=pointer]:
+                  - generic [ref=e185]:
+                    - generic [ref=e187]:
+                      - generic [ref=e189]:
+                        - generic [ref=e190]:
+                          - link "Omarion my wayward son" [ref=e192]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/2
+                          - generic [ref=e193]: 17-7-0 | 3rd
+                        - link "logo" [ref=e195]:
+                          - /url: /f1/765761/2
+                          - img "logo" [ref=e196]
+                      - generic [ref=e198]:
+                        - generic [ref=e199]: "133.44"
+                        - generic [ref=e200]: "120.29"
+                    - generic [ref=e202]: vs
+                    - generic [ref=e204]:
+                      - generic [ref=e206]:
+                        - generic [ref=e207]: "163.48"
+                        - generic [ref=e208]: "121.49"
+                      - generic [ref=e210]:
+                        - link "logo" [ref=e212]:
+                          - /url: /f1/765761/12
+                          - img "logo" [ref=e213]
+                        - generic [ref=e214]:
+                          - link "The Nightman Re-Cometh" [ref=e216]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/12
+                          - generic [ref=e217]: 14-10-0 | 5th
+                - listitem [ref=e218] [cursor=pointer]:
+                  - generic [ref=e219]:
+                    - generic [ref=e221]:
+                      - generic [ref=e223]:
+                        - generic [ref=e224]:
+                          - link "You Give Love A Brad Name" [ref=e226]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/3
+                          - generic [ref=e227]: 8-16-0 | 9th
+                        - link "logo" [ref=e229]:
+                          - /url: /f1/765761/3
+                          - img "logo" [ref=e230]
+                      - generic [ref=e232]:
+                        - generic [ref=e233]: "114.82"
+                        - generic [ref=e234]: "124.61"
+                    - generic [ref=e236]: vs
+                    - generic [ref=e238]:
+                      - generic [ref=e240]:
+                        - generic [ref=e241]: "111.37"
+                        - generic [ref=e242]: "106.38"
+                      - generic [ref=e244]:
+                        - link "logo" [ref=e246]:
+                          - /url: /f1/765761/4
+                          - img "logo" [ref=e247]
+                        - generic [ref=e248]:
+                          - link "XXI" [ref=e250]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/4
+                          - generic [ref=e251]: 9-15-0 | 8th
+                - listitem [ref=e252] [cursor=pointer]:
+                  - generic [ref=e253]:
+                    - generic [ref=e255]:
+                      - generic [ref=e257]:
+                        - generic [ref=e258]:
+                          - link "Rock You Like a Burrowcane" [ref=e260]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/5
+                          - generic [ref=e261]: 20-4-0 | 1st
+                        - link "logo" [ref=e263]:
+                          - /url: /f1/765761/5
+                          - img "logo" [ref=e264]
+                      - generic [ref=e266]:
+                        - generic [ref=e267]: "89.62"
+                        - generic [ref=e268]: "97.77"
+                    - generic [ref=e270]: vs
+                    - generic [ref=e272]:
+                      - generic [ref=e274]:
+                        - generic [ref=e275]: "107.24"
+                        - generic [ref=e276]: "110.11"
+                      - generic [ref=e278]:
+                        - link "logo" [ref=e280]:
+                          - /url: /f1/765761/10
+                          - img "logo" [ref=e281]
+                        - generic [ref=e282]:
+                          - link "It's Allen The Hips" [ref=e284]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/10
+                          - generic [ref=e285]: 3-21-0 | 12th
+                - listitem [ref=e286] [cursor=pointer]:
+                  - generic [ref=e287]:
+                    - generic [ref=e289]:
+                      - generic [ref=e291]:
+                        - generic [ref=e292]:
+                          - link "Chasing Nabors" [ref=e294]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/6
+                          - generic [ref=e295]: 8-16-0 | 10th
+                        - link "logo" [ref=e297]:
+                          - /url: /f1/765761/6
+                          - img "logo" [ref=e298]
+                      - generic [ref=e300]:
+                        - generic [ref=e301]: "140.46"
+                        - generic [ref=e302]: "112.26"
+                    - generic [ref=e304]: vs
+                    - generic [ref=e306]:
+                      - generic [ref=e308]:
+                        - generic [ref=e309]: "122.02"
+                        - generic [ref=e310]: "125.41"
+                      - generic [ref=e312]:
+                        - link "logo" [ref=e314]:
+                          - /url: /f1/765761/11
+                          - img "logo" [ref=e315]
+                        - generic [ref=e316]:
+                          - link "Jahmyrs For Fears" [ref=e318]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/11
+                          - generic [ref=e319]: 10-14-0 | 7th
+                - listitem [ref=e320] [cursor=pointer]:
+                  - generic [ref=e321]:
+                    - generic [ref=e323]:
+                      - generic [ref=e325]:
+                        - generic [ref=e326]:
+                          - link "Showtime" [ref=e328]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/8
+                          - generic [ref=e329]: 18-6-0 | 2nd
+                        - link "logo" [ref=e331]:
+                          - /url: /f1/765761/8
+                          - img "logo" [ref=e332]
+                      - generic [ref=e334]:
+                        - generic [ref=e335]: "131.72"
+                        - generic [ref=e336]: "121.02"
+                    - generic [ref=e338]: vs
+                    - generic [ref=e340]:
+                      - generic [ref=e342]:
+                        - generic [ref=e343]: "111.46"
+                        - generic [ref=e344]: "102.76"
+                      - generic [ref=e346]:
+                        - link "logo" [ref=e348]:
+                          - /url: /f1/765761/9
+                          - img "logo" [ref=e349]
+                        - generic [ref=e350]:
+                          - link "Swap's Team" [ref=e352]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/9
+                          - generic [ref=e353]: 7-17-0 | 11th
+          - generic [ref=e354]:
+            - generic [ref=e355]:
+              - heading "Standings" [level=2] [ref=e356]
+              - heading [level=2]
+            - generic [ref=e357]:
+              - list [ref=e359]:
+                - listitem [ref=e360]:
+                  - link "Standings" [ref=e361] [cursor=pointer]:
+                    - /url: "?module=standings&lhst=stand#lhststand"
+                - listitem [ref=e362]:
+                  - link "Schedule" [ref=e363] [cursor=pointer]:
+                    - /url: "?module=standings&lhst=sched#lhstsched"
+                - listitem [ref=e364]:
+                  - link "Playoffs" [ref=e365] [cursor=pointer]:
+                    - /url: "?module=standings&lhst=playoff#lhstplayoff"
+                - listitem [ref=e366]:
+                  - link "Ratings & Levels" [ref=e367] [cursor=pointer]:
+                    - /url: "?module=standings&lhst=felo#lhstfelo"
+              - link "Current Standings " [ref=e369] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e370]:
+                  - generic [ref=e371]: Current Standings
+                  - generic [ref=e372]: 
+              - generic [ref=e374]:
+                - table [ref=e376]:
+                  - rowgroup [ref=e377]:
+                    - row "Rank Team W-L-T Div PF PA Streak Waiver Bdgt Waiver Moves" [ref=e378]:
+                      - columnheader "Rank" [ref=e379]
+                      - columnheader "Team" [ref=e380]
+                      - columnheader "W-L-T" [ref=e381]
+                      - columnheader "Div" [ref=e382]
+                      - columnheader "PF" [ref=e383]
+                      - columnheader "PA" [ref=e384]
+                      - columnheader "Streak" [ref=e385]
+                      - columnheader "Waiver Bdgt" [ref=e386]
+                      - columnheader "Waiver" [ref=e387]
+                      - columnheader "Moves" [ref=e388]
+                  - rowgroup [ref=e389]:
+                    - row "Division 1" [ref=e390]:
+                      - cell "Division 1" [ref=e391]:
+                        - heading "Division 1" [level=4] [ref=e392]
+                    - row "*1 logo Rock You Like a Burrowcane 20-4-0 3-1-0 1592.47 1257.30 W-2 $8842 1 28" [ref=e393] [cursor=pointer]:
+                      - cell "*1" [ref=e394]: "*1"
+                      - cell "logo Rock You Like a Burrowcane" [ref=e395]:
+                        - link "logo" [ref=e396]:
+                          - /url: /f1/765761/5
+                          - img "logo" [ref=e397]
+                        - link "Rock You Like a Burrowcane" [ref=e398]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/5
+                      - cell "20-4-0" [ref=e399]
+                      - cell "3-1-0" [ref=e400]
+                      - cell "1592.47" [ref=e401]
+                      - cell "1257.30" [ref=e402]
+                      - cell "W-2" [ref=e403]
+                      - cell "$8842" [ref=e404]
+                      - cell "1" [ref=e405]
+                      - cell "28" [ref=e406]
+                    - row "*4 logo Flowers For Charlie 16-8-0 3-1-0 1390.10 1438.36 W-3 $9757 3 27" [ref=e407] [cursor=pointer]:
+                      - cell "*4" [ref=e408]: "*4"
+                      - cell "logo Flowers For Charlie" [ref=e409]:
+                        - link "logo" [ref=e410]:
+                          - /url: /f1/765761/1
+                          - img "logo" [ref=e411]
+                        - link "Flowers For Charlie" [ref=e412]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                      - cell "16-8-0" [ref=e413]
+                      - cell "3-1-0" [ref=e414]
+                      - cell "1390.10" [ref=e415]
+                      - cell "1438.36" [ref=e416]
+                      - cell "W-3" [ref=e417]
+                      - cell "$9757" [ref=e418]
+                      - cell "3" [ref=e419]
+                      - cell "27" [ref=e420]
+                    - row "7 logo Jahmyrs For Fears 10-14-0 2-2-0 1309.01 1416.44 L-4 $5596 9 25" [ref=e421] [cursor=pointer]:
+                      - cell "7" [ref=e422]: "7"
+                      - cell "logo Jahmyrs For Fears" [ref=e423]:
+                        - link "logo" [ref=e424]:
+                          - /url: /f1/765761/11
+                          - img "logo" [ref=e425]
+                        - link "Jahmyrs For Fears" [ref=e426]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/11
+                      - cell "10-14-0" [ref=e427]
+                      - cell "2-2-0" [ref=e428]
+                      - cell "1309.01" [ref=e429]
+                      - cell "1416.44" [ref=e430]
+                      - cell "L-4" [ref=e431]
+                      - cell "$5596" [ref=e432]
+                      - cell "9" [ref=e433]
+                      - cell "25" [ref=e434]
+                    - row "11 logo Swap's Team 7-17-0 0-4-0 1126.22 1309.26 L-1 $5800 4 17" [ref=e435] [cursor=pointer]:
+                      - cell "11" [ref=e436]: "11"
+                      - cell "logo Swap's Team" [ref=e437]:
+                        - link "logo" [ref=e438]:
+                          - /url: /f1/765761/9
+                          - img "logo" [ref=e439]
+                        - link "Swap's Team" [ref=e440]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/9
+                      - cell "7-17-0" [ref=e441]
+                      - cell "0-4-0" [ref=e442]
+                      - cell "1126.22" [ref=e443]
+                      - cell "1309.26" [ref=e444]
+                      - cell "L-1" [ref=e445]
+                      - cell "$5800" [ref=e446]
+                      - cell "4" [ref=e447]
+                      - cell "17" [ref=e448]
+                    - row "Division 2" [ref=e449]:
+                      - cell "Division 2" [ref=e450]:
+                        - heading "Division 2" [level=4] [ref=e451]
+                    - row "5 logo The Nightman Re-Cometh 14-10-0 3-1-0 1412.24 1463.06 W-1 $8900 8 6" [ref=e452] [cursor=pointer]:
+                      - cell "5" [ref=e453]: "5"
+                      - cell "logo The Nightman Re-Cometh" [ref=e454]:
+                        - link "logo" [ref=e455]:
+                          - /url: /f1/765761/12
+                          - img "logo" [ref=e456]
+                        - link "The Nightman Re-Cometh" [ref=e457]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/12
+                      - cell "14-10-0" [ref=e458]
+                      - cell "3-1-0" [ref=e459]
+                      - cell "1412.24" [ref=e460]
+                      - cell "1463.06" [ref=e461]
+                      - cell "W-1" [ref=e462]
+                      - cell "$8900" [ref=e463]
+                      - cell "8" [ref=e464]
+                      - cell "6" [ref=e465]
+                    - row "6 logo Flush It Down 14-10-0 4-0-0 1382.40 1303.22 W-1 $6837 11 36" [ref=e466] [cursor=pointer]:
+                      - cell "6" [ref=e467]: "6"
+                      - cell "logo Flush It Down" [ref=e468]:
+                        - link "logo" [ref=e469]:
+                          - /url: /f1/765761/7
+                          - img "logo" [ref=e470]
+                        - link "Flush It Down" [ref=e471]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/7
+                      - cell "14-10-0" [ref=e472]
+                      - cell "4-0-0" [ref=e473]
+                      - cell "1382.40" [ref=e474]
+                      - cell "1303.22" [ref=e475]
+                      - cell "W-1" [ref=e476]
+                      - cell "$6837" [ref=e477]
+                      - cell "11" [ref=e478]
+                      - cell "36" [ref=e479]
+                    - row "8 logo XXI 9-15-0 1-3-0 1335.14 1396.88 L-4 $6923 10 32" [ref=e480] [cursor=pointer]:
+                      - cell "8" [ref=e481]: "8"
+                      - cell "logo XXI" [ref=e482]:
+                        - link "logo" [ref=e483]:
+                          - /url: /f1/765761/4
+                          - img "logo" [ref=e484]
+                        - link "XXI" [ref=e485]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/4
+                      - cell "9-15-0" [ref=e486]
+                      - cell "1-3-0" [ref=e487]
+                      - cell "1335.14" [ref=e488]
+                      - cell "1396.88" [ref=e489]
+                      - cell "L-4" [ref=e490]
+                      - cell "$6923" [ref=e491]
+                      - cell "10" [ref=e492]
+                      - cell "32" [ref=e493]
+                    - row "10 logo Chasing Nabors 8-16-0 0-4-0 1289.08 1409.45 L-1 $7214 6 34" [ref=e494] [cursor=pointer]:
+                      - cell "10" [ref=e495]: "10"
+                      - cell "logo Chasing Nabors" [ref=e496]:
+                        - link "logo" [ref=e497]:
+                          - /url: /f1/765761/6
+                          - img "logo" [ref=e498]
+                        - link "Chasing Nabors" [ref=e499]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/6
+                      - cell "8-16-0" [ref=e500]
+                      - cell "0-4-0" [ref=e501]
+                      - cell "1289.08" [ref=e502]
+                      - cell "1409.45" [ref=e503]
+                      - cell "L-1" [ref=e504]
+                      - cell "$7214" [ref=e505]
+                      - cell "6" [ref=e506]
+                      - cell "34" [ref=e507]
+                    - row "Division 3" [ref=e508]:
+                      - cell "Division 3" [ref=e509]:
+                        - heading "Division 3" [level=4] [ref=e510]
+                    - row "*2 logo Showtime 18-6-0 2-2-0 1545.00 1405.76 L-1 $7703 5 49" [ref=e511] [cursor=pointer]:
+                      - cell "*2" [ref=e512]: "*2"
+                      - cell "logo Showtime" [ref=e513]:
+                        - link "logo" [ref=e514]:
+                          - /url: /f1/765761/8
+                          - img "logo" [ref=e515]
+                        - link "Showtime" [ref=e516]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/8
+                      - cell "18-6-0" [ref=e517]
+                      - cell "2-2-0" [ref=e518]
+                      - cell "1545.00" [ref=e519]
+                      - cell "1405.76" [ref=e520]
+                      - cell "L-1" [ref=e521]
+                      - cell "$7703" [ref=e522]
+                      - cell "5" [ref=e523]
+                      - cell "49" [ref=e524]
+                    - row "*3 logo Omarion my wayward son 17-7-0 4-0-0 1558.66 1318.26 W-2 $7783 12 18" [ref=e525] [cursor=pointer]:
+                      - cell "*3" [ref=e526]: "*3"
+                      - cell "logo Omarion my wayward son" [ref=e527]:
+                        - link "logo" [ref=e528]:
+                          - /url: /f1/765761/2
+                          - img "logo" [ref=e529]
+                        - link "Omarion my wayward son" [ref=e530]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/2
+                      - cell "17-7-0" [ref=e531]
+                      - cell "4-0-0" [ref=e532]
+                      - cell "1558.66" [ref=e533]
+                      - cell "1318.26" [ref=e534]
+                      - cell "W-2" [ref=e535]
+                      - cell "$7783" [ref=e536]
+                      - cell "12" [ref=e537]
+                      - cell "18" [ref=e538]
+                    - row "9 logo You Give Love A Brad Name 8-16-0 2-2-0 1410.06 1380.84 W-1 $8000 7 12" [ref=e539] [cursor=pointer]:
+                      - cell "9" [ref=e540]: "9"
+                      - cell "logo You Give Love A Brad Name" [ref=e541]:
+                        - link "logo" [ref=e542]:
+                          - /url: /f1/765761/3
+                          - img "logo" [ref=e543]
+                        - link "You Give Love A Brad Name" [ref=e544]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/3
+                      - cell "8-16-0" [ref=e545]
+                      - cell "2-2-0" [ref=e546]
+                      - cell "1410.06" [ref=e547]
+                      - cell "1380.84" [ref=e548]
+                      - cell "W-1" [ref=e549]
+                      - cell "$8000" [ref=e550]
+                      - cell "7" [ref=e551]
+                      - cell "12" [ref=e552]
+                    - row "12 logo It's Allen The Hips 3-21-0 0-4-0 1168.84 1420.39 L-2 $30 2 28" [ref=e553] [cursor=pointer]:
+                      - cell "12" [ref=e554]: "12"
+                      - cell "logo It's Allen The Hips" [ref=e555]:
+                        - link "logo" [ref=e556]:
+                          - /url: /f1/765761/10
+                          - img "logo" [ref=e557]
+                        - link "It's Allen The Hips" [ref=e558]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/10
+                      - cell "3-21-0" [ref=e559]
+                      - cell "0-4-0" [ref=e560]
+                      - cell "1168.84" [ref=e561]
+                      - cell "1420.39" [ref=e562]
+                      - cell "L-2" [ref=e563]
+                      - cell "$30" [ref=e564]
+                      - cell "2" [ref=e565]
+                      - cell "28" [ref=e566]
+                - generic [ref=e567]:
+                  - generic [ref=e568]: "Last standings update: Tue Dec 01 03:00am EST"
+                  - list [ref=e569]:
+                    - listitem [ref=e570]:
+                      - generic [ref=e571]: "* = clinched playoff spot"
+          - generic [ref=e572]:
+            - generic [ref=e573]:
+              - heading "Recent Transactions" [level=2] [ref=e574]
+              - link "View All " [ref=e575] [cursor=pointer]:
+                - /url: /f1/765761/transactions
+                - generic [ref=e576]: View All
+                - generic [ref=e577]: 
+            - generic [ref=e578]:
+              - list [ref=e580]:
+                - listitem [ref=e581]:
+                  - link "All Transactions" [ref=e582] [cursor=pointer]:
+                    - /url: "?transactionsfilter=all"
+                - listitem [ref=e583]:
+                  - link "Added Players" [ref=e584] [cursor=pointer]:
+                    - /url: "?transactionsfilter=add"
+                - listitem [ref=e585]:
+                  - link "Dropped Players" [ref=e586] [cursor=pointer]:
+                    - /url: "?transactionsfilter=drop"
+                - listitem [ref=e587]:
+                  - link "Trades" [ref=e588] [cursor=pointer]:
+                    - /url: "?transactionsfilter=trade"
+                - listitem [ref=e589]:
+                  - link "FAB Offers" [ref=e590] [cursor=pointer]:
+                    - /url: "?transactionsfilter=faab"
+              - table [ref=e591]:
+                - rowgroup [ref=e592]:
+                  - row " Dylan Sampson Cle - RB Free Agent Showtime Nov 29, 7:15 pm logo" [ref=e593]:
+                    - cell "" [ref=e594]:
+                      - generic "Added Player" [ref=e595]: 
+                    - cell "Dylan Sampson Cle - RB Free Agent" [ref=e596]:
+                      - generic [ref=e597]:
+                        - link "Dylan Sampson" [ref=e598] [cursor=pointer]:
+                          - /url: https://sports.yahoo.com/nfl/players/41907
+                        - text: Cle - RB
+                        - link [ref=e599] [cursor=pointer]:
+                          - /url: https://sports.yahoo.com/nfl/players/41907/news
+                        - heading "Free Agent" [level=6] [ref=e600]
+                    - cell "Showtime Nov 29, 7:15 pm logo" [ref=e601]:
+                      - generic [ref=e602]:
+                        - generic [ref=e603]:
+                          - link "Showtime" [ref=e604] [cursor=pointer]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/8
+                          - generic [ref=e605]: Nov 29, 7:15 pm
+                        - link "logo" [ref=e606] [cursor=pointer]:
+                          - /url: /f1/765761/8
+                          - img "logo" [ref=e607]
+                  - row "  Michael Mayer LV - TE Free Agent Kaelon Black SF - RB To Waivers Showtime Nov 29, 6:16 pm logo" [ref=e608]:
+                    - cell " " [ref=e609]:
+                      - generic "Added Player" [ref=e610]: 
+                      - generic "Dropped Player" [ref=e611]: 
+                    - cell "Michael Mayer LV - TE Free Agent Kaelon Black SF - RB To Waivers" [ref=e612]:
+                      - generic [ref=e613]:
+                        - link "Michael Mayer" [ref=e614] [cursor=pointer]:
+                          - /url: https://sports.yahoo.com/nfl/players/40065
+                        - text: LV - TE
+                        - link [ref=e615] [cursor=pointer]:
+                          - /url: https://sports.yahoo.com/nfl/players/40065/news
+                        - heading "Free Agent" [level=6] [ref=e616]
+                      - generic [ref=e617]:
+                        - link "Kaelon Black" [ref=e618] [cursor=pointer]:
+                          - /url: https://sports.yahoo.com/nfl/players/42712
+                        - text: SF - RB
+                        - link [ref=e619] [cursor=pointer]:
+                          - /url: https://sports.yahoo.com/nfl/players/42712/news
+                        - heading "To Waivers" [level=6] [ref=e620]
+                    - cell "Showtime Nov 29, 6:16 pm logo" [ref=e621]:
+                      - generic [ref=e622]:
+                        - generic [ref=e623]:
+                          - link "Showtime" [ref=e624] [cursor=pointer]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/8
+                          - generic [ref=e625]: Nov 29, 6:16 pm
+                        - link "logo" [ref=e626] [cursor=pointer]:
+                          - /url: /f1/765761/8
+                          - img "logo" [ref=e627]
+                  - row " Malik Willis Mia - QB IR To Waivers Flowers For Charlie Nov 29, 3:33 pm logo" [ref=e628]:
+                    - cell "" [ref=e629]:
+                      - generic "Dropped Player" [ref=e630]: 
+                    - cell "Malik Willis Mia - QB IR To Waivers" [ref=e631]:
+                      - generic [ref=e632]:
+                        - link "Malik Willis" [ref=e633] [cursor=pointer]:
+                          - /url: https://sports.yahoo.com/nfl/players/34042
+                        - text: Mia - QB IR
+                        - link [ref=e634] [cursor=pointer]:
+                          - /url: https://sports.yahoo.com/nfl/players/34042/news
+                        - heading "To Waivers" [level=6] [ref=e635]
+                    - cell "Flowers For Charlie Nov 29, 3:33 pm logo" [ref=e636]:
+                      - generic [ref=e637]:
+                        - generic [ref=e638]:
+                          - link "Flowers For Charlie" [ref=e639] [cursor=pointer]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                          - generic [ref=e640]: Nov 29, 3:33 pm
+                        - link "logo" [ref=e641] [cursor=pointer]:
+                          - /url: /f1/765761/1
+                          - img "logo" [ref=e642]
+                  - row " Kaelon Black SF - RB Free Agent Showtime Nov 28, 7:46 pm logo" [ref=e643]:
+                    - cell "" [ref=e644]:
+                      - generic "Added Player" [ref=e645]: 
+                    - cell "Kaelon Black SF - RB Free Agent" [ref=e646]:
+                      - generic [ref=e647]:
+                        - link "Kaelon Black" [ref=e648] [cursor=pointer]:
+                          - /url: https://sports.yahoo.com/nfl/players/42712
+                        - text: SF - RB
+                        - link [ref=e649] [cursor=pointer]:
+                          - /url: https://sports.yahoo.com/nfl/players/42712/news
+                        - heading "Free Agent" [level=6] [ref=e650]
+                    - cell "Showtime Nov 28, 7:46 pm logo" [ref=e651]:
+                      - generic [ref=e652]:
+                        - generic [ref=e653]:
+                          - link "Showtime" [ref=e654] [cursor=pointer]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/8
+                          - generic [ref=e655]: Nov 28, 7:46 pm
+                        - link "logo" [ref=e656] [cursor=pointer]:
+                          - /url: /f1/765761/8
+                          - img "logo" [ref=e657]
+                  - row " Chig Okonkwo Was - TE $0 Waiver You Give Love A Brad Name Nov 28, 4:16 am logo" [ref=e658]:
+                    - cell "" [ref=e659]:
+                      - generic "Added Player" [ref=e660]: 
+                    - cell "Chig Okonkwo Was - TE $0 Waiver" [ref=e661]:
+                      - generic [ref=e662]:
+                        - link "Chig Okonkwo" [ref=e663] [cursor=pointer]:
+                          - /url: https://sports.yahoo.com/nfl/players/34099
+                        - text: Was - TE
+                        - link [ref=e664] [cursor=pointer]:
+                          - /url: https://sports.yahoo.com/nfl/players/34099/news
+                        - heading "$0 Waiver" [level=6] [ref=e665]
+                    - cell "You Give Love A Brad Name Nov 28, 4:16 am logo" [ref=e666]:
+                      - generic [ref=e667]:
+                        - generic [ref=e668]:
+                          - link "You Give Love A Brad Name" [ref=e669] [cursor=pointer]:
+                            - /url: https://football.fantasysports.yahoo.com/f1/765761/3
+                          - generic [ref=e670]: Nov 28, 4:16 am
+                        - link "logo" [ref=e671] [cursor=pointer]:
+                          - /url: /f1/765761/3
+                          - img "logo" [ref=e672]
+          - generic [ref=e674]:
+            - heading "Commish Notes" [level=2] [ref=e676]
+            - generic [ref=e677]:
+              - generic [ref=e679]:
+                - link "logo" [ref=e680] [cursor=pointer]:
+                  - /url: /f1/765761/1
+                  - img "logo" [ref=e681]
+                - generic [ref=e682]:
+                  - generic [ref=e683]: Commish
+                  - link "Flowers For Charlie" [ref=e684] [cursor=pointer]:
+                    - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+              - list [ref=e689]:
+                - listitem [ref=e690]:
+                  - paragraph [ref=e691]: Welcome to Yahoo Sports Fantasy Football. There is currently no message from your commissioner.
+          - generic [ref=e692]:
+            - heading "Commish Updates" [level=2] [ref=e695]
+            - generic [ref=e697]:
+              - list [ref=e699]:
+                - listitem [ref=e700]:
+                  - generic [ref=e701]:
+                    - generic [ref=e703]:
+                      - figure [ref=e704]:
+                        - link "logo" [ref=e705] [cursor=pointer]:
+                          - /url: /f1/765761/1
+                          - img "logo" [ref=e706]
+                      - generic [ref=e707]:
+                        - link "Flowers For Charlie" [ref=e708] [cursor=pointer]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                        - text: (A Yahoo User)
+                        - generic [ref=e709]: Sep 12 1:02 am
+                    - generic [ref=e710]:
+                      - paragraph [ref=e711]: Weekly Waivers changed from 'Continuous' to 'Game Time - Tuesday'
+                      - blockquote
+                - listitem [ref=e712]:
+                  - generic [ref=e713]:
+                    - generic [ref=e715]:
+                      - figure [ref=e716]:
+                        - link "logo" [ref=e717] [cursor=pointer]:
+                          - /url: /f1/765761/1
+                          - img "logo" [ref=e718]
+                      - generic [ref=e719]:
+                        - link "Flowers For Charlie" [ref=e720] [cursor=pointer]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                        - text: (A Yahoo User)
+                        - generic [ref=e721]: Sep 11 5:09 am
+                    - generic [ref=e722]:
+                      - paragraph [ref=e723]: Waiver processing days changed from Friday to Saturday
+                      - blockquote
+                - listitem [ref=e724]:
+                  - generic [ref=e725]:
+                    - generic [ref=e727]:
+                      - figure [ref=e728]:
+                        - link "logo" [ref=e729] [cursor=pointer]:
+                          - /url: /f1/765761/1
+                          - img "logo" [ref=e730]
+                      - generic [ref=e731]:
+                        - link "Flowers For Charlie" [ref=e732] [cursor=pointer]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                        - text: (A Yahoo User)
+                        - generic [ref=e733]: Sep 11 5:09 am
+                    - generic [ref=e734]:
+                      - paragraph [ref=e735]: Waiver processing days changed from Saturday to Friday
+                      - blockquote
+                - listitem [ref=e736]:
+                  - generic [ref=e737]:
+                    - generic [ref=e739]:
+                      - figure [ref=e740]:
+                        - link "logo" [ref=e741] [cursor=pointer]:
+                          - /url: /f1/765761/1
+                          - img "logo" [ref=e742]
+                      - generic [ref=e743]:
+                        - link "Flowers For Charlie" [ref=e744] [cursor=pointer]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                        - text: (A Yahoo User)
+                        - generic [ref=e745]: Sep 11 5:08 am
+                    - generic [ref=e746]:
+                      - paragraph [ref=e747]: Waiver processing days changed from Friday to Saturday
+                      - blockquote
+                - listitem [ref=e748]:
+                  - generic [ref=e749]:
+                    - generic [ref=e751]:
+                      - figure [ref=e752]:
+                        - link "logo" [ref=e753] [cursor=pointer]:
+                          - /url: /f1/765761/1
+                          - img "logo" [ref=e754]
+                      - generic [ref=e755]:
+                        - link "Flowers For Charlie" [ref=e756] [cursor=pointer]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                        - text: (A Yahoo User)
+                        - generic [ref=e757]: Sep 11 5:08 am
+                    - generic [ref=e758]:
+                      - paragraph [ref=e759]: Weekly Waivers changed from 'Game Time - Tuesday' to 'Continuous'
+                      - blockquote
+                - listitem [ref=e760]:
+                  - generic [ref=e761]:
+                    - generic [ref=e763]:
+                      - figure [ref=e764]:
+                        - link "logo" [ref=e765] [cursor=pointer]:
+                          - /url: /f1/765761/1
+                          - img "logo" [ref=e766]
+                      - generic [ref=e767]:
+                        - link "Flowers For Charlie" [ref=e768] [cursor=pointer]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                        - text: (A Yahoo User)
+                        - generic [ref=e769]: Sep 11 5:00 am
+                    - generic [ref=e770]:
+                      - paragraph [ref=e771]: Weekly Waivers changed from 'Continuous' to 'Game Time - Tuesday'
+                      - blockquote
+                - listitem [ref=e772]:
+                  - generic [ref=e773]:
+                    - generic [ref=e775]:
+                      - figure [ref=e776]:
+                        - link "logo" [ref=e777] [cursor=pointer]:
+                          - /url: /f1/765761/1
+                          - img "logo" [ref=e778]
+                      - generic [ref=e779]:
+                        - link "Flowers For Charlie" [ref=e780] [cursor=pointer]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                        - text: (A Yahoo User)
+                        - generic [ref=e781]: Sep 11 4:59 am
+                    - generic [ref=e782]:
+                      - paragraph [ref=e783]: Waiver processing days changed from Monday, Tuesday, Wednesday, Thursday, Friday, Saturday to Friday
+                      - blockquote
+                - listitem [ref=e784]:
+                  - generic [ref=e785]:
+                    - generic [ref=e787]:
+                      - figure [ref=e788]:
+                        - link "logo" [ref=e789] [cursor=pointer]:
+                          - /url: /f1/765761/1
+                          - img "logo" [ref=e790]
+                      - generic [ref=e791]:
+                        - link "Flowers For Charlie" [ref=e792] [cursor=pointer]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                        - text: (A Yahoo User)
+                        - generic [ref=e793]: Sep 11 4:59 am
+                    - generic [ref=e794]:
+                      - paragraph [ref=e795]: Weekly Waivers changed from 'Game Time - Tuesday' to 'Continuous'
+                      - blockquote
+                - listitem [ref=e796]:
+                  - generic [ref=e797]:
+                    - generic [ref=e799]:
+                      - figure [ref=e800]:
+                        - link "logo" [ref=e801] [cursor=pointer]:
+                          - /url: /f1/765761/1
+                          - img "logo" [ref=e802]
+                      - generic [ref=e803]:
+                        - link "Flowers For Charlie" [ref=e804] [cursor=pointer]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                        - text: (A Yahoo User)
+                        - generic [ref=e805]: Sep 11 4:57 am
+                    - generic [ref=e806]:
+                      - paragraph [ref=e807]: Weekly Waivers changed from 'Continuous' to 'Game Time - Tuesday'
+                      - blockquote
+                - listitem [ref=e808]:
+                  - generic [ref=e809]:
+                    - generic [ref=e811]:
+                      - figure [ref=e812]:
+                        - link "logo" [ref=e813] [cursor=pointer]:
+                          - /url: /f1/765761/1
+                          - img "logo" [ref=e814]
+                      - generic [ref=e815]:
+                        - link "Flowers For Charlie" [ref=e816] [cursor=pointer]:
+                          - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                        - text: (A Yahoo User)
+                        - generic [ref=e817]: Sep 11 4:56 am
+                    - generic [ref=e818]:
+                      - paragraph [ref=e819]: IR changed from '2' to '3'
+                      - blockquote
+              - link "Show More " [ref=e821] [cursor=pointer]:
+                - /url: "?updatefilter=c&updatecount=20"
+          - generic [ref=e824]:
+            - heading "Fantasy News" [level=2] [ref=e825]
+            - list [ref=e826]:
+              - listitem [ref=e827]:
+                - 'link "Fantasy Football Week 13 Panic Meter: Jaylen Warren enters total panic mode while Broncos'' passing game joins ''Coping Corner'' Ray Garvin takes you through his Week 13 panic meter, featuring players and situations he''s worried about for fantasy football. Yahoo Sports • 27m ago" [ref=e829] [cursor=pointer]':
+                  - /url: https://sports.yahoo.com/fantasy/article/fantasy-football-week-13-panic-meter-jaylen-warren-enters-total-panic-mode-while-broncos-passing-game-joins-coping-corner-153344892.html
+                  - generic [ref=e835]:
+                    - 'heading "Fantasy Football Week 13 Panic Meter: Jaylen Warren enters total panic mode while Broncos'' passing game joins ''Coping Corner''" [level=3] [ref=e836]':
+                      - generic [ref=e837]: "Fantasy Football Week 13 Panic Meter: Jaylen Warren enters total panic mode while Broncos' passing game joins 'Coping Corner'"
+                    - generic [ref=e839]: Ray Garvin takes you through his Week 13 panic meter, featuring players and situations he's worried about for fantasy football.
+                    - list [ref=e841]:
+                      - listitem [ref=e842]:
+                        - generic [ref=e845]: Yahoo Sports
+                      - listitem [ref=e846]:
+                        - text: •
+                        - generic [ref=e850]: 27m ago
+              - listitem [ref=e851]:
+                - 'link "Post-Week 12 People’s Panic Meter: Is Josh Allen in trouble?! The panic levels are rising after another week of shocking and disappointing fantasy performances! Matt Harmon and Justin Boone are back to tackle your biggest fantasy concerns, taking your submissions and determining which players are actually worth panicking over after a subpar Week 12. The two also dive into the top 10 waiver wire targets for Week 13, highlighting the players who could make an immediate impact on your fantasy roster, plus the candidates you should consider dropping as you look to improve your team heading into Week 13. Yahoo Sports • 11h ago" [ref=e853] [cursor=pointer]':
+                  - /url: https://sports.yahoo.com/fantasy/article/post-week-12-peoples-panic-meter-is-josh-allen-in-trouble-051406977.html
+                  - generic [ref=e859]:
+                    - 'heading "Post-Week 12 People’s Panic Meter: Is Josh Allen in trouble?!" [level=3] [ref=e860]':
+                      - generic [ref=e861]: "Post-Week 12 People’s Panic Meter: Is Josh Allen in trouble?!"
+                    - generic [ref=e863]: The panic levels are rising after another week of shocking and disappointing fantasy performances! Matt Harmon and Justin Boone are back to tackle your biggest fantasy concerns, taking your submissions and determining which players are actually worth panicking over after a subpar Week 12. The two also dive into the top 10 waiver wire targets for Week 13, highlighting the players who could make an immediate impact on your fantasy roster, plus the candidates you should consider dropping as you look to improve your team heading into Week 13.
+                    - list [ref=e865]:
+                      - listitem [ref=e866]:
+                        - generic [ref=e869]: Yahoo Sports
+                      - listitem [ref=e870]:
+                        - text: •
+                        - generic [ref=e874]: 11h ago
+              - listitem [ref=e875]:
+                - link "Buccaneers must consider major changes after season practically ends with loss to Panthers — 'We stunk the joint up' The Panthers now lead the NFC South by three games with six to play. Yahoo Sports • 16h ago" [ref=e877] [cursor=pointer]:
+                  - /url: https://sports.yahoo.com/nfl/live/buccaneers-panthers-score-live-updates-stats-highlights-week-12-where-to-watch-235229555.html
+                  - generic [ref=e883]:
+                    - heading "Buccaneers must consider major changes after season practically ends with loss to Panthers — 'We stunk the joint up'" [level=3] [ref=e884]:
+                      - generic [ref=e885]: Buccaneers must consider major changes after season practically ends with loss to Panthers — 'We stunk the joint up'
+                    - generic [ref=e887]: The Panthers now lead the NFC South by three games with six to play.
+                    - list [ref=e889]:
+                      - listitem [ref=e890]:
+                        - generic [ref=e893]: Yahoo Sports
+                      - listitem [ref=e894]:
+                        - text: •
+                        - generic [ref=e898]: 16h ago
+              - listitem [ref=e899]:
+                - 'link "Fantasy Football Waiver Wire: Justin Boone''s top kickers to stream for Week 13 We go over Boone''s top kickers to target off the waiver wire for fantasy football in Week 13. Yahoo Sports • 20h ago" [ref=e901] [cursor=pointer]':
+                  - /url: https://sports.yahoo.com/fantasy/article/fantasy-football-waiver-wire-justin-boones-top-kickers-to-stream-for-week-13-202631661.html
+                  - generic [ref=e907]:
+                    - 'heading "Fantasy Football Waiver Wire: Justin Boone''s top kickers to stream for Week 13" [level=3] [ref=e908]':
+                      - generic [ref=e909]: "Fantasy Football Waiver Wire: Justin Boone's top kickers to stream for Week 13"
+                    - generic [ref=e911]: We go over Boone's top kickers to target off the waiver wire for fantasy football in Week 13.
+                    - list [ref=e913]:
+                      - listitem [ref=e914]:
+                        - generic [ref=e917]: Yahoo Sports
+                      - listitem [ref=e918]:
+                        - text: •
+                        - generic [ref=e922]: 20h ago
+              - listitem [ref=e923]:
+                - 'link "Fantasy Football Waiver Wire: Justin Boone''s top defenses to stream for Week 13 We go over Justin Boone''s top D/ST options to stream off the fantasy football waiver wire for Week 13. Yahoo Sports • 20h ago" [ref=e925] [cursor=pointer]':
+                  - /url: https://sports.yahoo.com/fantasy/article/fantasy-football-waiver-wire-justin-boones-top-defenses-to-stream-for-week-13-202147201.html
+                  - generic [ref=e931]:
+                    - 'heading "Fantasy Football Waiver Wire: Justin Boone''s top defenses to stream for Week 13" [level=3] [ref=e932]':
+                      - generic [ref=e933]: "Fantasy Football Waiver Wire: Justin Boone's top defenses to stream for Week 13"
+                    - generic [ref=e935]: We go over Justin Boone's top D/ST options to stream off the fantasy football waiver wire for Week 13.
+                    - list [ref=e937]:
+                      - listitem [ref=e938]:
+                        - generic [ref=e941]: Yahoo Sports
+                      - listitem [ref=e942]:
+                        - text: •
+                        - generic [ref=e946]: 20h ago
+              - listitem [ref=e947]:
+                - 'link "NFL Injury Report, Week 13: Latest news, updates for Deshaun Watson, Christian Watson, Kenneth Walker III, more players for fantasy football We go over the Week 13 NFL injury report to help with your fantasy football lineup decisions. Yahoo Sports • 21h ago" [ref=e949] [cursor=pointer]':
+                  - /url: https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-13-latest-news-updates-for-deshaun-watson-christian-watson-kenneth-walker-iii-more-players-for-fantasy-football-191202470.html
+                  - generic [ref=e955]:
+                    - 'heading "NFL Injury Report, Week 13: Latest news, updates for Deshaun Watson, Christian Watson, Kenneth Walker III, more players for fantasy football" [level=3] [ref=e956]':
+                      - generic [ref=e957]: "NFL Injury Report, Week 13: Latest news, updates for Deshaun Watson, Christian Watson, Kenneth Walker III, more players for fantasy football"
+                    - generic [ref=e959]: We go over the Week 13 NFL injury report to help with your fantasy football lineup decisions.
+                    - list [ref=e961]:
+                      - listitem [ref=e962]:
+                        - generic [ref=e965]: Yahoo Sports
+                      - listitem [ref=e966]:
+                        - text: •
+                        - generic [ref=e970]: 21h ago
+              - listitem [ref=e971]:
+                - link "Browns QB Deshaun Watson to miss rest of season after suffering significant knee injury in loss to Raiders Deshaun Watson was carted off in the final minutes of the Browns' 16-13 loss to the Raiders on Sunday night. Yahoo Sports • 21h ago" [ref=e973] [cursor=pointer]:
+                  - /url: https://sports.yahoo.com/nfl/breaking-news/article/browns-qb-deshaun-watson-to-miss-rest-of-season-after-suffering-significant-knee-injury-in-loss-to-raiders-185833403.html
+                  - generic [ref=e979]:
+                    - heading "Browns QB Deshaun Watson to miss rest of season after suffering significant knee injury in loss to Raiders" [level=3] [ref=e980]:
+                      - generic [ref=e981]: Browns QB Deshaun Watson to miss rest of season after suffering significant knee injury in loss to Raiders
+                    - generic [ref=e983]: Deshaun Watson was carted off in the final minutes of the Browns' 16-13 loss to the Raiders on Sunday night.
+                    - list [ref=e985]:
+                      - listitem [ref=e986]:
+                        - generic [ref=e989]: Yahoo Sports
+                      - listitem [ref=e990]:
+                        - text: •
+                        - generic [ref=e994]: 21h ago
+              - listitem [ref=e995]:
+                - 'link "Week 13 Fantasy Football Waiver Wire: Josh Cameron, Konata Mumpfield among top adds Justin Boone takes you through his top adds at each position for fantasy football going into Week 13. Yahoo Sports • 21h ago" [ref=e997] [cursor=pointer]':
+                  - /url: https://sports.yahoo.com/fantasy/article/week-13-fantasy-football-waiver-wire-josh-cameron-konata-mumpfield-among-top-adds-153822595.html
+                  - generic [ref=e1003]:
+                    - 'heading "Week 13 Fantasy Football Waiver Wire: Josh Cameron, Konata Mumpfield among top adds" [level=3] [ref=e1004]':
+                      - generic [ref=e1005]: "Week 13 Fantasy Football Waiver Wire: Josh Cameron, Konata Mumpfield among top adds"
+                    - generic [ref=e1007]: Justin Boone takes you through his top adds at each position for fantasy football going into Week 13.
+                    - list [ref=e1009]:
+                      - listitem [ref=e1010]:
+                        - generic [ref=e1013]: Yahoo Sports
+                      - listitem [ref=e1014]:
+                        - text: •
+                        - generic [ref=e1018]: 21h ago
+              - listitem [ref=e1019]:
+                - 'link "Fantasy Football: 8 key stats that may go overlooked from Week 12, including Luther Burden III''s route share Joel Smyth highlights eight key stats from Week 12 that may go overlooked for fantasy football. Yahoo Sports • 1d ago" [ref=e1021] [cursor=pointer]':
+                  - /url: https://sports.yahoo.com/fantasy/article/fantasy-football-8-key-stats-that-may-go-overlooked-from-week-12-including-luther-burden-iiis-route-share-182057075.html
+                  - generic [ref=e1027]:
+                    - 'heading "Fantasy Football: 8 key stats that may go overlooked from Week 12, including Luther Burden III''s route share" [level=3] [ref=e1028]':
+                      - generic [ref=e1029]: "Fantasy Football: 8 key stats that may go overlooked from Week 12, including Luther Burden III's route share"
+                    - generic [ref=e1031]: Joel Smyth highlights eight key stats from Week 12 that may go overlooked for fantasy football.
+                    - list [ref=e1033]:
+                      - listitem [ref=e1034]:
+                        - generic [ref=e1037]: Yahoo Sports
+                      - listitem [ref=e1038]:
+                        - text: •
+                        - generic [ref=e1042]: 1d ago
+              - listitem [ref=e1043]:
+                - 'link "Fantasy Football Stock Report: Rhamondre Stevenson, DeVonta Smith among risers after Week 12 Matt Okada goes over his top risers and fallers for fantasy football coming out of Week 12. Yahoo Sports • 1d ago" [ref=e1045] [cursor=pointer]':
+                  - /url: https://sports.yahoo.com/fantasy/article/fantasy-football-stock-report-rhamondre-stevenson-devonta-smith-among-risers-after-week-12-153143916.html
+                  - generic [ref=e1051]:
+                    - 'heading "Fantasy Football Stock Report: Rhamondre Stevenson, DeVonta Smith among risers after Week 12" [level=3] [ref=e1052]':
+                      - generic [ref=e1053]: "Fantasy Football Stock Report: Rhamondre Stevenson, DeVonta Smith among risers after Week 12"
+                    - generic [ref=e1055]: Matt Okada goes over his top risers and fallers for fantasy football coming out of Week 12.
+                    - list [ref=e1057]:
+                      - listitem [ref=e1058]:
+                        - generic [ref=e1061]: Yahoo Sports
+                      - listitem [ref=e1062]:
+                        - text: •
+                        - generic [ref=e1066]: 1d ago
+        - generic [ref=e1069]:
+          - generic [ref=e1072]:
+            - generic [ref=e1073]:
+              - generic [ref=e1074]: A new game for the playoffs
+              - generic [ref=e1075]: Start a playoff league where everyone drafts a fresh team from playoff rosters.
+            - generic [ref=e1076]:
+              - link "Create League" [ref=e1077] [cursor=pointer]:
+                - /url: /f1/reg/cloneleague?pspid=782200945&activity=createleague
+              - button "How It Works" [ref=e1078] [cursor=pointer]
+          - generic [ref=e1082]:
+            - heading "Biggest Blowout of the Week" [level=2] [ref=e1084]
+            - generic [ref=e1085]:
+              - generic [ref=e1086]:
+                - generic [ref=e1087]: Week 12 Results
+                - link "Matchup Recap " [ref=e1088] [cursor=pointer]:
+                  - /url: /f1/765761/recap?week=12&mid1=1&mid2=9
+              - generic [ref=e1089]:
+                - generic [ref=e1091]:
+                  - generic [ref=e1092]:
+                    - link "logo" [ref=e1093] [cursor=pointer]:
+                      - /url: /f1/765761/1
+                      - img "logo" [ref=e1094]
+                    - link "Flowers For Charlie" [ref=e1096] [cursor=pointer]:
+                      - /url: https://football.fantasysports.yahoo.com/f1/765761/1
+                    - generic [ref=e1097]: "--hidden--"
+                  - generic [ref=e1098]: "102.66"
+                - generic [ref=e1100]:
+                  - generic [ref=e1101]:
+                    - link "logo" [ref=e1102] [cursor=pointer]:
+                      - /url: /f1/765761/9
+                      - img "logo" [ref=e1103]
+                    - generic [ref=e1104]:
+                      - text: vs.
+                      - link "Swap's Team" [ref=e1105] [cursor=pointer]:
+                        - /url: https://football.fantasysports.yahoo.com/f1/765761/9
+                    - text: "--hidden--"
+                  - generic [ref=e1106]: "65.20"
+                - generic [ref=e1107]: "+37.46"
+              - link "View All Results »" [ref=e1109] [cursor=pointer]:
+                - /url: /f1/765761/biggest_blowout
+    - contentinfo [ref=e1113]:
+      - generic [ref=e1120]:
+        - list [ref=e1121]:
+          - listitem [ref=e1122]: Yahoo Sports - NBC Sports Network
+          - listitem [ref=e1123]:
+            - text: "-"
+            - link "Paid Fantasy Terms" [ref=e1124] [cursor=pointer]:
+              - /url: https://legal.yahoo.com/us/en/yahoo/terms/product-atos/paidfantasy/index.html
+          - listitem [ref=e1125]:
+            - text: "-"
+            - link "Feedback" [ref=e1126] [cursor=pointer]:
+              - /url: https://yahoo.uservoice.com/forums/206158?auth=yahoo
+          - listitem [ref=e1127]:
+            - text: "-"
+            - link "Terms" [ref=e1128] [cursor=pointer]:
+              - /url: https://guce.yahoo.com/terms?locale=en-US
+            - text: and
+            - link "Privacy Policy" [ref=e1129] [cursor=pointer]:
+              - /url: https://guce.yahoo.com/privacy-policy?locale=en-US
+          - listitem [ref=e1130]:
+            - text: "-"
+            - link "Your Privacy Choices" [ref=e1131] [cursor=pointer]:
+              - /url: https://guce.yahoo.com/state-controls?locale=en-US&state=TX
+          - listitem [ref=e1132]:
+            - text: "-"
+            - link "About Our Ads" [ref=e1133] [cursor=pointer]:
+              - /url: https://legal.yahoo.com/us/en/yahoo/privacy/adinfo/index.html
+          - listitem [ref=e1134]:
+            - text: "-"
+            - link "Help" [ref=e1135] [cursor=pointer]:
+              - /url: https://help.yahoo.com/kb/index?locale=en_US&page=product&y=PROD_SPORTS_FAN_FOOTUS
+        - paragraph [ref=e1136]: Certain Data by Sportradar, Rotowire, BAKER Engine, THE BLITZ and FTN
+        - paragraph [ref=e1137]: Guillotine trademarks are used with Fantasy Life's permission.
+        - paragraph [ref=e1138]: © 2026 Yahoo Fantasy Sports LLC. All rights reserved.

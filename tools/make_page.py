@@ -123,28 +123,27 @@ P = [["Most points — $100", lead(CORE["pts"][0][0]),
      ["Best worst week — $50", lead(CORE["bworst"][0][0]),
       [f"{t} — {v:.2f} (wk{w})" for t, v, w in CORE["bworst"]],
       "A floor, so it only moves down. Ties break on the second-worst week, then "
-      "the third. <b>Week 11 reshuffled the top again.</b> Flush It Down led on "
-      "100.46 and posted 77.26, dropping to seventh; The Nightman Re-Cometh posted "
-      "65.44 and fell to tenth. Omarion my wayward son inherits it on 97.16 — the "
-      "third different leader in three weeks."],
+      "the third. Nobody set a new personal worst in week 12, so this board did not "
+      "move at all \u2014 the first quiet week it has had in a month."],
      ["Best week — $50", lead(CORE["bbest"][0][0]),
       [f"{t} — {v:.2f} (wk{w})" for t, v, w in CORE["bbest"]],
-      "Ties break on the second-highest week, then the third."],
+      "Ties break on the second-highest week, then the third. <b>Week 12 produced the "
+      "season's first 200.</b> Omarion my wayward son put up 200.89 to take this away "
+      "from You Give Love A Brad Name's 192.80, which had led since week 4. Showtime's "
+      "179.34 the same week is the third-highest score anyone has managed \u2014 and it "
+      "lost."],
      ["Most best weeks — $50", lead(CORE["mbest"][0][0]),
       [f"{t} — {n} (wk {', '.join(map(str, ws))}) · {p:.2f} pts in those weeks"
        for t, n, ws, p in CORE["mbest"]],
-      "Ties break on points scored in the weeks that earned the point. "
-      "<b>Flowers For Charlie took week 11 with 139.30</b> to reach two, moving "
-      "into third. The lead is still the Rock You Like a Burrowcane / The Nightman "
-      "Re-Cometh tie at three, where Burrowcane holds it 488.68 to 469.30."]]
+      "Ties break on points scored in the weeks that earned the point. That same 200.89 "
+      "moved Omarion my wayward son to two and into third. Rock You Like a Burrowcane "
+      "and The Nightman Re-Cometh still share the lead at three, with Burrowcane ahead "
+      "488.68 to 469.30."]]
 if BWP:
     P.append(["Best worst player — $50", lead(BWP[0][0]),
               [f"{t} — {p:.2f} ({nm}, {sl}, wk{w})" for t, p, nm, sl, w, *_ in BWP],
-              "Only weeks where you filled every roster spot count. Ties break on "
-              "the second-worst player that week. <b>That tiebreak was needed for "
-              "the first time this week:</b> Flowers For Charlie and Swap's Team "
-              "both landed on 7.50 in week 11, and Flowers takes the higher spot on "
-              "an 8.80 second-worst against 8.00."])
+              "Only weeks where you filled every roster spot count. Ties break on the "
+              "second-worst player that week."])
 
 # ---------- assemble ----------
 src = open(TPL).read()
@@ -190,12 +189,20 @@ REPL = [
     (f"assume they win all\n  {WORDS[NW+1]} matchups <em>and</em> all {WORDS[NW+1]} medians",
      f"assume they win all\n  {WORDS[NW]} matchups <em>and</em> all {WORDS[NW]} medians"),
     (f"weeks {PREV+1} through 14", f"weeks {WK+1} through 14"),
-    ("I simulated one billion ways", f"I simulated {SIMLABEL} ways"),
+    ("I simulated one billion ways the rest of the season could play out, and the odds",
+     "I worked out every single way the rest of the season can play out \u2014 all "
+     "81,432,576 of them \u2014 and the odds"),
+    ("I simulated one billion ways", f"I worked out all {SIMLABEL} ways"),
+    ("from the billion-season simulation", "by counting every possible finish"),
+    ("across a billion seasons", "across every possible finish"),
+    ("across one billion seasons", "across every possible finish"),
     (f'"win out \u2014 all {PG}"', f'"win out \u2014 all {NG}"'),
     (f"c.f.length==={PG}?", f"c.f.length==={NG}?"),
     (f"c.k==={PG}?", f"c.k==={NG}?"),
     ('document.getElementById("help").innerHTML=H.map(([n,r,c,h,items,note])=>\n `<div class="card ${c}"><h3>${n}<span class="rec">${r}</span></h3>\n  <p><span class="pill ${c==="good"?"in":"out"}">${h}</span></p>\n  <ul class="tight">${items.map(i=>`<li>${i}</li>`).join("")}</ul>\n  ${note?`<p>${note}</p>`:""}</div>`).join("");',
      'document.getElementById("help").innerHTML=H.map(([n,r,c,h,items,note,over])=>\n `<div class="card ${c}"><h3>${n}<span class="rec">${r}</span></h3>\n  <p><span class="pill ${c==="good"?"in":"out"}">${h}</span></p>\n  <ul class="tight">${items.map(i=>`<li>${i}</li>`).join("")}</ul>\n  ${over?`<p class="lead">${over}</p>`:""}\n  ${note?`<p>${note}</p>`:""}</div>`).join("");'),
+    ('<span class="wn">${w} wins</span>',
+     '<span class="wn">${w} win${w===1?"":"s"}</span>'),
     ("and the odds\n  below are how often each team finished on each seed",
      "and the odds\n  above are how often each team finished on each seed"),
     ('if(el.length) out+=`<span class="chip e">out of ${el.length>1?"seeds "+el.join(", "):"seed "+el[0]}</span>`;',
@@ -286,8 +293,8 @@ _panel_end = src.index("</div>", src.index('id="clin"', _panel)) + len("</div>")
 _panel_end = src.index("</div>", _panel_end) + len("</div>")
 _card = src[_panel:_panel_end]
 _prose = src[_head_end:_panel]
-assert 'id="clin"' in _card and "Notes on notation" in _prose
 if not _already:
+    assert 'id="clin"' in _card and "Notes on notation" in _prose
     src = src[:_head_end] + "\n  " + _card + _prose.rstrip() + "\n" + src[_panel_end:]
 assert src.index('id="clin"') < src.index("Notes on notation")
 

@@ -86,7 +86,7 @@ def help_for(T):
             break
     if N is None and cap and ok(tuple(cap)):
         N = len(cap)
-    return {"rec": f"{cur[T]}-{22-cur[T]}", "N": N, "perm": perm, "things": cap,
+    return {"rec": f"{cur[T]}-{2*len(F.PLAYED)-cur[T]}", "N": N, "perm": perm, "things": cap,
             "impossible": N is None}
 
 
@@ -95,7 +95,7 @@ def main():
     H = {}
     for T in sorted(names, key=lambda t: -cur[t]):
         if status[T]["6"] == "eliminated":
-            H[T] = {"rec": f"{cur[T]}-{22-cur[T]}", "dead": True}
+            H[T] = {"rec": f"{cur[T]}-{2*len(F.PLAYED)-cur[T]}", "dead": True}
             print(f"  {T:28s} ELIMINATED")
             continue
         h = help_for(T)

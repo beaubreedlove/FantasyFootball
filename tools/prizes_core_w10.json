@@ -2,51 +2,51 @@
  "pts": [
   [
    "Rock You Like a Burrowcane",
-   1443.53
-  ],
-  [
-   "Showtime",
-   1365.66
+   1592.47
   ],
   [
    "Omarion my wayward son",
-   1357.77
+   1558.66
+  ],
+  [
+   "Showtime",
+   1545.0
   ],
   [
    "The Nightman Re-Cometh",
-   1294.62
-  ],
-  [
-   "Flowers For Charlie",
-   1287.44
+   1412.24
   ],
   [
    "You Give Love A Brad Name",
-   1274.45
+   1410.06
+  ],
+  [
+   "Flowers For Charlie",
+   1390.1
   ],
   [
    "Flush It Down",
-   1272.2
+   1382.4
   ],
   [
    "XXI",
-   1237.52
+   1335.14
   ],
   [
    "Jahmyrs For Fears",
-   1182.97
+   1309.01
   ],
   [
    "Chasing Nabors",
-   1174.38
+   1289.08
   ],
   [
    "It's Allen The Hips",
-   1065.3
+   1168.84
   ],
   [
    "Swap's Team",
-   1061.02
+   1126.22
   ]
  ],
  "bworst": [
@@ -113,9 +113,19 @@
  ],
  "bbest": [
   [
+   "Omarion my wayward son",
+   200.89,
+   12
+  ],
+  [
    "You Give Love A Brad Name",
    192.8,
    4
+  ],
+  [
+   "Showtime",
+   179.34,
+   12
   ],
   [
    "Rock You Like a Burrowcane",
@@ -128,11 +138,6 @@
    10
   ],
   [
-   "Showtime",
-   154.5,
-   8
-  ],
-  [
    "Jahmyrs For Fears",
    149.96,
    5
@@ -141,11 +146,6 @@
    "Flush It Down",
    149.06,
    1
-  ],
-  [
-   "Omarion my wayward son",
-   147.56,
-   2
   ],
   [
    "XXI",
@@ -195,6 +195,15 @@
    469.3
   ],
   [
+   "Omarion my wayward son",
+   2,
+   [
+    2,
+    12
+   ],
+   348.45
+  ],
+  [
    "Flowers For Charlie",
    2,
    [
@@ -218,28 +227,20 @@
     8
    ],
    154.5
-  ],
-  [
-   "Omarion my wayward son",
-   1,
-   [
-    2
-   ],
-   147.56
   ]
  ],
  "rec": {
-  "Chasing Nabors": "8-14",
-  "Flowers For Charlie": "15-7",
-  "Flush It Down": "13-9",
-  "It's Allen The Hips": "3-19",
-  "Jahmyrs For Fears": "9-13",
-  "Omarion my wayward son": "15-7",
-  "Rock You Like a Burrowcane": "18-4",
-  "Showtime": "17-5",
-  "Swap's Team": "7-15",
-  "The Nightman Re-Cometh": "12-10",
-  "XXI": "9-13",
-  "You Give Love A Brad Name": "6-16"
+  "Chasing Nabors": "8-16",
+  "Flowers For Charlie": "16-8",
+  "Flush It Down": "14-10",
+  "It's Allen The Hips": "3-21",
+  "Jahmyrs For Fears": "10-14",
+  "Omarion my wayward son": "17-7",
+  "Rock You Like a Burrowcane": "20-4",
+  "Showtime": "18-6",
+  "Swap's Team": "7-17",
+  "The Nightman Re-Cometh": "14-10",
+  "XXI": "9-15",
+  "You Give Love A Brad Name": "8-16"
  }
 }

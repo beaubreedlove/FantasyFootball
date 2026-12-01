@@ -1,178 +1,45 @@
 {
  "Jahmyrs For Fears": {
-  "rec": "9-13",
+  "rec": "10-14",
   "N": 1,
   "perm": [
+   "Flowers For Charlie",
+   "Omarion my wayward son",
    "Rock You Like a Burrowcane",
    "Showtime"
   ],
   "things": [
-   [
-    "The Nightman Re-Cometh",
-    3,
-    null
-   ],
    [
     "Flush It Down",
     4,
     null
    ],
    [
-    "Flowers For Charlie",
-    6,
-    14
-   ],
-   [
-    "Omarion my wayward son",
-    6,
+    "The Nightman Re-Cometh",
+    4,
     null
    ]
   ],
   "impossible": false
  },
  "XXI": {
-  "rec": "9-13",
-  "N": 2,
-  "perm": [
-   "Rock You Like a Burrowcane",
-   "Showtime"
-  ],
-  "things": [
-   [
-    "Jahmyrs For Fears",
-    1,
-    null
-   ],
-   [
-    "The Nightman Re-Cometh",
-    3,
-    14
-   ],
-   [
-    "Flush It Down",
-    4,
-    12
-   ],
-   [
-    "Flowers For Charlie",
-    6,
-    null
-   ],
-   [
-    "Omarion my wayward son",
-    6,
-    null
-   ]
-  ],
-  "impossible": false
+  "rec": "9-15",
+  "dead": true
  },
  "Chasing Nabors": {
-  "rec": "8-14",
-  "N": 2,
-  "perm": [
-   "Flowers For Charlie",
-   "Omarion my wayward son",
-   "Rock You Like a Burrowcane",
-   "Showtime"
-  ],
-  "things": [
-   [
-    "Jahmyrs For Fears",
-    1,
-    null
-   ],
-   [
-    "The Nightman Re-Cometh",
-    4,
-    12
-   ],
-   [
-    "Flush It Down",
-    5,
-    14
-   ]
-  ],
-  "impossible": false
- },
- "Swap's Team": {
-  "rec": "7-15",
-  "N": 4,
-  "perm": [
-   "Flowers For Charlie",
-   "Omarion my wayward son",
-   "Rock You Like a Burrowcane",
-   "Showtime"
-  ],
-  "things": [
-   [
-    "Chasing Nabors",
-    1,
-    null
-   ],
-   [
-    "Jahmyrs For Fears",
-    2,
-    13
-   ],
-   [
-    "XXI",
-    2,
-    null
-   ],
-   [
-    "The Nightman Re-Cometh",
-    5,
-    null
-   ],
-   [
-    "Flush It Down",
-    6,
-    null
-   ]
-  ],
-  "impossible": false
+  "rec": "8-16",
+  "dead": true
  },
  "You Give Love A Brad Name": {
-  "rec": "6-16",
-  "N": 5,
-  "perm": [
-   "Flowers For Charlie",
-   "Flush It Down",
-   "Omarion my wayward son",
-   "Rock You Like a Burrowcane",
-   "Showtime"
-  ],
-  "things": [
-   [
-    "Swap's Team",
-    1,
-    null
-   ],
-   [
-    "Chasing Nabors",
-    2,
-    null
-   ],
-   [
-    "Jahmyrs For Fears",
-    3,
-    null
-   ],
-   [
-    "XXI",
-    3,
-    null
-   ],
-   [
-    "The Nightman Re-Cometh",
-    6,
-    null
-   ]
-  ],
-  "impossible": false
+  "rec": "8-16",
+  "dead": true
+ },
+ "Swap's Team": {
+  "rec": "7-17",
+  "dead": true
  },
  "It's Allen The Hips": {
-  "rec": "3-19",
+  "rec": "3-21",
   "dead": true
  }
 }

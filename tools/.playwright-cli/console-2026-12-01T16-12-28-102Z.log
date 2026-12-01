@@ -1,0 +1,9 @@
+[     236ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://football.fantasysports.yahoo.com/f1/765761:0
+[     436ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ :0
+[     438ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ :0
+[     439ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ :0
+[     465ms] [WARNING] OathGUCE 1.0.752: Banner not enabled for this jurisdiction or host. Unable to continue. Fix: http://yo/guce-js-define @ https://s.yimg.com/oa/consent.js:1
+[     659ms] [WARNING] Failed to execute 'write' on 'Document': It isn't possible to write into a document from an asynchronously-loaded external script unless it is explicitly opened. @ :0
+[     672ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ :0
+[     767ms] [WARNING] [GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://s.yimg.com/du/ay/wnsrvbjmeprtfrnfx.js:222

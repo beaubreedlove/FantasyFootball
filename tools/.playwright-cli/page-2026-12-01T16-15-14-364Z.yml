@@ -1,0 +1,1500 @@
+- generic [ref=e3]:
+  - banner [ref=e8]:
+    - generic [ref=e9]:
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - generic [ref=e13]:
+            - heading "Yahoo Sports" [level=1] [ref=e14]
+            - link "Yahoo Sports" [ref=e15] [cursor=pointer]:
+              - /url: https://sports.yahoo.com/
+              - img [ref=e16]
+              - text: Yahoo Sports
+          - search [ref=e20]:
+            - generic [ref=e21]: Search query
+            - combobox "Search query" [ref=e22]
+            - generic:
+              - img
+            - button "Search" [ref=e24] [cursor=pointer]:
+              - img [ref=e25]
+        - navigation [ref=e28]:
+          - list [ref=e29]:
+            - listitem [ref=e30]:
+              - link "Home" [ref=e31] [cursor=pointer]:
+                - /url: https://www.yahoo.com/
+            - listitem [ref=e32]:
+              - link "News" [ref=e33] [cursor=pointer]:
+                - /url: https://www.yahoo.com/news/
+            - listitem [ref=e34]:
+              - link "Finance" [ref=e35] [cursor=pointer]:
+                - /url: https://finance.yahoo.com/
+            - listitem [ref=e36]:
+              - link "Sports" [ref=e37] [cursor=pointer]:
+                - /url: https://sports.yahoo.com/
+            - listitem [ref=e38]:
+              - button "More" [ref=e39] [cursor=pointer]:
+                - generic [ref=e40]: More
+                - img [ref=e41]
+        - toolbar [ref=e43]:
+          - link "Check your mail" [ref=e47] [cursor=pointer]:
+            - /url: https://mail.yahoo.com/
+            - img [ref=e48]
+            - generic [ref=e51]: Mail
+          - link "Sign in" [ref=e55] [cursor=pointer]:
+            - /url: https://login.yahoo.com/?.lang=en-US&src=sports&.done=https%3A%2F%2Ffootball.fantasysports.yahoo.com%2Ff1%2F765761%2F5%3Fweek%3D9&pspid=782200906&activity=ybar-signin
+      - generic [ref=e58]:
+        - link "Fantasy Football" [ref=e59] [cursor=pointer]:
+          - /url: https://football.fantasysports.yahoo.com
+          - img [ref=e60]
+          - text: Fantasy Football
+        - img [ref=e61]
+        - link "Sign Up Now" [ref=e63] [cursor=pointer]:
+          - /url: /f1/signup
+        - link "2026 Rankings" [ref=e64] [cursor=pointer]:
+          - /url: /f1/draftanalysis
+        - link "Mock Draft Lobby" [ref=e65] [cursor=pointer]:
+          - /url: /f1/mock_lobby
+        - link "More" [ref=e66] [cursor=pointer]:
+          - /url: /f1
+        - list [ref=e69]:
+          - listitem [ref=e70]:
+            - link "Fantasy" [ref=e73] [cursor=pointer]:
+              - /url: https://sports.yahoo.com/fantasy/
+              - img [ref=e75]
+              - text: Fantasy
+              - img [ref=e77]
+          - listitem [ref=e79]:
+            - link "Network" [ref=e82] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e84]
+              - text: Network
+              - img [ref=e86]
+          - listitem [ref=e88]:
+            - link "Fantasy Plus" [ref=e92] [cursor=pointer]:
+              - /url: https://fantasysports.yahoo.com/lp/plus?ncid=navbar
+              - img [ref=e93]
+              - generic [ref=e95]: Fantasy Plus
+  - generic [ref=e99]:
+    - banner [ref=e100]:
+      - heading "Yahoo Sports Fantasy Football" [level=2] [ref=e103]:
+        - link "Yahoo Sports Fantasy Football" [ref=e104] [cursor=pointer]:
+          - /url: /f1
+    - generic [ref=e113]:
+      - generic [ref=e122]:
+        - generic [ref=e124]:
+          - img "Team logo" [ref=e127]
+          - generic [ref=e128]:
+            - list [ref=e131]:
+              - listitem [ref=e132]:
+                - generic [ref=e133]: Rock You Like a Burrowcane
+            - list [ref=e135]:
+              - listitem [ref=e136]: "--hidden-- (Since '14)"
+              - listitem [ref=e137]:
+                - link "Gold 792 (+21)" [ref=e138] [cursor=pointer]:
+                  - /url: "#"
+        - generic [ref=e139]:
+          - generic [ref=e140]:
+            - generic [ref=e141]:
+              - text: 20-4-0
+              - emphasis [ref=e142]:
+                - text: "1"
+                - superscript [ref=e143]: st
+                - text: Place
+            - generic [ref=e144]:
+              - text: 1,592.47
+              - emphasis [ref=e145]:
+                - text: Total Points (1
+                - superscript [ref=e146]: st
+                - text: )
+          - generic [ref=e147]:
+            - list [ref=e148]:
+              - listitem [ref=e149]:
+                - link "VS 1" [ref=e150] [cursor=pointer]:
+                  - /url: "#matchup-1"
+              - listitem [ref=e151]:
+                - link "Median" [ref=e152] [cursor=pointer]:
+                  - /url: "#matchup-median"
+            - generic [ref=e154]:
+              - generic [ref=e155]:
+                - generic [ref=e156]:
+                  - text: Week 9 vs
+                  - link "XXI" [ref=e157] [cursor=pointer]:
+                    - /url: https://football.fantasysports.yahoo.com/f1/765761/4
+                  - text: • 8
+                  - superscript [ref=e158]: th
+                - list [ref=e159]:
+                  - listitem [ref=e160] [cursor=pointer]:
+                    - generic [ref=e161]:
+                      - generic [ref=e163]:
+                        - link "logo" [ref=e167]:
+                          - /url: /f1/765761/5
+                          - img "logo" [ref=e168]
+                        - generic [ref=e170]:
+                          - generic [ref=e171]: "161.64"
+                          - generic [ref=e172]: "128.93"
+                      - generic [ref=e174]: vs
+                      - generic [ref=e176]:
+                        - generic [ref=e178]:
+                          - generic [ref=e179]: "90.68"
+                          - generic [ref=e180]: "101.51"
+                        - link "logo" [ref=e184]:
+                          - /url: /f1/765761/4
+                          - img "logo" [ref=e185]
+              - generic [ref=e187]:
+                - generic [ref=e188]: Won Week 12 vs Jahmyrs For Fears
+                - link "Recap" [ref=e189] [cursor=pointer]:
+                  - /url: /f1/765761/recap?week=12&mid1=5&mid2=11
+      - generic [ref=e190]:
+        - generic [ref=e191]:
+          - generic [ref=e192]:
+            - generic [ref=e193]:
+              - generic "Week 9" [ref=e196]:
+                - link "" [ref=e197] [cursor=pointer]:
+                  - /url: https://football.fantasysports.yahoo.com/f1/765761/5/team?&week=8
+                - link "Week 9" [ref=e198] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e200]: Week 9
+                - link "" [ref=e201] [cursor=pointer]:
+                  - /url: https://football.fantasysports.yahoo.com/f1/765761/5/team?&week=10
+              - list [ref=e203]:
+                - listitem [ref=e204]:
+                  - link "Stats" [ref=e205] [cursor=pointer]:
+                    - /url: https://football.fantasysports.yahoo.com/f1/765761/5?week=9&stat1=S
+            - link "Compare My Team" [ref=e209] [cursor=pointer]:
+              - /url: /f1/765761/players?myteam=1&status=5
+          - generic [ref=e211]:
+            - table "Rock You Like a Burrowcane's Offense roster for week 9." [ref=e213]:
+              - caption:
+                - generic [ref=e214]: Rock You Like a Burrowcane's Offense roster for week 9.
+              - rowgroup [ref=e215]:
+                - row "Fantasy Trends Passing Rushing Receiving Return Misc Fumbles" [ref=e216]:
+                  - columnheader [ref=e217]
+                  - columnheader [ref=e219]
+                  - columnheader "Action" [ref=e221]
+                  - columnheader "Bye" [ref=e223]
+                  - columnheader "Fantasy" [ref=e225]:
+                    - generic [ref=e226]: Fantasy
+                  - columnheader "Trends" [ref=e227]:
+                    - generic [ref=e228]: Trends
+                  - columnheader "Passing" [ref=e229]:
+                    - generic [ref=e230]: Passing
+                  - columnheader "Rushing" [ref=e231]:
+                    - generic [ref=e232]: Rushing
+                  - columnheader "Receiving" [ref=e233]:
+                    - generic [ref=e234]: Receiving
+                  - columnheader "Return" [ref=e235]:
+                    - generic [ref=e236]: Return
+                  - columnheader "Misc" [ref=e237]:
+                    - generic [ref=e238]: Misc
+                  - columnheader "Fumbles" [ref=e239]:
+                    - generic [ref=e240]: Fumbles
+                  - columnheader [ref=e241]
+                - row "Pos Offense Action Bye Fan Pts Proj Pts % Start % Ros Yds TD Int Sack Pick Six 1st Downs Att* Yds TD 1st Downs Tgt* Rec* Yds TD 1st Downs Yds TD 2PT Tot Lost" [ref=e242]:
+                  - columnheader "Pos" [ref=e243]:
+                    - generic [ref=e244]: Pos
+                  - columnheader "Offense" [ref=e245]:
+                    - generic [ref=e246]: Offense
+                  - columnheader "Action" [ref=e247]:
+                    - generic [ref=e248]: Action
+                  - columnheader "Bye" [ref=e249]:
+                    - generic [ref=e250]: Bye
+                  - columnheader "Fan Pts" [ref=e251]:
+                    - generic [ref=e252]: Fan Pts
+                  - columnheader "Proj Pts" [ref=e253]:
+                    - generic [ref=e254]: Proj Pts
+                  - columnheader "% Start" [ref=e255]:
+                    - generic [ref=e256]: "% Start"
+                  - columnheader "% Ros" [ref=e257]:
+                    - generic [ref=e258]: "% Ros"
+                  - columnheader "Yds" [ref=e259]:
+                    - generic [ref=e260]: Yds
+                  - columnheader "TD" [ref=e261]:
+                    - generic [ref=e262]: TD
+                  - columnheader "Int" [ref=e263]:
+                    - generic [ref=e264]: Int
+                  - columnheader "Sack" [ref=e265]:
+                    - generic [ref=e266]: Sack
+                  - columnheader "Pick Six" [ref=e267]:
+                    - generic [ref=e268]: Pick Six
+                  - columnheader "1st Downs" [ref=e269]:
+                    - generic [ref=e270]: 1st Downs
+                  - columnheader "Att*" [ref=e271]:
+                    - generic [ref=e272]: Att*
+                  - columnheader "Yds" [ref=e273]:
+                    - generic [ref=e274]: Yds
+                  - columnheader "TD" [ref=e275]:
+                    - generic [ref=e276]: TD
+                  - columnheader "1st Downs" [ref=e277]:
+                    - generic [ref=e278]: 1st Downs
+                  - columnheader "Tgt*" [ref=e279]:
+                    - generic [ref=e280]: Tgt*
+                  - columnheader "Rec*" [ref=e281]:
+                    - generic [ref=e282]: Rec*
+                  - columnheader "Yds" [ref=e283]:
+                    - generic [ref=e284]: Yds
+                  - columnheader "TD" [ref=e285]:
+                    - generic [ref=e286]: TD
+                  - columnheader "1st Downs" [ref=e287]:
+                    - generic [ref=e288]: 1st Downs
+                  - columnheader "Yds" [ref=e289]:
+                    - generic [ref=e290]: Yds
+                  - columnheader "TD" [ref=e291]:
+                    - generic [ref=e292]: TD
+                  - columnheader "2PT" [ref=e293]:
+                    - generic [ref=e294]: 2PT
+                  - columnheader "Tot" [ref=e295]:
+                    - generic [ref=e296]: Tot
+                  - columnheader "Lost" [ref=e297]:
+                    - generic [ref=e298]: Lost
+                  - columnheader [ref=e299]
+              - rowgroup [ref=e300]:
+                - row "QB Joe Burrow Joe BurrowQ Open player notes for Joe Burrow Cin - QB Final W 34-17 @ Atl   6 29.04 20.36 93% 100% 271 3 0 2 0 15 3 7 1 1 0 0 0 0 0 0 0 0 0 0" [ref=e301]:
+                  - cell "QB" [ref=e302]:
+                    - generic [ref=e304]: QB
+                  - cell "Joe Burrow Joe BurrowQ Open player notes for Joe Burrow Cin - QB Final W 34-17 @ Atl" [ref=e305]:
+                    - generic [ref=e307]:
+                      - img "Joe Burrow" [ref=e309]
+                      - generic [ref=e312]:
+                        - generic [ref=e313]:
+                          - link "Joe Burrow" [ref=e314] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/32671
+                          - generic [ref=e315]: Q
+                          - link "Open player notes for Joe Burrow" [ref=e317] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/32671/news
+                            - generic "button" [ref=e318]: New Player Note
+                          - generic [ref=e319]: Cin - QB
+                        - generic [ref=e321]:
+                          - link "Final W 34-17 @" [ref=e322] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/cincinnati-bengals-atlanta-falcons-20261108001/
+                          - link "Atl" [ref=e323] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=QB&ntid=1
+                  - cell "" [ref=e324]:
+                    - generic [ref=e325]: 
+                  - cell "" [ref=e326]:
+                    - link "" [ref=e328] [cursor=pointer]:
+                      - /url: ""
+                  - cell "6" [ref=e329]:
+                    - generic [ref=e330]: "6"
+                  - cell "29.04" [ref=e331]:
+                    - link "29.04" [ref=e333] [cursor=pointer]:
+                      - /url: "#pps-32671"
+                  - cell "20.36" [ref=e334]:
+                    - generic [ref=e335]: "20.36"
+                  - cell "93%" [ref=e336]:
+                    - generic [ref=e337]: 93%
+                  - cell "100%" [ref=e338]:
+                    - generic [ref=e339]: 100%
+                  - cell "271" [ref=e340]:
+                    - generic [ref=e341]: "271"
+                  - cell "3" [ref=e342]:
+                    - generic [ref=e343]: "3"
+                  - cell "0" [ref=e344]:
+                    - generic [ref=e345]: "0"
+                  - cell "2" [ref=e346]:
+                    - generic [ref=e347]: "2"
+                  - cell "0" [ref=e348]:
+                    - generic [ref=e349]: "0"
+                  - cell "15" [ref=e350]:
+                    - generic [ref=e351]: "15"
+                  - cell "3" [ref=e352]:
+                    - generic [ref=e353]: "3"
+                  - cell "7" [ref=e354]:
+                    - generic [ref=e355]: "7"
+                  - cell "1" [ref=e356]:
+                    - generic [ref=e357]: "1"
+                  - cell "1" [ref=e358]:
+                    - generic [ref=e359]: "1"
+                  - cell "0" [ref=e360]:
+                    - generic [ref=e361]: "0"
+                  - cell "0" [ref=e362]:
+                    - generic [ref=e363]: "0"
+                  - cell "0" [ref=e364]:
+                    - generic [ref=e365]: "0"
+                  - cell "0" [ref=e366]:
+                    - generic [ref=e367]: "0"
+                  - cell "0" [ref=e368]:
+                    - generic [ref=e369]: "0"
+                  - cell "0" [ref=e370]:
+                    - generic [ref=e371]: "0"
+                  - cell "0" [ref=e372]:
+                    - generic [ref=e373]: "0"
+                  - cell "0" [ref=e374]:
+                    - generic [ref=e375]: "0"
+                  - cell "0" [ref=e376]:
+                    - generic [ref=e377]: "0"
+                  - cell "0" [ref=e378]:
+                    - generic [ref=e379]: "0"
+                  - cell [ref=e380]
+                - row "RB Bucky Irving Bucky Irving Video Forecast Open player notes for Bucky Irving TB - RB Final L 24-27 @ Chi   10 27.50 17.76 93% 98% 0 0 0 0 0 0 20 97 2 5 5 4 28 0 1 0 0 0 1 0" [ref=e381]:
+                  - cell "RB" [ref=e382]:
+                    - generic [ref=e384]: RB
+                  - cell "Bucky Irving Bucky Irving Video Forecast Open player notes for Bucky Irving TB - RB Final L 24-27 @ Chi" [ref=e385]:
+                    - generic [ref=e387]:
+                      - img "Bucky Irving" [ref=e389]
+                      - generic [ref=e392]:
+                        - generic [ref=e393]:
+                          - link "Bucky Irving" [ref=e394] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/40993
+                          - generic [ref=e395]:
+                            - link "Video Forecast" [ref=e397] [cursor=pointer]:
+                              - /url: "#"
+                            - link "Open player notes for Bucky Irving" [ref=e398] [cursor=pointer]:
+                              - /url: https://sports.yahoo.com/nfl/players/40993/news
+                              - generic "button" [ref=e399]: New Player Note
+                          - generic [ref=e400]: TB - RB
+                        - generic [ref=e402]:
+                          - link "Final L 24-27 @" [ref=e403] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/tampa-bay-buccaneers-chicago-bears-20261108003/
+                          - link "Chi" [ref=e404] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=RB&ntid=3
+                  - cell "" [ref=e405]:
+                    - generic [ref=e406]: 
+                  - cell "" [ref=e407]:
+                    - link "" [ref=e409] [cursor=pointer]:
+                      - /url: ""
+                  - cell "10" [ref=e410]:
+                    - generic [ref=e411]: "10"
+                  - cell "27.50" [ref=e412]:
+                    - link "27.50" [ref=e414] [cursor=pointer]:
+                      - /url: "#pps-40993"
+                  - cell "17.76" [ref=e415]:
+                    - generic [ref=e416]: "17.76"
+                  - cell "93%" [ref=e417]:
+                    - generic [ref=e418]: 93%
+                  - cell "98%" [ref=e419]:
+                    - generic [ref=e420]: 98%
+                  - cell "0" [ref=e421]:
+                    - generic [ref=e422]: "0"
+                  - cell "0" [ref=e423]:
+                    - generic [ref=e424]: "0"
+                  - cell "0" [ref=e425]:
+                    - generic [ref=e426]: "0"
+                  - cell "0" [ref=e427]:
+                    - generic [ref=e428]: "0"
+                  - cell "0" [ref=e429]:
+                    - generic [ref=e430]: "0"
+                  - cell "0" [ref=e431]:
+                    - generic [ref=e432]: "0"
+                  - cell "20" [ref=e433]:
+                    - generic [ref=e434]: "20"
+                  - cell "97" [ref=e435]:
+                    - generic [ref=e436]: "97"
+                  - cell "2" [ref=e437]:
+                    - generic [ref=e438]: "2"
+                  - cell "5" [ref=e439]:
+                    - generic [ref=e440]: "5"
+                  - cell "5" [ref=e441]:
+                    - generic [ref=e442]: "5"
+                  - cell "4" [ref=e443]:
+                    - generic [ref=e444]: "4"
+                  - cell "28" [ref=e445]:
+                    - generic [ref=e446]: "28"
+                  - cell "0" [ref=e447]:
+                    - generic [ref=e448]: "0"
+                  - cell "1" [ref=e449]:
+                    - generic [ref=e450]: "1"
+                  - cell "0" [ref=e451]:
+                    - generic [ref=e452]: "0"
+                  - cell "0" [ref=e453]:
+                    - generic [ref=e454]: "0"
+                  - cell "0" [ref=e455]:
+                    - generic [ref=e456]: "0"
+                  - cell "1" [ref=e457]:
+                    - generic [ref=e458]: "1"
+                  - cell "0" [ref=e459]:
+                    - generic [ref=e460]: "0"
+                  - cell [ref=e461]
+                - row "RB Kenneth Walker III Kenneth Walker III Open player notes for Kenneth Walker III KC - RB Final W 35-12 vs NYJ   5 37.30 24.25 99% 100% 0 0 0 0 0 0 18 102 1 5 4 4 41 2 3 0 0 0 0 0" [ref=e462]:
+                  - cell "RB" [ref=e463]:
+                    - generic [ref=e465]: RB
+                  - cell "Kenneth Walker III Kenneth Walker III Open player notes for Kenneth Walker III KC - RB Final W 35-12 vs NYJ" [ref=e466]:
+                    - generic [ref=e468]:
+                      - img "Kenneth Walker III" [ref=e470]
+                      - generic [ref=e473]:
+                        - generic [ref=e474]:
+                          - link "Kenneth Walker III" [ref=e475] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/33996
+                          - link "Open player notes for Kenneth Walker III" [ref=e477] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/33996/news
+                            - generic "button" [ref=e478]: New Player Note
+                          - generic [ref=e479]: KC - RB
+                        - generic [ref=e481]:
+                          - link "Final W 35-12 vs" [ref=e482] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/new-york-jets-kansas-city-chiefs-20261108012/
+                          - link "NYJ" [ref=e483] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=RB&ntid=20
+                  - cell "" [ref=e484]:
+                    - generic [ref=e485]: 
+                  - cell "" [ref=e486]:
+                    - link "" [ref=e488] [cursor=pointer]:
+                      - /url: ""
+                  - cell "5" [ref=e489]:
+                    - generic [ref=e490]: "5"
+                  - cell "37.30" [ref=e491]:
+                    - link "37.30" [ref=e493] [cursor=pointer]:
+                      - /url: "#pps-33996"
+                  - cell "24.25" [ref=e494]:
+                    - generic [ref=e495]: "24.25"
+                  - cell "99%" [ref=e496]:
+                    - generic [ref=e497]: 99%
+                  - cell "100%" [ref=e498]:
+                    - generic [ref=e499]: 100%
+                  - cell "0" [ref=e500]:
+                    - generic [ref=e501]: "0"
+                  - cell "0" [ref=e502]:
+                    - generic [ref=e503]: "0"
+                  - cell "0" [ref=e504]:
+                    - generic [ref=e505]: "0"
+                  - cell "0" [ref=e506]:
+                    - generic [ref=e507]: "0"
+                  - cell "0" [ref=e508]:
+                    - generic [ref=e509]: "0"
+                  - cell "0" [ref=e510]:
+                    - generic [ref=e511]: "0"
+                  - cell "18" [ref=e512]:
+                    - generic [ref=e513]: "18"
+                  - cell "102" [ref=e514]:
+                    - generic [ref=e515]: "102"
+                  - cell "1" [ref=e516]:
+                    - generic [ref=e517]: "1"
+                  - cell "5" [ref=e518]:
+                    - generic [ref=e519]: "5"
+                  - cell "4" [ref=e520]:
+                    - generic [ref=e521]: "4"
+                  - cell "4" [ref=e522]:
+                    - generic [ref=e523]: "4"
+                  - cell "41" [ref=e524]:
+                    - generic [ref=e525]: "41"
+                  - cell "2" [ref=e526]:
+                    - generic [ref=e527]: "2"
+                  - cell "3" [ref=e528]:
+                    - generic [ref=e529]: "3"
+                  - cell "0" [ref=e530]:
+                    - generic [ref=e531]: "0"
+                  - cell "0" [ref=e532]:
+                    - generic [ref=e533]: "0"
+                  - cell "0" [ref=e534]:
+                    - generic [ref=e535]: "0"
+                  - cell "0" [ref=e536]:
+                    - generic [ref=e537]: "0"
+                  - cell "0" [ref=e538]:
+                    - generic [ref=e539]: "0"
+                  - cell [ref=e540]
+                - row "WR CeeDee Lamb CeeDee Lamb Open player notes for CeeDee Lamb Dal - WR Final W 27-23 @ Ind   14 26.50 18.37 100% 100% 0 0 0 0 0 0 0 0 0 0 16 10 195 1 4 0 0 0 1 1" [ref=e541]:
+                  - cell "WR" [ref=e542]:
+                    - generic [ref=e544]: WR
+                  - cell "CeeDee Lamb CeeDee Lamb Open player notes for CeeDee Lamb Dal - WR Final W 27-23 @ Ind" [ref=e545]:
+                    - generic [ref=e547]:
+                      - img "CeeDee Lamb" [ref=e549]
+                      - generic [ref=e552]:
+                        - generic [ref=e553]:
+                          - link "CeeDee Lamb" [ref=e554] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/32687
+                          - link "Open player notes for CeeDee Lamb" [ref=e556] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/32687/news
+                            - generic "button" [ref=e557]: Player Note
+                          - generic [ref=e558]: Dal - WR
+                        - generic [ref=e560]:
+                          - link "Final W 27-23 @" [ref=e561] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/dallas-cowboys-indianapolis-colts-20261108011/
+                          - link "Ind" [ref=e562] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=WR&ntid=11
+                  - cell "" [ref=e563]:
+                    - generic [ref=e564]: 
+                  - cell "" [ref=e565]:
+                    - link "" [ref=e567] [cursor=pointer]:
+                      - /url: ""
+                  - cell "14" [ref=e568]:
+                    - generic [ref=e569]: "14"
+                  - cell "26.50" [ref=e570]:
+                    - link "26.50" [ref=e572] [cursor=pointer]:
+                      - /url: "#pps-32687"
+                  - cell "18.37" [ref=e573]:
+                    - generic [ref=e574]: "18.37"
+                  - cell "100%" [ref=e575]:
+                    - generic [ref=e576]: 100%
+                  - cell "100%" [ref=e577]:
+                    - generic [ref=e578]: 100%
+                  - cell "0" [ref=e579]:
+                    - generic [ref=e580]: "0"
+                  - cell "0" [ref=e581]:
+                    - generic [ref=e582]: "0"
+                  - cell "0" [ref=e583]:
+                    - generic [ref=e584]: "0"
+                  - cell "0" [ref=e585]:
+                    - generic [ref=e586]: "0"
+                  - cell "0" [ref=e587]:
+                    - generic [ref=e588]: "0"
+                  - cell "0" [ref=e589]:
+                    - generic [ref=e590]: "0"
+                  - cell "0" [ref=e591]:
+                    - generic [ref=e592]: "0"
+                  - cell "0" [ref=e593]:
+                    - generic [ref=e594]: "0"
+                  - cell "0" [ref=e595]:
+                    - generic [ref=e596]: "0"
+                  - cell "0" [ref=e597]:
+                    - generic [ref=e598]: "0"
+                  - cell "16" [ref=e599]:
+                    - generic [ref=e600]: "16"
+                  - cell "10" [ref=e601]:
+                    - generic [ref=e602]: "10"
+                  - cell "195" [ref=e603]:
+                    - generic [ref=e604]: "195"
+                  - cell "1" [ref=e605]:
+                    - generic [ref=e606]: "1"
+                  - cell "4" [ref=e607]:
+                    - generic [ref=e608]: "4"
+                  - cell "0" [ref=e609]:
+                    - generic [ref=e610]: "0"
+                  - cell "0" [ref=e611]:
+                    - generic [ref=e612]: "0"
+                  - cell "0" [ref=e613]:
+                    - generic [ref=e614]: "0"
+                  - cell "1" [ref=e615]:
+                    - generic [ref=e616]: "1"
+                  - cell "1" [ref=e617]:
+                    - generic [ref=e618]: "1"
+                  - cell [ref=e619]
+                - row "WR Tre Tucker Tre Tucker Open player notes for Tre Tucker LV - WR Final L 17-38 @ SF   13 8.50 9.05 29% 69% 0 0 0 0 0 0 0 0 0 0 8 4 55 0 3 0 0 0 0 0" [ref=e620]:
+                  - cell "WR" [ref=e621]:
+                    - generic [ref=e623]: WR
+                  - cell "Tre Tucker Tre Tucker Open player notes for Tre Tucker LV - WR Final L 17-38 @ SF" [ref=e624]:
+                    - generic [ref=e626]:
+                      - img "Tre Tucker" [ref=e628]
+                      - generic [ref=e631]:
+                        - generic [ref=e632]:
+                          - link "Tre Tucker" [ref=e633] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/40114
+                          - link "Open player notes for Tre Tucker" [ref=e635] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/40114/news
+                            - generic "button" [ref=e636]: New Player Note
+                          - generic [ref=e637]: LV - WR
+                        - generic [ref=e639]:
+                          - link "Final L 17-38 @" [ref=e640] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/las-vegas-raiders-san-francisco-49ers-20261108025/
+                          - link "SF" [ref=e641] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=WR&ntid=25
+                  - cell "" [ref=e642]:
+                    - generic [ref=e643]: 
+                  - cell "" [ref=e644]:
+                    - link "" [ref=e646] [cursor=pointer]:
+                      - /url: ""
+                  - cell "13" [ref=e647]:
+                    - generic [ref=e648]: "13"
+                  - cell "8.50" [ref=e649]:
+                    - link "8.50" [ref=e651] [cursor=pointer]:
+                      - /url: "#pps-40114"
+                  - cell "9.05" [ref=e652]:
+                    - generic [ref=e653]: "9.05"
+                  - cell "29%" [ref=e654]:
+                    - generic [ref=e655]: 29%
+                  - cell "69%" [ref=e656]:
+                    - generic [ref=e657]: 69%
+                  - cell "0" [ref=e658]:
+                    - generic [ref=e659]: "0"
+                  - cell "0" [ref=e660]:
+                    - generic [ref=e661]: "0"
+                  - cell "0" [ref=e662]:
+                    - generic [ref=e663]: "0"
+                  - cell "0" [ref=e664]:
+                    - generic [ref=e665]: "0"
+                  - cell "0" [ref=e666]:
+                    - generic [ref=e667]: "0"
+                  - cell "0" [ref=e668]:
+                    - generic [ref=e669]: "0"
+                  - cell "0" [ref=e670]:
+                    - generic [ref=e671]: "0"
+                  - cell "0" [ref=e672]:
+                    - generic [ref=e673]: "0"
+                  - cell "0" [ref=e674]:
+                    - generic [ref=e675]: "0"
+                  - cell "0" [ref=e676]:
+                    - generic [ref=e677]: "0"
+                  - cell "8" [ref=e678]:
+                    - generic [ref=e679]: "8"
+                  - cell "4" [ref=e680]:
+                    - generic [ref=e681]: "4"
+                  - cell "55" [ref=e682]:
+                    - generic [ref=e683]: "55"
+                  - cell "0" [ref=e684]:
+                    - generic [ref=e685]: "0"
+                  - cell "3" [ref=e686]:
+                    - generic [ref=e687]: "3"
+                  - cell "0" [ref=e688]:
+                    - generic [ref=e689]: "0"
+                  - cell "0" [ref=e690]:
+                    - generic [ref=e691]: "0"
+                  - cell "0" [ref=e692]:
+                    - generic [ref=e693]: "0"
+                  - cell "0" [ref=e694]:
+                    - generic [ref=e695]: "0"
+                  - cell "0" [ref=e696]:
+                    - generic [ref=e697]: "0"
+                  - cell [ref=e698]
+                - row "TE Trey McBride Trey McBride Open player notes for Trey McBride Ari - TE Final L 3-17 @ Sea   14 6.40 10.34 98% 100% 0 0 0 0 0 0 0 0 0 0 8 7 54 0 2 0 0 0 1 0" [ref=e699]:
+                  - cell "TE" [ref=e700]:
+                    - generic [ref=e702]: TE
+                  - cell "Trey McBride Trey McBride Open player notes for Trey McBride Ari - TE Final L 3-17 @ Sea" [ref=e703]:
+                    - generic [ref=e705]:
+                      - img "Trey McBride" [ref=e707]
+                      - generic [ref=e710]:
+                        - generic [ref=e711]:
+                          - link "Trey McBride" [ref=e712] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/34010
+                          - link "Open player notes for Trey McBride" [ref=e714] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/34010/news
+                            - generic "button" [ref=e715]: Player Note
+                          - generic [ref=e716]: Ari - TE
+                        - generic [ref=e718]:
+                          - link "Final L 3-17 @" [ref=e719] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/arizona-cardinals-seattle-seahawks-20261108026/
+                          - link "Sea" [ref=e720] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=TE&ntid=26
+                  - cell "" [ref=e721]:
+                    - generic [ref=e722]: 
+                  - cell "" [ref=e723]:
+                    - link "" [ref=e725] [cursor=pointer]:
+                      - /url: ""
+                  - cell "14" [ref=e726]:
+                    - generic [ref=e727]: "14"
+                  - cell "6.40" [ref=e728]:
+                    - link "6.40" [ref=e730] [cursor=pointer]:
+                      - /url: "#pps-34010"
+                  - cell "10.34" [ref=e731]:
+                    - generic [ref=e732]: "10.34"
+                  - cell "98%" [ref=e733]:
+                    - generic [ref=e734]: 98%
+                  - cell "100%" [ref=e735]:
+                    - generic [ref=e736]: 100%
+                  - cell "0" [ref=e737]:
+                    - generic [ref=e738]: "0"
+                  - cell "0" [ref=e739]:
+                    - generic [ref=e740]: "0"
+                  - cell "0" [ref=e741]:
+                    - generic [ref=e742]: "0"
+                  - cell "0" [ref=e743]:
+                    - generic [ref=e744]: "0"
+                  - cell "0" [ref=e745]:
+                    - generic [ref=e746]: "0"
+                  - cell "0" [ref=e747]:
+                    - generic [ref=e748]: "0"
+                  - cell "0" [ref=e749]:
+                    - generic [ref=e750]: "0"
+                  - cell "0" [ref=e751]:
+                    - generic [ref=e752]: "0"
+                  - cell "0" [ref=e753]:
+                    - generic [ref=e754]: "0"
+                  - cell "0" [ref=e755]:
+                    - generic [ref=e756]: "0"
+                  - cell "8" [ref=e757]:
+                    - generic [ref=e758]: "8"
+                  - cell "7" [ref=e759]:
+                    - generic [ref=e760]: "7"
+                  - cell "54" [ref=e761]:
+                    - generic [ref=e762]: "54"
+                  - cell "0" [ref=e763]:
+                    - generic [ref=e764]: "0"
+                  - cell "2" [ref=e765]:
+                    - generic [ref=e766]: "2"
+                  - cell "0" [ref=e767]:
+                    - generic [ref=e768]: "0"
+                  - cell "0" [ref=e769]:
+                    - generic [ref=e770]: "0"
+                  - cell "0" [ref=e771]:
+                    - generic [ref=e772]: "0"
+                  - cell "1" [ref=e773]:
+                    - generic [ref=e774]: "1"
+                  - cell "0" [ref=e775]:
+                    - generic [ref=e776]: "0"
+                  - cell [ref=e777]
+                - row "W/R/T Ladd McConkey Ladd McConkey Open player notes for Ladd McConkey LAC - WR Final L 22-44 vs Hou   7 0.00 10.83 60% 92% - - - - - - - - - - - - - - - - - - - -" [ref=e778]:
+                  - cell "W/R/T" [ref=e779]:
+                    - generic [ref=e781]: W/R/T
+                  - cell "Ladd McConkey Ladd McConkey Open player notes for Ladd McConkey LAC - WR Final L 22-44 vs Hou" [ref=e782]:
+                    - generic [ref=e784]:
+                      - img "Ladd McConkey" [ref=e786]
+                      - generic [ref=e789]:
+                        - generic [ref=e790]:
+                          - link "Ladd McConkey" [ref=e791] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/40908
+                          - link "Open player notes for Ladd McConkey" [ref=e793] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/40908/news
+                            - generic "button" [ref=e794]: Player Note
+                          - generic [ref=e795]: LAC - WR
+                        - generic [ref=e797]:
+                          - link "Final L 22-44 vs" [ref=e798] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/houston-texans-los-angeles-chargers-20261108024/
+                          - link "Hou" [ref=e799] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=WR&ntid=34
+                  - cell "" [ref=e800]:
+                    - generic [ref=e801]: 
+                  - cell "" [ref=e802]:
+                    - link "" [ref=e804] [cursor=pointer]:
+                      - /url: ""
+                  - cell "7" [ref=e805]:
+                    - generic [ref=e806]: "7"
+                  - cell "0.00" [ref=e807]:
+                    - link "0.00" [ref=e809] [cursor=pointer]:
+                      - /url: "#pps-40908"
+                  - cell "10.83" [ref=e810]:
+                    - generic [ref=e811]: "10.83"
+                  - cell "60%" [ref=e812]:
+                    - generic [ref=e813]: 60%
+                  - cell "92%" [ref=e814]:
+                    - generic [ref=e815]: 92%
+                  - cell "-" [ref=e816]:
+                    - generic [ref=e817]: "-"
+                  - cell "-" [ref=e818]:
+                    - generic [ref=e819]: "-"
+                  - cell "-" [ref=e820]:
+                    - generic [ref=e821]: "-"
+                  - cell "-" [ref=e822]:
+                    - generic [ref=e823]: "-"
+                  - cell "-" [ref=e824]:
+                    - generic [ref=e825]: "-"
+                  - cell "-" [ref=e826]:
+                    - generic [ref=e827]: "-"
+                  - cell "-" [ref=e828]:
+                    - generic [ref=e829]: "-"
+                  - cell "-" [ref=e830]:
+                    - generic [ref=e831]: "-"
+                  - cell "-" [ref=e832]:
+                    - generic [ref=e833]: "-"
+                  - cell "-" [ref=e834]:
+                    - generic [ref=e835]: "-"
+                  - cell "-" [ref=e836]:
+                    - generic [ref=e837]: "-"
+                  - cell "-" [ref=e838]:
+                    - generic [ref=e839]: "-"
+                  - cell "-" [ref=e840]:
+                    - generic [ref=e841]: "-"
+                  - cell "-" [ref=e842]:
+                    - generic [ref=e843]: "-"
+                  - cell "-" [ref=e844]:
+                    - generic [ref=e845]: "-"
+                  - cell "-" [ref=e846]:
+                    - generic [ref=e847]: "-"
+                  - cell "-" [ref=e848]:
+                    - generic [ref=e849]: "-"
+                  - cell "-" [ref=e850]:
+                    - generic [ref=e851]: "-"
+                  - cell "-" [ref=e852]:
+                    - generic [ref=e853]: "-"
+                  - cell "-" [ref=e854]:
+                    - generic [ref=e855]: "-"
+                  - cell [ref=e856]
+                - row "BN Marvin Harrison Jr. Marvin Harrison Jr. Open player notes for Marvin Harrison Jr. Hou - WR Final W 44-22 @ LAC   8 3.00 5.34 9% 64% 0 0 0 0 0 0 0 0 0 0 3 2 20 0 1 0 0 0 0 0" [ref=e857]:
+                  - cell "BN" [ref=e858]:
+                    - generic [ref=e860]: BN
+                  - cell "Marvin Harrison Jr. Marvin Harrison Jr. Open player notes for Marvin Harrison Jr. Hou - WR Final W 44-22 @ LAC" [ref=e861]:
+                    - generic [ref=e863]:
+                      - img "Marvin Harrison Jr." [ref=e865]
+                      - generic [ref=e868]:
+                        - generic [ref=e869]:
+                          - link "Marvin Harrison Jr." [ref=e870] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/40893
+                          - link "Open player notes for Marvin Harrison Jr." [ref=e872] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/40893/news
+                            - generic "button" [ref=e873]: Player Note
+                          - generic [ref=e874]: Hou - WR
+                        - generic [ref=e876]:
+                          - link "Final W 44-22 @" [ref=e877] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/houston-texans-los-angeles-chargers-20261108024/
+                          - link "LAC" [ref=e878] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=WR&ntid=24
+                  - cell "" [ref=e879]:
+                    - generic [ref=e880]: 
+                  - cell "" [ref=e881]:
+                    - link "" [ref=e883] [cursor=pointer]:
+                      - /url: ""
+                  - cell "8" [ref=e884]:
+                    - generic [ref=e885]: "8"
+                  - cell "3.00" [ref=e886]:
+                    - link "3.00" [ref=e888] [cursor=pointer]:
+                      - /url: "#pps-40893"
+                  - cell "5.34" [ref=e889]:
+                    - generic [ref=e890]: "5.34"
+                  - cell "9%" [ref=e891]:
+                    - generic [ref=e892]: 9%
+                  - cell "64%" [ref=e893]:
+                    - generic [ref=e894]: 64%
+                  - cell "0" [ref=e895]:
+                    - generic [ref=e896]: "0"
+                  - cell "0" [ref=e897]:
+                    - generic [ref=e898]: "0"
+                  - cell "0" [ref=e899]:
+                    - generic [ref=e900]: "0"
+                  - cell "0" [ref=e901]:
+                    - generic [ref=e902]: "0"
+                  - cell "0" [ref=e903]:
+                    - generic [ref=e904]: "0"
+                  - cell "0" [ref=e905]:
+                    - generic [ref=e906]: "0"
+                  - cell "0" [ref=e907]:
+                    - generic [ref=e908]: "0"
+                  - cell "0" [ref=e909]:
+                    - generic [ref=e910]: "0"
+                  - cell "0" [ref=e911]:
+                    - generic [ref=e912]: "0"
+                  - cell "0" [ref=e913]:
+                    - generic [ref=e914]: "0"
+                  - cell "3" [ref=e915]:
+                    - generic [ref=e916]: "3"
+                  - cell "2" [ref=e917]:
+                    - generic [ref=e918]: "2"
+                  - cell "20" [ref=e919]:
+                    - generic [ref=e920]: "20"
+                  - cell "0" [ref=e921]:
+                    - generic [ref=e922]: "0"
+                  - cell "1" [ref=e923]:
+                    - generic [ref=e924]: "1"
+                  - cell "0" [ref=e925]:
+                    - generic [ref=e926]: "0"
+                  - cell "0" [ref=e927]:
+                    - generic [ref=e928]: "0"
+                  - cell "0" [ref=e929]:
+                    - generic [ref=e930]: "0"
+                  - cell "0" [ref=e931]:
+                    - generic [ref=e932]: "0"
+                  - cell "0" [ref=e933]:
+                    - generic [ref=e934]: "0"
+                  - cell [ref=e935]
+                - row "BN Chris Rodriguez Jr. Chris Rodriguez Jr. Video Forecast Open player notes for Chris Rodriguez Jr. Jax - RB Final W 33-10 @ Bal   7 11.20 7.43 7% 33% 0 0 0 0 0 0 10 19 1 1 2 2 13 0 2 0 0 0 0 0" [ref=e936]:
+                  - cell "BN" [ref=e937]:
+                    - generic [ref=e939]: BN
+                  - cell "Chris Rodriguez Jr. Chris Rodriguez Jr. Video Forecast Open player notes for Chris Rodriguez Jr. Jax - RB Final W 33-10 @ Bal" [ref=e940]:
+                    - generic [ref=e942]:
+                      - img "Chris Rodriguez Jr." [ref=e944]
+                      - generic [ref=e947]:
+                        - generic [ref=e948]:
+                          - link "Chris Rodriguez Jr." [ref=e949] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/40231
+                          - generic [ref=e950]:
+                            - link "Video Forecast" [ref=e952] [cursor=pointer]:
+                              - /url: "#"
+                            - link "Open player notes for Chris Rodriguez Jr." [ref=e953] [cursor=pointer]:
+                              - /url: https://sports.yahoo.com/nfl/players/40231/news
+                              - generic "button" [ref=e954]: Player Note
+                          - generic [ref=e955]: Jax - RB
+                        - generic [ref=e957]:
+                          - link "Final W 33-10 @" [ref=e958] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/jacksonville-jaguars-baltimore-ravens-20261105033/
+                          - link "Bal" [ref=e959] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=RB&ntid=33
+                  - cell "" [ref=e960]:
+                    - generic [ref=e961]: 
+                  - cell "" [ref=e962]:
+                    - link "" [ref=e964] [cursor=pointer]:
+                      - /url: ""
+                  - cell "7" [ref=e965]:
+                    - generic [ref=e966]: "7"
+                  - cell "11.20" [ref=e967]:
+                    - link "11.20" [ref=e969] [cursor=pointer]:
+                      - /url: "#pps-40231"
+                  - cell "7.43" [ref=e970]:
+                    - generic [ref=e971]: "7.43"
+                  - cell "7%" [ref=e972]:
+                    - generic [ref=e973]: 7%
+                  - cell "33%" [ref=e974]:
+                    - generic [ref=e975]: 33%
+                  - cell "0" [ref=e976]:
+                    - generic [ref=e977]: "0"
+                  - cell "0" [ref=e978]:
+                    - generic [ref=e979]: "0"
+                  - cell "0" [ref=e980]:
+                    - generic [ref=e981]: "0"
+                  - cell "0" [ref=e982]:
+                    - generic [ref=e983]: "0"
+                  - cell "0" [ref=e984]:
+                    - generic [ref=e985]: "0"
+                  - cell "0" [ref=e986]:
+                    - generic [ref=e987]: "0"
+                  - cell "10" [ref=e988]:
+                    - generic [ref=e989]: "10"
+                  - cell "19" [ref=e990]:
+                    - generic [ref=e991]: "19"
+                  - cell "1" [ref=e992]:
+                    - generic [ref=e993]: "1"
+                  - cell "1" [ref=e994]:
+                    - generic [ref=e995]: "1"
+                  - cell "2" [ref=e996]:
+                    - generic [ref=e997]: "2"
+                  - cell "2" [ref=e998]:
+                    - generic [ref=e999]: "2"
+                  - cell "13" [ref=e1000]:
+                    - generic [ref=e1001]: "13"
+                  - cell "0" [ref=e1002]:
+                    - generic [ref=e1003]: "0"
+                  - cell "2" [ref=e1004]:
+                    - generic [ref=e1005]: "2"
+                  - cell "0" [ref=e1006]:
+                    - generic [ref=e1007]: "0"
+                  - cell "0" [ref=e1008]:
+                    - generic [ref=e1009]: "0"
+                  - cell "0" [ref=e1010]:
+                    - generic [ref=e1011]: "0"
+                  - cell "0" [ref=e1012]:
+                    - generic [ref=e1013]: "0"
+                  - cell "0" [ref=e1014]:
+                    - generic [ref=e1015]: "0"
+                  - cell [ref=e1016]
+                - row "BN Malik Washington Malik WashingtonO Open player notes for Malik Washington Mia - WR Final L 9-19 vs Det   6 4.10 9.13 34% 56% 0 0 0 0 0 0 1 0 0 0 3 2 21 0 2 0 0 0 0 0" [ref=e1017]:
+                  - cell "BN" [ref=e1018]:
+                    - generic [ref=e1020]: BN
+                  - cell "Malik Washington Malik WashingtonO Open player notes for Malik Washington Mia - WR Final L 9-19 vs Det" [ref=e1021]:
+                    - generic [ref=e1023]:
+                      - img "Malik Washington" [ref=e1025]
+                      - generic [ref=e1028]:
+                        - generic [ref=e1029]:
+                          - link "Malik Washington" [ref=e1030] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/41058
+                          - generic [ref=e1031]: O
+                          - link "Open player notes for Malik Washington" [ref=e1033] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/41058/news
+                            - generic "button" [ref=e1034]: New Player Note
+                          - generic [ref=e1035]: Mia - WR
+                        - generic [ref=e1037]:
+                          - link "Final L 9-19 vs" [ref=e1038] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/detroit-lions-miami-dolphins-20261108015/
+                          - link "Det" [ref=e1039] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=WR&ntid=8
+                  - cell "" [ref=e1040]:
+                    - generic [ref=e1041]: 
+                  - cell "" [ref=e1042]:
+                    - link "" [ref=e1044] [cursor=pointer]:
+                      - /url: ""
+                  - cell "6" [ref=e1045]:
+                    - generic [ref=e1046]: "6"
+                  - cell "4.10" [ref=e1047]:
+                    - link "4.10" [ref=e1049] [cursor=pointer]:
+                      - /url: "#pps-41058"
+                  - cell "9.13" [ref=e1050]:
+                    - generic [ref=e1051]: "9.13"
+                  - cell "34%" [ref=e1052]:
+                    - generic [ref=e1053]: 34%
+                  - cell "56%" [ref=e1054]:
+                    - generic [ref=e1055]: 56%
+                  - cell "0" [ref=e1056]:
+                    - generic [ref=e1057]: "0"
+                  - cell "0" [ref=e1058]:
+                    - generic [ref=e1059]: "0"
+                  - cell "0" [ref=e1060]:
+                    - generic [ref=e1061]: "0"
+                  - cell "0" [ref=e1062]:
+                    - generic [ref=e1063]: "0"
+                  - cell "0" [ref=e1064]:
+                    - generic [ref=e1065]: "0"
+                  - cell "0" [ref=e1066]:
+                    - generic [ref=e1067]: "0"
+                  - cell "1" [ref=e1068]:
+                    - generic [ref=e1069]: "1"
+                  - cell "0" [ref=e1070]:
+                    - generic [ref=e1071]: "0"
+                  - cell "0" [ref=e1072]:
+                    - generic [ref=e1073]: "0"
+                  - cell "0" [ref=e1074]:
+                    - generic [ref=e1075]: "0"
+                  - cell "3" [ref=e1076]:
+                    - generic [ref=e1077]: "3"
+                  - cell "2" [ref=e1078]:
+                    - generic [ref=e1079]: "2"
+                  - cell "21" [ref=e1080]:
+                    - generic [ref=e1081]: "21"
+                  - cell "0" [ref=e1082]:
+                    - generic [ref=e1083]: "0"
+                  - cell "2" [ref=e1084]:
+                    - generic [ref=e1085]: "2"
+                  - cell "0" [ref=e1086]:
+                    - generic [ref=e1087]: "0"
+                  - cell "0" [ref=e1088]:
+                    - generic [ref=e1089]: "0"
+                  - cell "0" [ref=e1090]:
+                    - generic [ref=e1091]: "0"
+                  - cell "0" [ref=e1092]:
+                    - generic [ref=e1093]: "0"
+                  - cell "0" [ref=e1094]:
+                    - generic [ref=e1095]: "0"
+                  - cell [ref=e1096]
+                - row "IR Jacory Croskey-Merritt Jacory Croskey-Merritt Open player notes for Jacory Croskey-Merritt Was - RB Final L 13-20 vs LAR   7 0.00 0.00 1% 55% - - - - - - - - - - - - - - - - - - - -" [ref=e1097]:
+                  - cell "IR" [ref=e1098]:
+                    - generic [ref=e1100]: IR
+                  - cell "Jacory Croskey-Merritt Jacory Croskey-Merritt Open player notes for Jacory Croskey-Merritt Was - RB Final L 13-20 vs LAR" [ref=e1101]:
+                    - generic [ref=e1103]:
+                      - img "Jacory Croskey-Merritt" [ref=e1105]
+                      - generic [ref=e1108]:
+                        - generic [ref=e1109]:
+                          - link "Jacory Croskey-Merritt" [ref=e1110] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/42010
+                          - link "Open player notes for Jacory Croskey-Merritt" [ref=e1112] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/42010/news
+                            - generic "button" [ref=e1113]: Player Note
+                          - generic [ref=e1114]: Was - RB
+                        - generic [ref=e1116]:
+                          - link "Final L 13-20 vs" [ref=e1117] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/los-angeles-rams-washington-commanders-20261108028/
+                          - link "LAR" [ref=e1118] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=RB&ntid=14
+                  - cell "" [ref=e1119]:
+                    - generic [ref=e1120]: 
+                  - cell "" [ref=e1121]:
+                    - link "" [ref=e1123] [cursor=pointer]:
+                      - /url: ""
+                  - cell "7" [ref=e1124]:
+                    - generic [ref=e1125]: "7"
+                  - cell "0.00" [ref=e1126]:
+                    - link "0.00" [ref=e1128] [cursor=pointer]:
+                      - /url: "#pps-42010"
+                  - cell "0.00" [ref=e1129]:
+                    - generic [ref=e1130]: "0.00"
+                  - cell "1%" [ref=e1131]:
+                    - generic [ref=e1132]: 1%
+                  - cell "55%" [ref=e1133]:
+                    - generic [ref=e1134]: 55%
+                  - cell "-" [ref=e1135]:
+                    - generic [ref=e1136]: "-"
+                  - cell "-" [ref=e1137]:
+                    - generic [ref=e1138]: "-"
+                  - cell "-" [ref=e1139]:
+                    - generic [ref=e1140]: "-"
+                  - cell "-" [ref=e1141]:
+                    - generic [ref=e1142]: "-"
+                  - cell "-" [ref=e1143]:
+                    - generic [ref=e1144]: "-"
+                  - cell "-" [ref=e1145]:
+                    - generic [ref=e1146]: "-"
+                  - cell "-" [ref=e1147]:
+                    - generic [ref=e1148]: "-"
+                  - cell "-" [ref=e1149]:
+                    - generic [ref=e1150]: "-"
+                  - cell "-" [ref=e1151]:
+                    - generic [ref=e1152]: "-"
+                  - cell "-" [ref=e1153]:
+                    - generic [ref=e1154]: "-"
+                  - cell "-" [ref=e1155]:
+                    - generic [ref=e1156]: "-"
+                  - cell "-" [ref=e1157]:
+                    - generic [ref=e1158]: "-"
+                  - cell "-" [ref=e1159]:
+                    - generic [ref=e1160]: "-"
+                  - cell "-" [ref=e1161]:
+                    - generic [ref=e1162]: "-"
+                  - cell "-" [ref=e1163]:
+                    - generic [ref=e1164]: "-"
+                  - cell "-" [ref=e1165]:
+                    - generic [ref=e1166]: "-"
+                  - cell "-" [ref=e1167]:
+                    - generic [ref=e1168]: "-"
+                  - cell "-" [ref=e1169]:
+                    - generic [ref=e1170]: "-"
+                  - cell "-" [ref=e1171]:
+                    - generic [ref=e1172]: "-"
+                  - cell "-" [ref=e1173]:
+                    - generic [ref=e1174]: "-"
+                  - cell [ref=e1175]
+                - row "IR Jayden Reed Jayden ReedIR Open player notes for Jayden Reed GB - WR Final W 45-27 @ NE   11 0.00 0.00 1% 19% - - - - - - - - - - - - - - - - - - - -" [ref=e1176]:
+                  - cell "IR" [ref=e1177]:
+                    - generic [ref=e1179]: IR
+                  - cell "Jayden Reed Jayden ReedIR Open player notes for Jayden Reed GB - WR Final W 45-27 @ NE" [ref=e1180]:
+                    - generic [ref=e1182]:
+                      - img "Jayden Reed" [ref=e1184]
+                      - generic [ref=e1187]:
+                        - generic [ref=e1188]:
+                          - link "Jayden Reed" [ref=e1189] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/40063
+                          - generic [ref=e1190]: IR
+                          - link "Open player notes for Jayden Reed" [ref=e1192] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/40063/news
+                            - generic "button" [ref=e1193]: No new player Notes
+                          - generic [ref=e1194]: GB - WR
+                        - generic [ref=e1196]:
+                          - link "Final W 45-27 @" [ref=e1197] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/green-bay-packers-new-england-patriots-20261108017/
+                          - link "NE" [ref=e1198] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=WR&ntid=17
+                  - cell "" [ref=e1199]:
+                    - generic [ref=e1200]: 
+                  - cell "" [ref=e1201]:
+                    - link "" [ref=e1203] [cursor=pointer]:
+                      - /url: ""
+                  - cell "11" [ref=e1204]:
+                    - generic [ref=e1205]: "11"
+                  - cell "0.00" [ref=e1206]:
+                    - link "0.00" [ref=e1208] [cursor=pointer]:
+                      - /url: "#pps-40063"
+                  - cell "0.00" [ref=e1209]:
+                    - generic [ref=e1210]: "0.00"
+                  - cell "1%" [ref=e1211]:
+                    - generic [ref=e1212]: 1%
+                  - cell "19%" [ref=e1213]:
+                    - generic [ref=e1214]: 19%
+                  - cell "-" [ref=e1215]:
+                    - generic [ref=e1216]: "-"
+                  - cell "-" [ref=e1217]:
+                    - generic [ref=e1218]: "-"
+                  - cell "-" [ref=e1219]:
+                    - generic [ref=e1220]: "-"
+                  - cell "-" [ref=e1221]:
+                    - generic [ref=e1222]: "-"
+                  - cell "-" [ref=e1223]:
+                    - generic [ref=e1224]: "-"
+                  - cell "-" [ref=e1225]:
+                    - generic [ref=e1226]: "-"
+                  - cell "-" [ref=e1227]:
+                    - generic [ref=e1228]: "-"
+                  - cell "-" [ref=e1229]:
+                    - generic [ref=e1230]: "-"
+                  - cell "-" [ref=e1231]:
+                    - generic [ref=e1232]: "-"
+                  - cell "-" [ref=e1233]:
+                    - generic [ref=e1234]: "-"
+                  - cell "-" [ref=e1235]:
+                    - generic [ref=e1236]: "-"
+                  - cell "-" [ref=e1237]:
+                    - generic [ref=e1238]: "-"
+                  - cell "-" [ref=e1239]:
+                    - generic [ref=e1240]: "-"
+                  - cell "-" [ref=e1241]:
+                    - generic [ref=e1242]: "-"
+                  - cell "-" [ref=e1243]:
+                    - generic [ref=e1244]: "-"
+                  - cell "-" [ref=e1245]:
+                    - generic [ref=e1246]: "-"
+                  - cell "-" [ref=e1247]:
+                    - generic [ref=e1248]: "-"
+                  - cell "-" [ref=e1249]:
+                    - generic [ref=e1250]: "-"
+                  - cell "-" [ref=e1251]:
+                    - generic [ref=e1252]: "-"
+                  - cell "-" [ref=e1253]:
+                    - generic [ref=e1254]: "-"
+                  - cell [ref=e1255]
+            - table "Rock You Like a Burrowcane's Kickers roster for week 9." [ref=e1257]:
+              - caption:
+                - generic [ref=e1258]: Rock You Like a Burrowcane's Kickers roster for week 9.
+              - rowgroup [ref=e1259]:
+                - row "Fantasy Trends Field Goals Missed PAT FGS" [ref=e1260]:
+                  - columnheader [ref=e1261]
+                  - columnheader [ref=e1263]
+                  - columnheader "Action" [ref=e1265]
+                  - columnheader "Bye" [ref=e1267]
+                  - columnheader "Fantasy" [ref=e1269]:
+                    - generic [ref=e1270]: Fantasy
+                  - columnheader "Trends" [ref=e1271]:
+                    - generic [ref=e1272]: Trends
+                  - columnheader "Field Goals Missed" [ref=e1273]:
+                    - generic [ref=e1274]: Field Goals Missed
+                  - columnheader "PAT" [ref=e1275]:
+                    - generic [ref=e1276]: PAT
+                  - columnheader "FGS" [ref=e1277]:
+                    - generic [ref=e1278]: FGS
+                  - columnheader [ref=e1279]
+                - row "Pos Kickers Action Bye Fan Pts Proj Pts % Start % Ros 0‑19 20‑29 30‑39 40‑49 50+ Made Miss Yds" [ref=e1280]:
+                  - columnheader "Pos" [ref=e1281]:
+                    - generic [ref=e1282]: Pos
+                  - columnheader "Kickers" [ref=e1283]:
+                    - generic [ref=e1284]: Kickers
+                  - columnheader "Action" [ref=e1285]:
+                    - generic [ref=e1286]: Action
+                  - columnheader "Bye" [ref=e1287]:
+                    - generic [ref=e1288]: Bye
+                  - columnheader "Fan Pts" [ref=e1289]:
+                    - generic [ref=e1290]: Fan Pts
+                  - columnheader "Proj Pts" [ref=e1291]:
+                    - generic [ref=e1292]: Proj Pts
+                  - columnheader "% Start" [ref=e1293]:
+                    - generic [ref=e1294]: "% Start"
+                  - columnheader "% Ros" [ref=e1295]:
+                    - generic [ref=e1296]: "% Ros"
+                  - columnheader "0‑19" [ref=e1297]:
+                    - generic [ref=e1298]: 0‑19
+                  - columnheader "20‑29" [ref=e1299]:
+                    - generic [ref=e1300]: 20‑29
+                  - columnheader "30‑39" [ref=e1301]:
+                    - generic [ref=e1302]: 30‑39
+                  - columnheader "40‑49" [ref=e1303]:
+                    - generic [ref=e1304]: 40‑49
+                  - columnheader "50+" [ref=e1305]:
+                    - generic [ref=e1306]: 50+
+                  - columnheader "Made" [ref=e1307]:
+                    - generic [ref=e1308]: Made
+                  - columnheader "Miss" [ref=e1309]:
+                    - generic [ref=e1310]: Miss
+                  - columnheader "Yds" [ref=e1311]:
+                    - generic [ref=e1312]: Yds
+                  - columnheader [ref=e1313]
+              - rowgroup [ref=e1314]:
+                - row "K Wil Lutz Wil Lutz Open player notes for Wil Lutz Den - K Final W 26-21 @ Car   10 9.40 8.80 15% 17% 0 0 0 0 0 2 0 74" [ref=e1315]:
+                  - cell "K" [ref=e1316]:
+                    - generic [ref=e1318]: K
+                  - cell "Wil Lutz Wil Lutz Open player notes for Wil Lutz Den - K Final W 26-21 @ Car" [ref=e1319]:
+                    - generic [ref=e1321]:
+                      - img "Wil Lutz" [ref=e1323]
+                      - generic [ref=e1326]:
+                        - generic [ref=e1327]:
+                          - link "Wil Lutz" [ref=e1328] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/29754
+                          - link "Open player notes for Wil Lutz" [ref=e1330] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/players/29754/news
+                            - generic "button" [ref=e1331]: Player Note
+                          - generic [ref=e1332]: Den - K
+                        - generic [ref=e1334]:
+                          - link "Final W 26-21 @" [ref=e1335] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/denver-broncos-carolina-panthers-20261108029/
+                          - link "Car" [ref=e1336] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=K&ntid=29
+                  - cell "" [ref=e1337]:
+                    - generic [ref=e1338]: 
+                  - cell "" [ref=e1339]:
+                    - link "" [ref=e1341] [cursor=pointer]:
+                      - /url: ""
+                  - cell "10" [ref=e1342]:
+                    - generic [ref=e1343]: "10"
+                  - cell "9.40" [ref=e1344]:
+                    - link "9.40" [ref=e1346] [cursor=pointer]:
+                      - /url: "#pps-29754"
+                  - cell "8.80" [ref=e1347]:
+                    - generic [ref=e1348]: "8.80"
+                  - cell "15%" [ref=e1349]:
+                    - generic [ref=e1350]: 15%
+                  - cell "17%" [ref=e1351]:
+                    - generic [ref=e1352]: 17%
+                  - cell "0" [ref=e1353]:
+                    - generic [ref=e1354]: "0"
+                  - cell "0" [ref=e1355]:
+                    - generic [ref=e1356]: "0"
+                  - cell "0" [ref=e1357]:
+                    - generic [ref=e1358]: "0"
+                  - cell "0" [ref=e1359]:
+                    - generic [ref=e1360]: "0"
+                  - cell "0" [ref=e1361]:
+                    - generic [ref=e1362]: "0"
+                  - cell "2" [ref=e1363]:
+                    - generic [ref=e1364]: "2"
+                  - cell "0" [ref=e1365]:
+                    - generic [ref=e1366]: "0"
+                  - cell "74" [ref=e1367]:
+                    - generic [ref=e1368]: "74"
+                  - cell [ref=e1369]
+            - table "Rock You Like a Burrowcane's Defense/Special Teams roster for week 9." [ref=e1371]:
+              - caption:
+                - generic [ref=e1372]: Rock You Like a Burrowcane's Defense/Special Teams roster for week 9.
+              - rowgroup [ref=e1373]:
+                - row "Fantasy Trends Tackles Turnovers TD Miscellaneous Return Points Allowed" [ref=e1374]:
+                  - columnheader [ref=e1375]
+                  - columnheader [ref=e1377]
+                  - columnheader "Action" [ref=e1379]
+                  - columnheader "Bye" [ref=e1381]
+                  - columnheader "Fantasy" [ref=e1383]:
+                    - generic [ref=e1384]: Fantasy
+                  - columnheader "Trends" [ref=e1385]:
+                    - generic [ref=e1386]: Trends
+                  - columnheader "Tackles" [ref=e1387]:
+                    - generic [ref=e1388]: Tackles
+                  - columnheader "Turnovers" [ref=e1389]:
+                    - generic [ref=e1390]: Turnovers
+                  - columnheader "TD" [ref=e1391]:
+                    - generic [ref=e1392]: TD
+                  - columnheader "Miscellaneous" [ref=e1393]:
+                    - generic [ref=e1394]: Miscellaneous
+                  - columnheader "Return" [ref=e1395]:
+                    - generic [ref=e1396]: Return
+                  - columnheader "Points Allowed" [ref=e1397]:
+                    - generic [ref=e1398]: Points Allowed
+                  - columnheader [ref=e1399]
+                - row "Pos Defense/Special Teams Action Bye Fan Pts Proj Pts % Start % Ros Sack Safe TFL Int Fum Rec TD Blk Kick 4 Dwn Stops Yds Allow* 3 And Outs Yds TD 1‑6 Pts 7‑13 Pts 14‑20 Pts 21‑27 Pts 28‑34 Pts 35+ Pts" [ref=e1400]:
+                  - columnheader "Pos" [ref=e1401]:
+                    - generic [ref=e1402]: Pos
+                  - columnheader "Defense/Special Teams" [ref=e1403]:
+                    - generic [ref=e1404]: Defense/Special Teams
+                  - columnheader "Action" [ref=e1405]:
+                    - generic [ref=e1406]: Action
+                  - columnheader "Bye" [ref=e1407]:
+                    - generic [ref=e1408]: Bye
+                  - columnheader "Fan Pts" [ref=e1409]:
+                    - generic [ref=e1410]: Fan Pts
+                  - columnheader "Proj Pts" [ref=e1411]:
+                    - generic [ref=e1412]: Proj Pts
+                  - columnheader "% Start" [ref=e1413]:
+                    - generic [ref=e1414]: "% Start"
+                  - columnheader "% Ros" [ref=e1415]:
+                    - generic [ref=e1416]: "% Ros"
+                  - columnheader "Sack" [ref=e1417]:
+                    - generic [ref=e1418]: Sack
+                  - columnheader "Safe" [ref=e1419]:
+                    - generic [ref=e1420]: Safe
+                  - columnheader "TFL" [ref=e1421]:
+                    - generic [ref=e1422]: TFL
+                  - columnheader "Int" [ref=e1423]:
+                    - generic [ref=e1424]: Int
+                  - columnheader "Fum Rec" [ref=e1425]:
+                    - generic [ref=e1426]: Fum Rec
+                  - columnheader "TD" [ref=e1427]:
+                    - generic [ref=e1428]: TD
+                  - columnheader "Blk Kick" [ref=e1429]:
+                    - generic [ref=e1430]: Blk Kick
+                  - columnheader "4 Dwn Stops" [ref=e1431]:
+                    - generic [ref=e1432]: 4 Dwn Stops
+                  - columnheader "Yds Allow*" [ref=e1433]:
+                    - generic [ref=e1434]: Yds Allow*
+                  - columnheader "3 And Outs" [ref=e1435]:
+                    - generic [ref=e1436]: 3 And Outs
+                  - columnheader "Yds" [ref=e1437]:
+                    - generic [ref=e1438]: Yds
+                  - columnheader "TD" [ref=e1439]:
+                    - generic [ref=e1440]: TD
+                  - columnheader "1‑6 Pts" [ref=e1441]:
+                    - generic [ref=e1442]: 1‑6 Pts
+                  - columnheader "7‑13 Pts" [ref=e1443]:
+                    - generic [ref=e1444]: 7‑13 Pts
+                  - columnheader "14‑20 Pts" [ref=e1445]:
+                    - generic [ref=e1446]: 14‑20 Pts
+                  - columnheader "21‑27 Pts" [ref=e1447]:
+                    - generic [ref=e1448]: 21‑27 Pts
+                  - columnheader "28‑34 Pts" [ref=e1449]:
+                    - generic [ref=e1450]: 28‑34 Pts
+                  - columnheader "35+ Pts" [ref=e1451]:
+                    - generic [ref=e1452]: 35+ Pts
+                  - columnheader [ref=e1453]
+              - rowgroup [ref=e1454]:
+                - row "DEF Bears Bears Open player notes for Bears Chi - DEF Final W 27-24 vs TB   10 17.00 9.17 57% 63% 4 0 4 2 0 1 0 1 352 4 157 0 0 0 0 1 0 0" [ref=e1455]:
+                  - cell "DEF" [ref=e1456]:
+                    - generic [ref=e1458]: DEF
+                  - cell "Bears Bears Open player notes for Bears Chi - DEF Final W 27-24 vs TB" [ref=e1459]:
+                    - generic [ref=e1461]:
+                      - img "Bears" [ref=e1463]
+                      - generic [ref=e1466]:
+                        - generic [ref=e1467]:
+                          - link "Bears" [ref=e1468] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/teams/chicago/
+                          - link "Open player notes for Bears" [ref=e1470] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/teams/chicago/
+                            - generic "button" [ref=e1471]: No new player Notes
+                          - generic [ref=e1472]: Chi - DEF
+                        - generic [ref=e1474]:
+                          - link "Final W 27-24 vs" [ref=e1475] [cursor=pointer]:
+                            - /url: https://sports.yahoo.com/nfl/tampa-bay-buccaneers-chicago-bears-20261108003/
+                          - link "TB" [ref=e1476] [cursor=pointer]:
+                            - /url: /f1/765761/pointsagainst?pos=DEF&ntid=27
+                  - cell "" [ref=e1477]:
+                    - generic [ref=e1478]: 
+                  - cell "" [ref=e1479]:
+                    - link "" [ref=e1481] [cursor=pointer]:
+                      - /url: ""
+                  - cell "10" [ref=e1482]:
+                    - generic [ref=e1483]: "10"
+                  - cell "17.00" [ref=e1484]:
+                    - link "17.00" [ref=e1486] [cursor=pointer]:
+                      - /url: "#pps-100003"
+                  - cell "9.17" [ref=e1487]:
+                    - generic [ref=e1488]: "9.17"
+                  - cell "57%" [ref=e1489]:
+                    - generic [ref=e1490]: 57%
+                  - cell "63%" [ref=e1491]:
+                    - generic [ref=e1492]: 63%
+                  - cell "4" [ref=e1493]:
+                    - generic [ref=e1494]: "4"
+                  - cell "0" [ref=e1495]:
+                    - generic [ref=e1496]: "0"
+                  - cell "4" [ref=e1497]:
+                    - generic [ref=e1498]: "4"
+                  - cell "2" [ref=e1499]:
+                    - generic [ref=e1500]: "2"
+                  - cell "0" [ref=e1501]:
+                    - generic [ref=e1502]: "0"
+                  - cell "1" [ref=e1503]:
+                    - generic [ref=e1504]: "1"
+                  - cell "0" [ref=e1505]:
+                    - generic [ref=e1506]: "0"
+                  - cell "1" [ref=e1507]:
+                    - generic [ref=e1508]: "1"
+                  - cell "352" [ref=e1509]:
+                    - generic [ref=e1510]: "352"
+                  - cell "4" [ref=e1511]:
+                    - generic [ref=e1512]: "4"
+                  - cell "157" [ref=e1513]:
+                    - generic [ref=e1514]: "157"
+                  - cell "0" [ref=e1515]:
+                    - generic [ref=e1516]: "0"
+                  - cell "0" [ref=e1517]:
+                    - generic [ref=e1518]: "0"
+                  - cell "0" [ref=e1519]:
+                    - generic [ref=e1520]: "0"
+                  - cell "0" [ref=e1521]:
+                    - generic [ref=e1522]: "0"
+                  - cell "1" [ref=e1523]:
+                    - generic [ref=e1524]: "1"
+                  - cell "0" [ref=e1525]:
+                    - generic [ref=e1526]: "0"
+                  - cell "0" [ref=e1527]:
+                    - generic [ref=e1528]: "0"
+                  - cell [ref=e1529]
+        - generic [ref=e1532]:
+          - generic [ref=e1533]:
+            - heading "Legends and Glossaries" [level=3] [ref=e1534]
+            - list [ref=e1535]:
+              - listitem [ref=e1536]:
+                - link "Legend " [ref=e1537] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e1538]: Legend
+                  - generic [ref=e1539]: 
+              - listitem [ref=e1540]:
+                - link "Stats " [ref=e1541] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e1542]: Stats
+                  - generic [ref=e1543]: 
+              - listitem [ref=e1544]:
+                - link "Positions " [ref=e1545] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e1546]: Positions
+                  - generic [ref=e1547]: 
+              - listitem [ref=e1548]:
+                - link "Advanced Stats Glossary " [ref=e1549] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e1550]: Advanced Stats Glossary
+                  - generic [ref=e1551]: 
+          - generic [ref=e1552]:
+            - heading "The Fine Print" [level=3] [ref=e1553]
+            - generic [ref=e1554]:
+              - text: Projections Powered by
+              - link "Rotowire." [ref=e1555] [cursor=pointer]:
+                - /url: http://www.rotowire.com/
+              - generic [ref=e1556]:
+                - text: Week 9 stats may change if
+                - link "Stat corrections" [ref=e1557] [cursor=pointer]:
+                  - /url: /f1/765761/statcorrections
+                - text: are applied by Thursday, Nov 12. All game times are shown in EST.
+              - text: Asterisks (*) denote non-scoring stats.
+    - contentinfo [ref=e1562]:
+      - generic [ref=e1569]:
+        - list [ref=e1570]:
+          - listitem [ref=e1571]: Yahoo Sports - NBC Sports Network
+          - listitem [ref=e1572]:
+            - text: "-"
+            - link "Paid Fantasy Terms" [ref=e1573] [cursor=pointer]:
+              - /url: https://legal.yahoo.com/us/en/yahoo/terms/product-atos/paidfantasy/index.html
+          - listitem [ref=e1574]:
+            - text: "-"
+            - link "Feedback" [ref=e1575] [cursor=pointer]:
+              - /url: https://yahoo.uservoice.com/forums/206158?auth=yahoo
+          - listitem [ref=e1576]:
+            - text: "-"
+            - link "Terms" [ref=e1577] [cursor=pointer]:
+              - /url: https://guce.yahoo.com/terms?locale=en-US
+            - text: and
+            - link "Privacy Policy" [ref=e1578] [cursor=pointer]:
+              - /url: https://guce.yahoo.com/privacy-policy?locale=en-US
+          - listitem [ref=e1579]:
+            - text: "-"
+            - link "Your Privacy Choices" [ref=e1580] [cursor=pointer]:
+              - /url: https://guce.yahoo.com/state-controls?locale=en-US&state=TX
+          - listitem [ref=e1581]:
+            - text: "-"
+            - link "About Our Ads" [ref=e1582] [cursor=pointer]:
+              - /url: https://legal.yahoo.com/us/en/yahoo/privacy/adinfo/index.html
+          - listitem [ref=e1583]:
+            - text: "-"
+            - link "Help" [ref=e1584] [cursor=pointer]:
+              - /url: https://help.yahoo.com/kb/index?locale=en_US&page=product&y=PROD_SPORTS_FAN_FOOTUS
+        - paragraph [ref=e1585]: Certain Data by Sportradar, Rotowire, BAKER Engine, THE BLITZ and FTN
+        - paragraph [ref=e1586]: Guillotine trademarks are used with Fantasy Life's permission.
+        - paragraph [ref=e1587]: © 2026 Yahoo Fantasy Sports LLC. All rights reserved.

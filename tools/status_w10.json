@@ -11,26 +11,26 @@
   "3": "live",
   "6": "clinched"
  },
- "Flowers For Charlie": {
-  "1": "live",
-  "2": "live",
-  "3": "live",
-  "6": "live"
- },
  "Omarion my wayward son": {
   "1": "live",
   "2": "live",
   "3": "live",
-  "6": "live"
+  "6": "clinched"
+ },
+ "Flowers For Charlie": {
+  "1": "live",
+  "2": "live",
+  "3": "live",
+  "6": "clinched"
  },
  "Flush It Down": {
-  "1": "live",
+  "1": "eliminated",
   "2": "live",
   "3": "live",
   "6": "live"
  },
  "The Nightman Re-Cometh": {
-  "1": "live",
+  "1": "eliminated",
   "2": "live",
   "3": "live",
   "6": "live"
@@ -38,32 +38,32 @@
  "Jahmyrs For Fears": {
   "1": "eliminated",
   "2": "eliminated",
-  "3": "live",
+  "3": "eliminated",
   "6": "live"
  },
  "XXI": {
   "1": "eliminated",
   "2": "eliminated",
-  "3": "live",
-  "6": "live"
+  "3": "eliminated",
+  "6": "eliminated"
  },
  "Chasing Nabors": {
   "1": "eliminated",
   "2": "eliminated",
   "3": "eliminated",
-  "6": "live"
- },
- "Swap's Team": {
-  "1": "eliminated",
-  "2": "eliminated",
-  "3": "eliminated",
-  "6": "live"
+  "6": "eliminated"
  },
  "You Give Love A Brad Name": {
   "1": "eliminated",
   "2": "eliminated",
   "3": "eliminated",
-  "6": "live"
+  "6": "eliminated"
+ },
+ "Swap's Team": {
+  "1": "eliminated",
+  "2": "eliminated",
+  "3": "eliminated",
+  "6": "eliminated"
  },
  "It's Allen The Hips": {
   "1": "eliminated",
