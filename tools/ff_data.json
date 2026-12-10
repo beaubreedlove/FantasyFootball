@@ -169,18 +169,18 @@
    "The Nightman Re-Cometh": 117.62
   },
   "13": {
-   "Flowers For Charlie": 0.0,
-   "Rock You Like a Burrowcane": 0.0,
-   "Omarion my wayward son": 0.0,
-   "It's Allen The Hips": 0.0,
-   "You Give Love A Brad Name": 0.0,
-   "Showtime": 0.0,
-   "XXI": 0.0,
-   "Chasing Nabors": 0.0,
-   "Flush It Down": 0.0,
-   "The Nightman Re-Cometh": 0.0,
-   "Swap's Team": 0.0,
-   "Jahmyrs For Fears": 0.0
+   "Flowers For Charlie": 127.1,
+   "Rock You Like a Burrowcane": 127.94,
+   "Omarion my wayward son": 91.46,
+   "It's Allen The Hips": 150.18,
+   "You Give Love A Brad Name": 79.2,
+   "Showtime": 101.32,
+   "XXI": 99.02,
+   "Chasing Nabors": 110.37,
+   "Flush It Down": 88.8,
+   "The Nightman Re-Cometh": 91.41,
+   "Swap's Team": 106.66,
+   "Jahmyrs For Fears": 138.08
   },
   "14": {
    "Flowers For Charlie": 0.0,
@@ -576,7 +576,8 @@
    "9": 0,
    "10": 0,
    "11": 1,
-   "12": 0
+   "12": 0,
+   "13": 0
   },
   "The Nightman Re-Cometh": {
    "1": 2,
@@ -590,7 +591,8 @@
    "9": 2,
    "10": 2,
    "11": 0,
-   "12": 2
+   "12": 2,
+   "13": 1
   },
   "Chasing Nabors": {
    "1": 0,
@@ -604,7 +606,8 @@
    "9": 2,
    "10": 2,
    "11": 1,
-   "12": 0
+   "12": 0,
+   "13": 2
   },
   "Omarion my wayward son": {
    "1": 1,
@@ -618,7 +621,8 @@
    "9": 2,
    "10": 1,
    "11": 2,
-   "12": 2
+   "12": 2,
+   "13": 0
   },
   "Rock You Like a Burrowcane": {
    "1": 2,
@@ -632,7 +636,8 @@
    "9": 2,
    "10": 0,
    "11": 2,
-   "12": 2
+   "12": 2,
+   "13": 2
   },
   "Jahmyrs For Fears": {
    "1": 0,
@@ -646,7 +651,8 @@
    "9": 0,
    "10": 1,
    "11": 1,
-   "12": 1
+   "12": 1,
+   "13": 2
   },
   "You Give Love A Brad Name": {
    "1": 2,
@@ -660,7 +666,8 @@
    "9": 1,
    "10": 1,
    "11": 0,
-   "12": 2
+   "12": 2,
+   "13": 0
   },
   "Flush It Down": {
    "1": 2,
@@ -674,7 +681,8 @@
    "9": 1,
    "10": 0,
    "11": 0,
-   "12": 1
+   "12": 1,
+   "13": 0
   },
   "It's Allen The Hips": {
    "1": 0,
@@ -688,7 +696,8 @@
    "9": 0,
    "10": 1,
    "11": 0,
-   "12": 0
+   "12": 0,
+   "13": 2
   },
   "Swap's Team": {
    "1": 1,
@@ -702,7 +711,8 @@
    "9": 0,
    "10": 0,
    "11": 1,
-   "12": 0
+   "12": 0,
+   "13": 1
   },
   "Showtime": {
    "1": 0,
@@ -716,7 +726,8 @@
    "9": 2,
    "10": 2,
    "11": 2,
-   "12": 1
+   "12": 1,
+   "13": 1
   },
   "Flowers For Charlie": {
    "1": 2,
@@ -730,22 +741,26 @@
    "9": 0,
    "10": 2,
    "11": 2,
-   "12": 1
+   "12": 1,
+   "13": 1
   }
  },
  "PF": {
-  "Rock You Like a Burrowcane": 1592.47,
-  "Flowers For Charlie": 1390.1,
-  "Jahmyrs For Fears": 1309.01,
-  "Swap's Team": 1126.22,
-  "The Nightman Re-Cometh": 1412.24,
-  "Flush It Down": 1382.4,
-  "XXI": 1335.14,
-  "Chasing Nabors": 1289.08,
-  "Showtime": 1545.0,
-  "Omarion my wayward son": 1558.66,
-  "You Give Love A Brad Name": 1410.06,
-  "It's Allen The Hips": 1168.84
+  "Rock You Like a Burrowcane": 1720.41,
+  "Flowers For Charlie": 1517.2,
+  "Jahmyrs For Fears": 1447.09,
+  "Swap's Team": 1232.88,
+  "The Nightman Re-Cometh": 1503.65,
+  "Flush It Down": 1471.2,
+  "XXI": 1434.16,
+  "Chasing Nabors": 1399.45,
+  "Showtime": 1646.32,
+  "Omarion my wayward son": 1650.12,
+  "You Give Love A Brad Name": 1489.26,
+  "It's Allen The Hips": 1319.02
  },
- "played": 12
+ "played": 13,
+ "medians": {
+  "13": 103.99
+ }
 }

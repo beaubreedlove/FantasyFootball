@@ -1,0 +1,2108 @@
+{
+ "Chasing Nabors": {
+  "team": "Chasing Nabors",
+  "rec": "10-16",
+  "opp": "Flush It Down",
+  "classes": [
+   {
+    "own": [
+     2,
+     0
+    ],
+    "own_label": "win both",
+    "floor": 8,
+    "best": 7,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Jahmyrs For Fears",
+      1
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     7,
+     8
+    ]
+   },
+   {
+    "own": [
+     1,
+     1
+    ],
+    "own_label": "win one, tie the other",
+    "floor": 8,
+    "best": 8,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     8
+    ]
+   },
+   {
+    "own": [
+     1,
+     0
+    ],
+    "own_label": "win one, lose one",
+    "floor": 9,
+    "best": 8,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "XXI",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     8,
+     9
+    ]
+   },
+   {
+    "own": [
+     0,
+     2
+    ],
+    "own_label": "tie both",
+    "floor": 9,
+    "best": 8,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "XXI",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     8,
+     9
+    ]
+   },
+   {
+    "own": [
+     0,
+     1
+    ],
+    "own_label": "tie one, lose one",
+    "floor": 9,
+    "best": 8,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "XXI",
+      4
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     8,
+     9
+    ]
+   },
+   {
+    "own": [
+     0,
+     0
+    ],
+    "own_label": "lose both",
+    "floor": 11,
+    "best": 8,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Swap's Team",
+      5
+     ],
+     [
+      "XXI",
+      3
+     ],
+     [
+      "You Give Love A Brad Name",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ]
+ },
+ "Flowers For Charlie": {
+  "team": "Flowers For Charlie",
+  "rec": "17-9",
+  "opp": "Jahmyrs For Fears",
+  "classes": [
+   {
+    "own": [
+     2,
+     0
+    ],
+    "own_label": "win both",
+    "floor": 3,
+    "best": 2,
+    "always_above": [
+     "Rock You Like a Burrowcane"
+    ],
+    "conditions": [
+     [
+      "Showtime",
+      1
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     2,
+     3
+    ]
+   },
+   {
+    "own": [
+     1,
+     1
+    ],
+    "own_label": "win one, tie the other",
+    "floor": 4,
+    "best": 3,
+    "always_above": [
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Omarion my wayward son",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     3,
+     4
+    ]
+   },
+   {
+    "own": [
+     1,
+     0
+    ],
+    "own_label": "win one, lose one",
+    "floor": 4,
+    "best": 3,
+    "always_above": [
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Omarion my wayward son",
+      4
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     3,
+     4
+    ]
+   },
+   {
+    "own": [
+     0,
+     2
+    ],
+    "own_label": "tie both",
+    "floor": 4,
+    "best": 3,
+    "always_above": [
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Omarion my wayward son",
+      3
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     3,
+     4
+    ]
+   },
+   {
+    "own": [
+     0,
+     1
+    ],
+    "own_label": "tie one, lose one",
+    "floor": 4,
+    "best": 3,
+    "always_above": [
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Omarion my wayward son",
+      2
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     3,
+     4
+    ]
+   },
+   {
+    "own": [
+     0,
+     0
+    ],
+    "own_label": "lose both",
+    "floor": 5,
+    "best": 3,
+    "always_above": [
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Omarion my wayward son",
+      1
+     ],
+     [
+      "The Nightman Re-Cometh",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     3,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "Flush It Down": {
+  "team": "Flush It Down",
+  "rec": "14-12",
+  "opp": "Chasing Nabors",
+  "classes": [
+   {
+    "own": [
+     2,
+     0
+    ],
+    "own_label": "win both",
+    "floor": 6,
+    "best": 5,
+    "always_above": [
+     "Flowers For Charlie",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "The Nightman Re-Cometh",
+      4
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     5,
+     6
+    ]
+   },
+   {
+    "own": [
+     1,
+     1
+    ],
+    "own_label": "win one, tie the other",
+    "floor": 6,
+    "best": 5,
+    "always_above": [
+     "Flowers For Charlie",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "The Nightman Re-Cometh",
+      2
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     5,
+     6
+    ]
+   },
+   {
+    "own": [
+     1,
+     0
+    ],
+    "own_label": "win one, lose one",
+    "floor": 6,
+    "best": 5,
+    "always_above": [
+     "Flowers For Charlie",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "The Nightman Re-Cometh",
+      1
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     5,
+     6
+    ]
+   },
+   {
+    "own": [
+     0,
+     2
+    ],
+    "own_label": "tie both",
+    "floor": 6,
+    "best": 6,
+    "always_above": [
+     "Flowers For Charlie",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     6
+    ]
+   },
+   {
+    "own": [
+     0,
+     1
+    ],
+    "own_label": "tie one, lose one",
+    "floor": 6,
+    "best": 6,
+    "always_above": [
+     "Flowers For Charlie",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     6
+    ]
+   },
+   {
+    "own": [
+     0,
+     0
+    ],
+    "own_label": "lose both",
+    "floor": 7,
+    "best": 6,
+    "always_above": [
+     "Flowers For Charlie",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Jahmyrs For Fears",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     6,
+     7
+    ]
+   }
+  ]
+ },
+ "It's Allen The Hips": {
+  "team": "It's Allen The Hips",
+  "rec": "5-21",
+  "opp": "Showtime",
+  "classes": [
+   {
+    "own": [
+     2,
+     0
+    ],
+    "own_label": "win both",
+    "floor": 12,
+    "best": 12,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "Swap's Team",
+     "The Nightman Re-Cometh",
+     "XXI",
+     "You Give Love A Brad Name"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     12
+    ]
+   },
+   {
+    "own": [
+     1,
+     1
+    ],
+    "own_label": "win one, tie the other",
+    "floor": 12,
+    "best": 12,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "Swap's Team",
+     "The Nightman Re-Cometh",
+     "XXI",
+     "You Give Love A Brad Name"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     12
+    ]
+   },
+   {
+    "own": [
+     1,
+     0
+    ],
+    "own_label": "win one, lose one",
+    "floor": 12,
+    "best": 12,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "Swap's Team",
+     "The Nightman Re-Cometh",
+     "XXI",
+     "You Give Love A Brad Name"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     12
+    ]
+   },
+   {
+    "own": [
+     0,
+     2
+    ],
+    "own_label": "tie both",
+    "floor": 12,
+    "best": 12,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "Swap's Team",
+     "The Nightman Re-Cometh",
+     "XXI",
+     "You Give Love A Brad Name"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     12
+    ]
+   },
+   {
+    "own": [
+     0,
+     1
+    ],
+    "own_label": "tie one, lose one",
+    "floor": 12,
+    "best": 12,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "Swap's Team",
+     "The Nightman Re-Cometh",
+     "XXI",
+     "You Give Love A Brad Name"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     12
+    ]
+   },
+   {
+    "own": [
+     0,
+     0
+    ],
+    "own_label": "lose both",
+    "floor": 12,
+    "best": 12,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "Swap's Team",
+     "The Nightman Re-Cometh",
+     "XXI",
+     "You Give Love A Brad Name"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     12
+    ]
+   }
+  ]
+ },
+ "Jahmyrs For Fears": {
+  "team": "Jahmyrs For Fears",
+  "rec": "12-14",
+  "opp": "Flowers For Charlie",
+  "classes": [
+   {
+    "own": [
+     2,
+     0
+    ],
+    "own_label": "win both",
+    "floor": 7,
+    "best": 6,
+    "always_above": [
+     "Flowers For Charlie",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Flush It Down",
+      1
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     6,
+     7
+    ]
+   },
+   {
+    "own": [
+     1,
+     1
+    ],
+    "own_label": "win one, tie the other",
+    "floor": 7,
+    "best": 7,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     7
+    ]
+   },
+   {
+    "own": [
+     1,
+     0
+    ],
+    "own_label": "win one, lose one",
+    "floor": 7,
+    "best": 7,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     7
+    ]
+   },
+   {
+    "own": [
+     0,
+     2
+    ],
+    "own_label": "tie both",
+    "floor": 7,
+    "best": 7,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     7
+    ]
+   },
+   {
+    "own": [
+     0,
+     1
+    ],
+    "own_label": "tie one, lose one",
+    "floor": 7,
+    "best": 7,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     7
+    ]
+   },
+   {
+    "own": [
+     0,
+     0
+    ],
+    "own_label": "lose both",
+    "floor": 8,
+    "best": 7,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Chasing Nabors",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     7,
+     8
+    ]
+   }
+  ]
+ },
+ "Omarion my wayward son": {
+  "team": "Omarion my wayward son",
+  "rec": "17-9",
+  "opp": "You Give Love A Brad Name",
+  "classes": [
+   {
+    "own": [
+     2,
+     0
+    ],
+    "own_label": "win both",
+    "floor": 4,
+    "best": 2,
+    "always_above": [
+     "Rock You Like a Burrowcane"
+    ],
+    "conditions": [
+     [
+      "Flowers For Charlie",
+      5
+     ],
+     [
+      "Showtime",
+      1
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "own": [
+     1,
+     1
+    ],
+    "own_label": "win one, tie the other",
+    "floor": 4,
+    "best": 3,
+    "always_above": [
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Flowers For Charlie",
+      4
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     3,
+     4
+    ]
+   },
+   {
+    "own": [
+     1,
+     0
+    ],
+    "own_label": "win one, lose one",
+    "floor": 4,
+    "best": 3,
+    "always_above": [
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Flowers For Charlie",
+      3
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     3,
+     4
+    ]
+   },
+   {
+    "own": [
+     0,
+     2
+    ],
+    "own_label": "tie both",
+    "floor": 4,
+    "best": 3,
+    "always_above": [
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Flowers For Charlie",
+      2
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     3,
+     4
+    ]
+   },
+   {
+    "own": [
+     0,
+     1
+    ],
+    "own_label": "tie one, lose one",
+    "floor": 4,
+    "best": 3,
+    "always_above": [
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Flowers For Charlie",
+      1
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     3,
+     4
+    ]
+   },
+   {
+    "own": [
+     0,
+     0
+    ],
+    "own_label": "lose both",
+    "floor": 5,
+    "best": 4,
+    "always_above": [
+     "Flowers For Charlie",
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "The Nightman Re-Cometh",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "Rock You Like a Burrowcane": {
+  "team": "Rock You Like a Burrowcane",
+  "rec": "22-4",
+  "opp": "Swap's Team",
+  "classes": [
+   {
+    "own": [
+     2,
+     0
+    ],
+    "own_label": "win both",
+    "floor": 1,
+    "best": 1,
+    "always_above": [],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     1
+    ]
+   },
+   {
+    "own": [
+     1,
+     1
+    ],
+    "own_label": "win one, tie the other",
+    "floor": 1,
+    "best": 1,
+    "always_above": [],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     1
+    ]
+   },
+   {
+    "own": [
+     1,
+     0
+    ],
+    "own_label": "win one, lose one",
+    "floor": 1,
+    "best": 1,
+    "always_above": [],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     1
+    ]
+   },
+   {
+    "own": [
+     0,
+     2
+    ],
+    "own_label": "tie both",
+    "floor": 1,
+    "best": 1,
+    "always_above": [],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     1
+    ]
+   },
+   {
+    "own": [
+     0,
+     1
+    ],
+    "own_label": "tie one, lose one",
+    "floor": 1,
+    "best": 1,
+    "always_above": [],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     1
+    ]
+   },
+   {
+    "own": [
+     0,
+     0
+    ],
+    "own_label": "lose both",
+    "floor": 1,
+    "best": 1,
+    "always_above": [],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     1
+    ]
+   }
+  ]
+ },
+ "Showtime": {
+  "team": "Showtime",
+  "rec": "19-7",
+  "opp": "It's Allen The Hips",
+  "classes": [
+   {
+    "own": [
+     2,
+     0
+    ],
+    "own_label": "win both",
+    "floor": 2,
+    "best": 2,
+    "always_above": [
+     "Rock You Like a Burrowcane"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     2
+    ]
+   },
+   {
+    "own": [
+     1,
+     1
+    ],
+    "own_label": "win one, tie the other",
+    "floor": 2,
+    "best": 2,
+    "always_above": [
+     "Rock You Like a Burrowcane"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     2
+    ]
+   },
+   {
+    "own": [
+     1,
+     0
+    ],
+    "own_label": "win one, lose one",
+    "floor": 2,
+    "best": 2,
+    "always_above": [
+     "Rock You Like a Burrowcane"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     2
+    ]
+   },
+   {
+    "own": [
+     0,
+     2
+    ],
+    "own_label": "tie both",
+    "floor": 2,
+    "best": 2,
+    "always_above": [
+     "Rock You Like a Burrowcane"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     2
+    ]
+   },
+   {
+    "own": [
+     0,
+     1
+    ],
+    "own_label": "tie one, lose one",
+    "floor": 2,
+    "best": 2,
+    "always_above": [
+     "Rock You Like a Burrowcane"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     2
+    ]
+   },
+   {
+    "own": [
+     0,
+     0
+    ],
+    "own_label": "lose both",
+    "floor": 4,
+    "best": 2,
+    "always_above": [
+     "Rock You Like a Burrowcane"
+    ],
+    "conditions": [
+     [
+      "Flowers For Charlie",
+      5
+     ],
+     [
+      "Omarion my wayward son",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     2,
+     3,
+     4
+    ]
+   }
+  ]
+ },
+ "Swap's Team": {
+  "team": "Swap's Team",
+  "rec": "8-18",
+  "opp": "Rock You Like a Burrowcane",
+  "classes": [
+   {
+    "own": [
+     2,
+     0
+    ],
+    "own_label": "win both",
+    "floor": 10,
+    "best": 8,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Chasing Nabors",
+      1
+     ],
+     [
+      "XXI",
+      4
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "own": [
+     1,
+     1
+    ],
+    "own_label": "win one, tie the other",
+    "floor": 11,
+    "best": 9,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "XXI",
+      2
+     ],
+     [
+      "You Give Love A Brad Name",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "own": [
+     1,
+     0
+    ],
+    "own_label": "win one, lose one",
+    "floor": 11,
+    "best": 9,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "XXI",
+      1
+     ],
+     [
+      "You Give Love A Brad Name",
+      4
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "own": [
+     0,
+     2
+    ],
+    "own_label": "tie both",
+    "floor": 11,
+    "best": 10,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh",
+     "XXI"
+    ],
+    "conditions": [
+     [
+      "You Give Love A Brad Name",
+      3
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     10,
+     11
+    ]
+   },
+   {
+    "own": [
+     0,
+     1
+    ],
+    "own_label": "tie one, lose one",
+    "floor": 11,
+    "best": 10,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh",
+     "XXI"
+    ],
+    "conditions": [
+     [
+      "You Give Love A Brad Name",
+      2
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     10,
+     11
+    ]
+   },
+   {
+    "own": [
+     0,
+     0
+    ],
+    "own_label": "lose both",
+    "floor": 11,
+    "best": 10,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh",
+     "XXI"
+    ],
+    "conditions": [
+     [
+      "You Give Love A Brad Name",
+      1
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     10,
+     11
+    ]
+   }
+  ]
+ },
+ "The Nightman Re-Cometh": {
+  "team": "The Nightman Re-Cometh",
+  "rec": "15-11",
+  "opp": "XXI",
+  "classes": [
+   {
+    "own": [
+     2,
+     0
+    ],
+    "own_label": "win both",
+    "floor": 5,
+    "best": 3,
+    "always_above": [
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Flowers For Charlie",
+      1
+     ],
+     [
+      "Omarion my wayward son",
+      1
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "own": [
+     1,
+     1
+    ],
+    "own_label": "win one, tie the other",
+    "floor": 5,
+    "best": 5,
+    "always_above": [
+     "Flowers For Charlie",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     5
+    ]
+   },
+   {
+    "own": [
+     1,
+     0
+    ],
+    "own_label": "win one, lose one",
+    "floor": 6,
+    "best": 5,
+    "always_above": [
+     "Flowers For Charlie",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Flush It Down",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     5,
+     6
+    ]
+   },
+   {
+    "own": [
+     0,
+     2
+    ],
+    "own_label": "tie both",
+    "floor": 6,
+    "best": 5,
+    "always_above": [
+     "Flowers For Charlie",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Flush It Down",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     5,
+     6
+    ]
+   },
+   {
+    "own": [
+     0,
+     1
+    ],
+    "own_label": "tie one, lose one",
+    "floor": 6,
+    "best": 5,
+    "always_above": [
+     "Flowers For Charlie",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Flush It Down",
+      4
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     5,
+     6
+    ]
+   },
+   {
+    "own": [
+     0,
+     0
+    ],
+    "own_label": "lose both",
+    "floor": 6,
+    "best": 5,
+    "always_above": [
+     "Flowers For Charlie",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime"
+    ],
+    "conditions": [
+     [
+      "Flush It Down",
+      3
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     5,
+     6
+    ]
+   }
+  ]
+ },
+ "XXI": {
+  "team": "XXI",
+  "rec": "9-17",
+  "opp": "The Nightman Re-Cometh",
+  "classes": [
+   {
+    "own": [
+     2,
+     0
+    ],
+    "own_label": "win both",
+    "floor": 9,
+    "best": 8,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Chasing Nabors",
+      4
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     8,
+     9
+    ]
+   },
+   {
+    "own": [
+     1,
+     1
+    ],
+    "own_label": "win one, tie the other",
+    "floor": 9,
+    "best": 8,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Chasing Nabors",
+      2
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     8,
+     9
+    ]
+   },
+   {
+    "own": [
+     1,
+     0
+    ],
+    "own_label": "win one, lose one",
+    "floor": 11,
+    "best": 8,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Chasing Nabors",
+      1
+     ],
+     [
+      "Swap's Team",
+      5
+     ],
+     [
+      "You Give Love A Brad Name",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "own": [
+     0,
+     2
+    ],
+    "own_label": "tie both",
+    "floor": 11,
+    "best": 9,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Swap's Team",
+      5
+     ],
+     [
+      "You Give Love A Brad Name",
+      5
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "own": [
+     0,
+     1
+    ],
+    "own_label": "tie one, lose one",
+    "floor": 11,
+    "best": 9,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Swap's Team",
+      4
+     ],
+     [
+      "You Give Love A Brad Name",
+      4
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "own": [
+     0,
+     0
+    ],
+    "own_label": "lose both",
+    "floor": 11,
+    "best": 9,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Swap's Team",
+      3
+     ],
+     [
+      "You Give Love A Brad Name",
+      3
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     9,
+     10,
+     11
+    ]
+   }
+  ]
+ },
+ "You Give Love A Brad Name": {
+  "team": "You Give Love A Brad Name",
+  "rec": "8-18",
+  "opp": "Omarion my wayward son",
+  "classes": [
+   {
+    "own": [
+     2,
+     0
+    ],
+    "own_label": "win both",
+    "floor": 11,
+    "best": 8,
+    "always_above": [
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Chasing Nabors",
+      1
+     ],
+     [
+      "Swap's Team",
+      5
+     ],
+     [
+      "XXI",
+      4
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "own": [
+     1,
+     1
+    ],
+    "own_label": "win one, tie the other",
+    "floor": 11,
+    "best": 9,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Swap's Team",
+      4
+     ],
+     [
+      "XXI",
+      2
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "own": [
+     1,
+     0
+    ],
+    "own_label": "win one, lose one",
+    "floor": 11,
+    "best": 9,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh"
+    ],
+    "conditions": [
+     [
+      "Swap's Team",
+      3
+     ],
+     [
+      "XXI",
+      1
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "own": [
+     0,
+     2
+    ],
+    "own_label": "tie both",
+    "floor": 11,
+    "best": 10,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh",
+     "XXI"
+    ],
+    "conditions": [
+     [
+      "Swap's Team",
+      2
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     10,
+     11
+    ]
+   },
+   {
+    "own": [
+     0,
+     1
+    ],
+    "own_label": "tie one, lose one",
+    "floor": 11,
+    "best": 10,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "The Nightman Re-Cometh",
+     "XXI"
+    ],
+    "conditions": [
+     [
+      "Swap's Team",
+      1
+     ]
+    ],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     10,
+     11
+    ]
+   },
+   {
+    "own": [
+     0,
+     0
+    ],
+    "own_label": "lose both",
+    "floor": 11,
+    "best": 11,
+    "always_above": [
+     "Chasing Nabors",
+     "Flowers For Charlie",
+     "Flush It Down",
+     "Jahmyrs For Fears",
+     "Omarion my wayward son",
+     "Rock You Like a Burrowcane",
+     "Showtime",
+     "Swap's Team",
+     "The Nightman Re-Cometh",
+     "XXI"
+    ],
+    "conditions": [],
+    "additive": true,
+    "violations": {},
+    "impossible_combos": [],
+    "seeds_possible": [
+     11
+    ]
+   }
+  ]
+ }
+}

@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Playoff Picture — Week 12 Report</title>
-<meta name="description" content="Week 12 playoff odds, clinching and elimination scenarios, and season-long prize standings.">
+<title>Playoff Picture — Week 13 Report</title>
+<meta name="description" content="The final week: exact playoff odds, what every
+team needs, and the season-long prize standings.">
 <meta name="color-scheme" content="light dark">
-<meta property="og:title" content="Playoff Picture — Week 12">
-<meta property="og:description" content="Every team's odds, what each still controls, and what the rest need to happen.">
+<meta property="og:title" content="Playoff Picture — Week 13">
+<meta property="og:description" content="One week left. Every outcome counted, ties included.">
 <meta property="og:type" content="website">
 <style>
   :root{
@@ -208,21 +209,47 @@
     .clin .ln{gap:6px 10px;}
     .clin .txt{flex:1 1 100%;}
   }
+
+  /* final-week scenario rows */
+  .clin .row h3{font-size:16px; font-weight:600; margin:0 0 2px;}
+  .scenrow{display:flex; flex-direction:column; gap:5px; padding:7px 0 2px;}
+  .scenrow + .scenrow{border-top:1px dashed var(--line); padding-top:10px;}
+  .scenhead{font-size:14.5px; color:var(--ink);}
+  .scenhead .own{font:600 10.5px/1.5 ui-monospace,Menlo,monospace;
+    letter-spacing:.07em; text-transform:uppercase; color:var(--accent-ink);
+    display:inline-block; margin-right:4px;}
+  ul.conds{margin:2px 0 0; padding:0; list-style:none;
+    display:flex; flex-direction:column; gap:4px;}
+  ul.conds li{font-size:14px; color:var(--muted); padding-left:16px;
+    position:relative;}
+  ul.conds li::before{content:"+1"; position:absolute; left:0; top:0;
+    font:600 10px/1.9 ui-monospace,Menlo,monospace; color:var(--good);}
+  ul.conds li .who{color:var(--ink); font-weight:600;}
+  ul.conds li b{color:var(--warn);}
+  /* seed and cutoff distributions */
+  p.big{font:600 25px/1.15 ui-sans-serif,-apple-system,sans-serif;
+    color:var(--ink); font-variant-numeric:tabular-nums;}
+  p.big span{font:400 13.5px/1.4 ui-sans-serif,-apple-system,sans-serif;
+    color:var(--muted);}
+  ul.seeds{margin:0; padding:0; list-style:none; display:flex;
+    flex-wrap:wrap; gap:3px 10px;}
+  ul.seeds li{display:flex; gap:5px; align-items:baseline; font-size:13px;}
+  ul.seeds .seedn{font:600 10.5px/1.6 ui-monospace,Menlo,monospace;
+    color:var(--muted); min-width:20px; text-align:right;}
+  ul.seeds .seedp{font-variant-numeric:tabular-nums; color:var(--ink);}
 </style>
 </head>
 <body>
 
-
-
-
 <div class="wrap">
 
 <header>
-  <span class="eyebrow">Through Week 12 · Two weeks remain</span>
+  <span class="eyebrow">Through Week 13 · One week remains</span>
   <h1>The playoff picture, worked all the way out</h1>
-  <p class="lede">Where everybody stands, what each team still controls on its own,
-  and what the ones on the outside need other people to do for them. Two weeks left —
-  four games apiece, because every week is a matchup <em>and</em> a median.</p>
+  <p class="lede">One week left — two games apiece, because every week is a
+  matchup <em>and</em> the median. Every number below is counted rather than
+  estimated: all 9,024 ways the week can finish, and all
+  1,830,943 once ties are allowed.</p>
   <div class="picker">
     <label for="teamsel">Team</label>
     <select id="teamsel"><option value="" disabled selected>Select your team…</option></select>
@@ -238,166 +265,148 @@
       <th class="r">Tiebreaker</th><th class="r">Points</th></tr></thead>
     <tbody id="stand"></tbody>
   </table></div>
-  <p class="lead"><b>Tiebreaker</b> only appears where two teams are actually level on
-  wins. Our rule compares the most recent week first and works backwards until someone
-  is ahead — both of this week's ties broke immediately on week 9, so one week is all
-  it takes. Showtime's 2-0 beats Flush It Down's 1-1, and Chasing Nabors' 2-0 beats
-  You Give Love A Brad Name's 1-1. A dash means nobody is tied with you. The red line
-  marks the playoff cut.</p>
-
-  <div class="cards">
-    
-    <div class="card"><h3>Why the top seeds matter</h3>
-      <ul class="tight">
-        <li><b>Seeds 1 and 2 get a bye</b> through week 15.</li>
-        <li><b>Seed 1 also chooses its week-16 opponent</b> from the week-15 winners.</li>
-        <li><b>Seed 3 chooses its week-15 opponent</b> from seeds 4, 5 and 6.</li>
-        <li><b>Seeds 4, 5 and 6</b> are all in the playoffs — there is simply nothing
-        separating them. No bye, no choice, you play whoever is left. That's why they're
-        grouped together everywhere below.</li>
-      </ul></div>
-    
-  </div>
+  <p class="lead"><b>Tiebreaker</b> appears only where two teams are actually level
+  on wins. Our rule compares the most recent week first and works backwards until
+  someone is ahead. A dash means nobody is tied with you. The red line marks the
+  playoff cut.</p>
 </section>
 
 <section>
-  <div class="sechead"><span class="eyebrow">Team by team</span>
-  <h2>Clinching scenarios, win range, and odds</h2></div>
-  <div class="panel" style="padding:4px 18px">
-    <div class="clin" id="clin"></div>
-  </div>
-  <p>I worked out every single way the rest of the season can play out — all 81,432,576 of them — and the odds
-  above are how often each team finished on each seed. Nothing here is simulated or sampled any more — with two weeks
-  left the whole space is small enough to count, so every number is exact. A <b>0%</b>
-  means mathematically impossible and a <b>100%</b> means already locked up.</p>
-  <ul class="tight">
-    <li><b>Win range</b> — the final win total out of 28: the fewest you could finish
-    with and still land on that seed, through the most.</li>
-    <li><b>Odds</b> — your chance of landing exactly there.</li>
-    <li><b>What guarantees it</b> — every route that locks up that seed no matter what
-    anyone else does.</li>
-  </ul>
-  <p><i>Notes on notation:</i> W13 is your week-13 matchup, M13 the week-13 median.
-  You have four games left, not two — each week you play your opponent and the
-  league median, and both count the same.</p>
-
+  <div class="sechead"><span class="eyebrow">Your final week</span>
+  <h2>What you need, and what it gets you</h2>
+  <p class="lead">Your own result sets the floor. Each condition under it moves you
+  up one more place.</p></div>
+  <div class="clin" id="scen"></div>
+  <p class="lead">Conditions in <i>(parentheses)</i> are satisfied by a tie.
+  Conditions in <b>bold</b> are the ones a tie would spoil. Every combination listed
+  can genuinely happen — checked against all 1,830,943 possible outcomes rather
+  than assumed, because the median ties the whole league together and some
+  combinations the arithmetic allows the schedule forbids.</p>
 </section>
 
 <section>
-  <div class="sechead"><span class="eyebrow">Help wanted</span>
-  <h2>If you win out and it still isn't enough</h2></div>
-  <p>1 teams don’t control their own destiny. For each of these, assume they win all
-  two matchups <em>and</em> all two medians — this is the minimum additional help they
-  need.</p>
-  <p class="lead">Each item shows how often it happens, given that team has already won
-  out. Listed most likely first, so the realistic lifelines are at the top.</p>
-  <div class="cards" id="help"></div>
+  <div class="sechead"><span class="eyebrow">Odds</span>
+  <h2>Where you land, and how often</h2></div>
+  <div class="cards" id="odds"></div>
+  <p class="lead">Exact, not simulated. Each week is taken as equally likely in
+  every order of the twelve teams. Ties are left out of these percentages — there
+  have been none all season, in 78 matchups and 156 median results — but they are
+  fully live in the scenarios above, where what matters is whether something
+  <em>can</em> happen.</p>
 </section>
 
 <section>
-  <div class="sechead"><span class="eyebrow">Side money</span>
+  <div class="sechead"><span class="eyebrow">The cut</span>
+  <h2>Where the line falls</h2></div>
+  <div class="cards" id="cut"></div>
+</section>
+
+<section>
+  <div class="sechead"><span class="eyebrow">Money</span>
   <h2>The season-long prizes</h2></div>
-  <p class="lead">All twelve teams, ranked as the prize would be awarded today with the league tiebreakers applied.</p>
   <div class="cards" id="prizes"></div>
 </section>
 
 <footer>
-  <p><b>Week 13 rules review.</b> A written review of the Thursday kicker objection
-  — what the rulebook requires, permits, and forbids — produced by three independent
-  AI judges, with the method and the raw advocacy published alongside:
-  <a href="ruling/" style="color:inherit; text-decoration:underline;">read the
-  review</a>.</p>
-  <p><b>Assuming no ties.</b> Every number here assumes no tied matchups and no tied
-  medians — scores always separate. Ties in the standings are handled in full, using
-  the league rule: most ties, then most recent weekly records counting backwards from
-  week 14, then points. That points tiebreak can never actually be reached, because
-  every pair of teams meets at least once during the season and in that week their
-  records cannot be equal.</p>
-  <p><b>Where the numbers come from.</b> Each simulated week is drawn as a random
-  ordering of all twelve teams — equal weight, nobody rated better than anybody else.
-  Everything else — the clinching scenarios, the help needed, and the win
-  ranges — is exact, solved against every schedule-feasible way weeks 13 through 14
-  could finish. Records and scores verified against Yahoo's own standings.</p>
+  <p><b>How the standings are ordered.</b> Most games won, then most ties, then
+  the most recent weekly records counting backwards from week 14, then
+  points. A 2-0 week beats a 1-1 week, which beats an 0-2 week.</p>
+  <p><b>Where the numbers come from.</b> Every figure is a count over complete
+  outcomes rather than a sample. Records and points are reconciled against
+  Yahoo's own standings, and each week's median against Yahoo's published
+  figure, before anything is published.</p>
 </footer>
+
 </div>
 
 <script>
-const ST={"Chasing Nabors": {"1": "eliminated", "2": "eliminated", "3": "eliminated", "6": "eliminated"}, "Flowers For Charlie": {"1": "live", "2": "live", "3": "live", "6": "clinched"}, "Flush It Down": {"1": "eliminated", "2": "live", "3": "live", "6": "live"}, "It's Allen The Hips": {"1": "eliminated", "2": "eliminated", "3": "eliminated", "6": "eliminated"}, "Jahmyrs For Fears": {"1": "eliminated", "2": "eliminated", "3": "eliminated", "6": "live"}, "Omarion my wayward son": {"1": "live", "2": "live", "3": "live", "6": "clinched"}, "Rock You Like a Burrowcane": {"1": "live", "2": "live", "3": "live", "6": "clinched"}, "Showtime": {"1": "live", "2": "live", "3": "live", "6": "clinched"}, "Swap's Team": {"1": "eliminated", "2": "eliminated", "3": "eliminated", "6": "eliminated"}, "The Nightman Re-Cometh": {"1": "eliminated", "2": "live", "3": "live", "6": "live"}, "XXI": {"1": "eliminated", "2": "eliminated", "3": "eliminated", "6": "eliminated"}, "You Give Love A Brad Name": {"1": "eliminated", "2": "eliminated", "3": "eliminated", "6": "eliminated"}};
-const S=[["Rock You Like a Burrowcane", "20-4", "", "1592.47"], ["Showtime", "18-6", "", "1545.00"], ["Omarion my wayward son", "17-7", "", "1558.66"], ["Flowers For Charlie", "16-8", "", "1390.10"], ["The Nightman Re-Cometh", "14-10", "2-0", "1412.24"], ["Flush It Down", "14-10", "1-1", "1382.40"], ["Jahmyrs For Fears", "10-14", "", "1309.01"], ["XXI", "9-15", "", "1335.14"], ["You Give Love A Brad Name", "8-16", "2-0", "1410.06"], ["Chasing Nabors", "8-16", "0-2", "1289.08"], ["Swap's Team", "7-17", "", "1126.22"], ["It's Allen The Hips", "3-21", "", "1168.84"]];
-const TEAMS_LONGEST=S.map(r=>r[0]).slice().sort((a,b)=>b.length-a.length);
-function TEAMNAME(s){for(const t of TEAMS_LONGEST){if(s.indexOf(t)===0)return t;}return "";}
-document.getElementById("stand").innerHTML=S.map((r,i)=>
- `<tr data-team="${r[0]}" class="${i===6?'cut':''}"><td class="team" data-l="Team">${r[0]}${(()=>{
-   const st=ST[r[0]]||{};
-   const cl=["1","2","3","6"].filter(k=>st[k]==="clinched");
-   const el=["1","2","3","6"].filter(k=>st[k]==="eliminated");
-   let out="";
-   if(cl.length) out+=`<span class="chip c">clinched ${cl.includes("6")&&cl.length===1?"playoffs":"seed "+cl[0]}</span>`;
-   if(el.includes("6")) out+=`<span class="chip e">eliminated from playoff contention</span>`;
-   else if(el.includes("6")) out+=`<span class="chip e">eliminated from playoff contention</span>`;
-   else if(el.includes("6")) out+=`<span class="chip e">eliminated from playoff contention</span>`;
-   else if(el.length) out+=`<span class="chip e">out of ${el.length>1?"seeds "+el.join(", "):"seed "+el[0]}</span>`;
-   return out;})()}</td>`+
- `<td class="n" data-l="Current seed"><span class="pill ${i<6?'in':'out'}">${i===0?'1 · bye + choose':i===1?'2 · bye':i===2?'3 · choose':i+1}</span></td>`+
- `<td class="n" data-l="W-L">${r[1]}</td><td class="n seq" data-l="Tiebreaker">${r[2]||"—"}</td>`+
- `<td class="n" data-l="Points">${r[3]}</td></tr>`).join("");
+const S=[["Rock You Like a Burrowcane", "22-4", "", "1720.41"], ["Showtime", "19-7", "", "1646.32"], ["Flowers For Charlie", "17-9", "1-1", "1517.20"], ["Omarion my wayward son", "17-9", "0-2", "1650.12"], ["The Nightman Re-Cometh", "15-11", "", "1503.65"], ["Flush It Down", "14-12", "", "1471.20"], ["Jahmyrs For Fears", "12-14", "", "1447.09"], ["Chasing Nabors", "10-16", "", "1399.45"], ["XXI", "9-17", "", "1434.16"], ["Swap's Team", "8-18", "1-1", "1232.88"], ["You Give Love A Brad Name", "8-18", "0-2", "1489.26"], ["It's Allen The Hips", "5-21", "", "1319.02"]];
+const ODDS={"Chasing Nabors": {"s1": "0%", "s2": "0%", "s3": "0%", "po": "0%", "clinched": false, "dead": true, "lock1": false, "dist": [[7, "15.5%"], [8, "41.9%"], [9, "24.7%"], [10, "14.3%"], [11, "3.57%"]]}, "Flowers For Charlie": {"s1": "0%", "s2": "15.5%", "s3": "45.5%", "po": "100%", "clinched": true, "dead": false, "lock1": false, "dist": [[2, "15.5%"], [3, "45.5%"], [4, "29.5%"], [5, "9.48%"]]}, "Flush It Down": {"s1": "0%", "s2": "0%", "s3": "0%", "po": "84.5%", "clinched": false, "dead": false, "lock1": false, "dist": [[5, "33.0%"], [6, "51.5%"], [7, "15.5%"]]}, "It's Allen The Hips": {"s1": "0%", "s2": "0%", "s3": "0%", "po": "0%", "clinched": false, "dead": true, "lock1": false, "dist": [[12, "100%"]]}, "Jahmyrs For Fears": {"s1": "0%", "s2": "0%", "s3": "0%", "po": "15.5%", "clinched": false, "dead": false, "lock1": false, "dist": [[6, "15.5%"], [7, "68.9%"], [8, "15.5%"]]}, "Omarion my wayward son": {"s1": "0%", "s2": "9.48%", "s3": "29.5%", "po": "100%", "clinched": true, "dead": false, "lock1": false, "dist": [[2, "9.48%"], [3, "29.5%"], [4, "45.5%"], [5, "15.5%"]]}, "Rock You Like a Burrowcane": {"s1": "100%", "s2": "0%", "s3": "0%", "po": "100%", "clinched": true, "dead": false, "lock1": true, "dist": [[1, "100%"]]}, "Showtime": {"s1": "0%", "s2": "75.0%", "s3": "19.0%", "po": "100%", "clinched": true, "dead": false, "lock1": false, "dist": [[2, "75.0%"], [3, "19.0%"], [4, "6.05%"]]}, "Swap's Team": {"s1": "0%", "s2": "0%", "s3": "0%", "po": "0%", "clinched": false, "dead": true, "lock1": false, "dist": [[8, "9.48%"], [9, "26.1%"], [10, "34.9%"], [11, "29.5%"]]}, "The Nightman Re-Cometh": {"s1": "0%", "s2": "0%", "s3": "6.05%", "po": "100%", "clinched": true, "dead": false, "lock1": false, "dist": [[3, "6.05%"], [4, "19.0%"], [5, "42.0%"], [6, "33.0%"]]}, "XXI": {"s1": "0%", "s2": "0%", "s3": "0%", "po": "0%", "clinched": false, "dead": true, "lock1": false, "dist": [[8, "27.4%"], [9, "29.1%"], [10, "26.6%"], [11, "16.9%"]]}, "You Give Love A Brad Name": {"s1": "0%", "s2": "0%", "s3": "0%", "po": "0%", "clinched": false, "dead": true, "lock1": false, "dist": [[8, "5.69%"], [9, "20.1%"], [10, "24.2%"], [11, "50.0%"]]}};
+const SCEN={"Chasing Nabors": {"opp": "Flush It Down", "rows": [{"label": "Win both", "floor": 8, "best": 7, "phrase": "you're no worse than <b>8th</b>, and out either way", "conds": [{"team": "Jahmyrs For Fears", "text": "loses both and <b>doesn't tie either one</b>"}]}, {"label": "Win one and tie one", "floor": 8, "best": 8, "phrase": "you finish <b>8th</b>", "conds": []}, {"label": "Anything from winning one and losing one to tying both", "floor": 9, "best": 8, "phrase": "you're no worse than <b>9th</b>, and out either way", "conds": [{"team": "XXI", "text": "doesn't win both <i>(a tie is enough)</i>"}]}, {"label": "Tie one and lose one", "floor": 9, "best": 8, "phrase": "you're no worse than <b>9th</b>, and out either way", "conds": [{"team": "XXI", "text": "fails to win both, and <b>doesn't win one and tie one</b>"}]}, {"label": "Lose both", "floor": 11, "best": 8, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "Swap's Team", "text": "doesn't win both <i>(a tie is enough)</i>"}, {"team": "XXI", "text": "wins neither <i>(ties are fine)</i>"}, {"team": "You Give Love A Brad Name", "text": "doesn't win both <i>(a tie is enough)</i>"}]}]}, "Flowers For Charlie": {"opp": "Jahmyrs For Fears", "rows": [{"label": "Win both", "floor": 3, "best": 2, "phrase": "you're no worse than <b>3rd</b>", "conds": [{"team": "Showtime", "text": "loses both and <b>doesn't tie either one</b>"}]}, {"label": "Win one and tie one", "floor": 4, "best": 3, "phrase": "you're no worse than <b>4th</b>", "conds": [{"team": "Omarion my wayward son", "text": "doesn't win both <i>(a tie is enough)</i>"}]}, {"label": "Win one and lose one", "floor": 4, "best": 3, "phrase": "you're no worse than <b>4th</b>", "conds": [{"team": "Omarion my wayward son", "text": "fails to win both, and <b>doesn't win one and tie one</b>"}]}, {"label": "Tie both", "floor": 4, "best": 3, "phrase": "you're no worse than <b>4th</b>", "conds": [{"team": "Omarion my wayward son", "text": "wins neither <i>(ties are fine)</i>"}]}, {"label": "Tie one and lose one", "floor": 4, "best": 3, "phrase": "you're no worse than <b>4th</b>", "conds": [{"team": "Omarion my wayward son", "text": "wins neither and <b>doesn't tie both</b>"}]}, {"label": "Lose both", "floor": 5, "best": 3, "phrase": "you're no worse than <b>5th</b>", "conds": [{"team": "Omarion my wayward son", "text": "loses both and <b>doesn't tie either one</b>"}, {"team": "The Nightman Re-Cometh", "text": "doesn't win both <i>(a tie is enough)</i>"}]}]}, "Flush It Down": {"opp": "Chasing Nabors", "rows": [{"label": "Win both", "floor": 6, "best": 5, "phrase": "you're no worse than <b>6th</b>", "conds": [{"team": "The Nightman Re-Cometh", "text": "fails to win both, and <b>doesn't win one and tie one</b>"}]}, {"label": "Win one and tie one", "floor": 6, "best": 5, "phrase": "you're no worse than <b>6th</b>", "conds": [{"team": "The Nightman Re-Cometh", "text": "wins neither and <b>doesn't tie both</b>"}]}, {"label": "Win one and lose one", "floor": 6, "best": 5, "phrase": "you're no worse than <b>6th</b>", "conds": [{"team": "The Nightman Re-Cometh", "text": "loses both and <b>doesn't tie either one</b>"}]}, {"label": "Win neither but tie at least one", "floor": 6, "best": 6, "phrase": "you finish <b>6th</b>", "conds": []}, {"label": "Lose both", "floor": 7, "best": 6, "phrase": "you're <b>7th</b> and out, unless at least one of these happens", "conds": [{"team": "Jahmyrs For Fears", "text": "doesn't win both <i>(a tie is enough)</i>"}]}]}, "It's Allen The Hips": {"opp": "Showtime", "rows": [{"label": "No matter what happens", "floor": 12, "best": 12, "phrase": "you finish <b>12th</b>", "conds": []}]}, "Jahmyrs For Fears": {"opp": "Flowers For Charlie", "rows": [{"label": "Win both", "floor": 7, "best": 6, "phrase": "you're <b>7th</b> and out, unless at least one of these happens", "conds": [{"team": "Flush It Down", "text": "loses both and <b>doesn't tie either one</b>"}]}, {"label": "Neither win both nor lose both", "floor": 7, "best": 7, "phrase": "you finish <b>7th</b>", "conds": []}, {"label": "Lose both", "floor": 8, "best": 7, "phrase": "you're no worse than <b>8th</b>, and out either way", "conds": [{"team": "Chasing Nabors", "text": "doesn't win both <i>(a tie is enough)</i>"}]}]}, "Omarion my wayward son": {"opp": "You Give Love A Brad Name", "rows": [{"label": "Win both", "floor": 4, "best": 2, "phrase": "you're no worse than <b>4th</b>", "conds": [{"team": "Flowers For Charlie", "text": "doesn't win both <i>(a tie is enough)</i>"}, {"team": "Showtime", "text": "loses both and <b>doesn't tie either one</b>"}]}, {"label": "Win one and tie one", "floor": 4, "best": 3, "phrase": "you're no worse than <b>4th</b>", "conds": [{"team": "Flowers For Charlie", "text": "fails to win both, and <b>doesn't win one and tie one</b>"}]}, {"label": "Win one and lose one", "floor": 4, "best": 3, "phrase": "you're no worse than <b>4th</b>", "conds": [{"team": "Flowers For Charlie", "text": "wins neither <i>(ties are fine)</i>"}]}, {"label": "Tie both", "floor": 4, "best": 3, "phrase": "you're no worse than <b>4th</b>", "conds": [{"team": "Flowers For Charlie", "text": "wins neither and <b>doesn't tie both</b>"}]}, {"label": "Tie one and lose one", "floor": 4, "best": 3, "phrase": "you're no worse than <b>4th</b>", "conds": [{"team": "Flowers For Charlie", "text": "loses both and <b>doesn't tie either one</b>"}]}, {"label": "Lose both", "floor": 5, "best": 4, "phrase": "you're no worse than <b>5th</b>", "conds": [{"team": "The Nightman Re-Cometh", "text": "doesn't win both <i>(a tie is enough)</i>"}]}]}, "Rock You Like a Burrowcane": {"opp": "Swap's Team", "rows": [{"label": "No matter what happens", "floor": 1, "best": 1, "phrase": "you finish <b>1st</b>", "conds": []}]}, "Showtime": {"opp": "It's Allen The Hips", "rows": [{"label": "Avoid losing both", "floor": 2, "best": 2, "phrase": "you finish <b>2nd</b>", "conds": []}, {"label": "Lose both", "floor": 4, "best": 2, "phrase": "you're no worse than <b>4th</b>", "conds": [{"team": "Flowers For Charlie", "text": "doesn't win both <i>(a tie is enough)</i>"}, {"team": "Omarion my wayward son", "text": "doesn't win both <i>(a tie is enough)</i>"}]}]}, "Swap's Team": {"opp": "Rock You Like a Burrowcane", "rows": [{"label": "Win both", "floor": 10, "best": 8, "phrase": "you're no worse than <b>10th</b>, and out either way", "conds": [{"team": "Chasing Nabors", "text": "loses both and <b>doesn't tie either one</b>"}, {"team": "XXI", "text": "fails to win both, and <b>doesn't win one and tie one</b>"}]}, {"label": "Win one and tie one", "floor": 11, "best": 9, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "XXI", "text": "wins neither and <b>doesn't tie both</b>"}, {"team": "You Give Love A Brad Name", "text": "doesn't win both <i>(a tie is enough)</i>"}]}, {"label": "Win one and lose one", "floor": 11, "best": 9, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "XXI", "text": "loses both and <b>doesn't tie either one</b>"}, {"team": "You Give Love A Brad Name", "text": "fails to win both, and <b>doesn't win one and tie one</b>"}]}, {"label": "Tie both", "floor": 11, "best": 10, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "You Give Love A Brad Name", "text": "wins neither <i>(ties are fine)</i>"}]}, {"label": "Tie one and lose one", "floor": 11, "best": 10, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "You Give Love A Brad Name", "text": "wins neither and <b>doesn't tie both</b>"}]}, {"label": "Lose both", "floor": 11, "best": 10, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "You Give Love A Brad Name", "text": "loses both and <b>doesn't tie either one</b>"}]}]}, "The Nightman Re-Cometh": {"opp": "XXI", "rows": [{"label": "Win both", "floor": 5, "best": 3, "phrase": "you're no worse than <b>5th</b>", "conds": [{"team": "Flowers For Charlie", "text": "loses both and <b>doesn't tie either one</b>"}, {"team": "Omarion my wayward son", "text": "loses both and <b>doesn't tie either one</b>"}]}, {"label": "Win one and tie one", "floor": 5, "best": 5, "phrase": "you finish <b>5th</b>", "conds": []}, {"label": "Anything from winning one and losing one to tying both", "floor": 6, "best": 5, "phrase": "you're no worse than <b>6th</b>", "conds": [{"team": "Flush It Down", "text": "doesn't win both <i>(a tie is enough)</i>"}]}, {"label": "Tie one and lose one", "floor": 6, "best": 5, "phrase": "you're no worse than <b>6th</b>", "conds": [{"team": "Flush It Down", "text": "fails to win both, and <b>doesn't win one and tie one</b>"}]}, {"label": "Lose both", "floor": 6, "best": 5, "phrase": "you're no worse than <b>6th</b>", "conds": [{"team": "Flush It Down", "text": "wins neither <i>(ties are fine)</i>"}]}]}, "XXI": {"opp": "The Nightman Re-Cometh", "rows": [{"label": "Win both", "floor": 9, "best": 8, "phrase": "you're no worse than <b>9th</b>, and out either way", "conds": [{"team": "Chasing Nabors", "text": "fails to win both, and <b>doesn't win one and tie one</b>"}]}, {"label": "Win one and tie one", "floor": 9, "best": 8, "phrase": "you're no worse than <b>9th</b>, and out either way", "conds": [{"team": "Chasing Nabors", "text": "wins neither and <b>doesn't tie both</b>"}]}, {"label": "Win one and lose one", "floor": 11, "best": 8, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "Chasing Nabors", "text": "loses both and <b>doesn't tie either one</b>"}, {"team": "Swap's Team", "text": "doesn't win both <i>(a tie is enough)</i>"}, {"team": "You Give Love A Brad Name", "text": "doesn't win both <i>(a tie is enough)</i>"}]}, {"label": "Tie both", "floor": 11, "best": 9, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "Swap's Team", "text": "doesn't win both <i>(a tie is enough)</i>"}, {"team": "You Give Love A Brad Name", "text": "doesn't win both <i>(a tie is enough)</i>"}]}, {"label": "Tie one and lose one", "floor": 11, "best": 9, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "Swap's Team", "text": "fails to win both, and <b>doesn't win one and tie one</b>"}, {"team": "You Give Love A Brad Name", "text": "fails to win both, and <b>doesn't win one and tie one</b>"}]}, {"label": "Lose both", "floor": 11, "best": 9, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "Swap's Team", "text": "wins neither <i>(ties are fine)</i>"}, {"team": "You Give Love A Brad Name", "text": "wins neither <i>(ties are fine)</i>"}]}]}, "You Give Love A Brad Name": {"opp": "Omarion my wayward son", "rows": [{"label": "Win both", "floor": 11, "best": 8, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "Chasing Nabors", "text": "loses both and <b>doesn't tie either one</b>"}, {"team": "Swap's Team", "text": "doesn't win both <i>(a tie is enough)</i>"}, {"team": "XXI", "text": "fails to win both, and <b>doesn't win one and tie one</b>"}]}, {"label": "Win one and tie one", "floor": 11, "best": 9, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "Swap's Team", "text": "fails to win both, and <b>doesn't win one and tie one</b>"}, {"team": "XXI", "text": "wins neither and <b>doesn't tie both</b>"}]}, {"label": "Win one and lose one", "floor": 11, "best": 9, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "Swap's Team", "text": "wins neither <i>(ties are fine)</i>"}, {"team": "XXI", "text": "loses both and <b>doesn't tie either one</b>"}]}, {"label": "Tie both", "floor": 11, "best": 10, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "Swap's Team", "text": "wins neither and <b>doesn't tie both</b>"}]}, {"label": "Tie one and lose one", "floor": 11, "best": 10, "phrase": "you're no worse than <b>11th</b>, and out either way", "conds": [{"team": "Swap's Team", "text": "loses both and <b>doesn't tie either one</b>"}]}, {"label": "Lose both", "floor": 11, "best": 11, "phrase": "you finish <b>11th</b>", "conds": []}]}};
+const PZ={"pts": [["Rock You Like a Burrowcane", 1720.41], ["Omarion my wayward son", 1650.12], ["Showtime", 1646.32], ["Flowers For Charlie", 1517.2], ["The Nightman Re-Cometh", 1503.65], ["You Give Love A Brad Name", 1489.26], ["Flush It Down", 1471.2], ["Jahmyrs For Fears", 1447.09], ["XXI", 1434.16], ["Chasing Nabors", 1399.45], ["It's Allen The Hips", 1319.02], ["Swap's Team", 1232.88]], "bworst": [["Omarion my wayward son", 91.46, 13], ["Rock You Like a Burrowcane", 89.62, 10], ["Showtime", 89.2, 1], ["XXI", 88.38, 4], ["Jahmyrs For Fears", 81.03, 4], ["You Give Love A Brad Name", 79.2, 13], ["Flush It Down", 77.26, 11], ["It's Allen The Hips", 75.3, 6], ["Chasing Nabors", 72.78, 2], ["The Nightman Re-Cometh", 65.44, 11], ["Flowers For Charlie", 65.1, 8], ["Swap's Team", 58.22, 2]], "bbest": [["Omarion my wayward son", 200.89, 12], ["You Give Love A Brad Name", 192.8, 4], ["Showtime", 179.34, 12], ["Rock You Like a Burrowcane", 169.98, 7], ["The Nightman Re-Cometh", 163.48, 10], ["It's Allen The Hips", 150.18, 13], ["Jahmyrs For Fears", 149.96, 5], ["Flush It Down", 149.06, 1], ["XXI", 145.14, 5], ["Chasing Nabors", 140.46, 10], ["Flowers For Charlie", 139.3, 11], ["Swap's Team", 126.96, 5]], "mbest": [["Rock You Like a Burrowcane", 3, [1, 7, 9]], ["The Nightman Re-Cometh", 3, [3, 5, 10]], ["Omarion my wayward son", 2, [2, 12]], ["Flowers For Charlie", 2, [6, 11]], ["You Give Love A Brad Name", 1, [4]], ["Showtime", 1, [8]], ["It's Allen The Hips", 1, [13]], ["Chasing Nabors", 0, []], ["Flush It Down", 0, []], ["Jahmyrs For Fears", 0, []], ["Swap's Team", 0, []], ["XXI", 0, []]], "bwp": [["Showtime", 9.5, "Bengals", "DEF", 8], ["You Give Love A Brad Name", 8.9, "Juwan Johnson", "TE", 4], ["XXI", 8.7, "Travis Kelce", "TE", 8], ["Omarion my wayward son", 8.5, "Tyler Bass", "K", 4], ["The Nightman Re-Cometh", 7.9, "Luther Burden", "W/R/T", 5], ["Rock You Like a Burrowcane", 7.7, "Kenneth Walker", "W/R/T", 7], ["Flowers For Charlie", 7.5, "Chiefs", "DEF", 11], ["Swap's Team", 7.5, "Bam Knight", "RB", 11], ["Flush It Down", 5.5, "Jaleel McLaughlin", "W/R/T", 6], ["Jahmyrs For Fears", 5.4, "Rico Dowdle", "W/R/T", 11], ["Chasing Nabors", 5.0, "Brandon McManus", "K", 7], ["It's Allen The Hips", 4.2, "Sam LaPorta", "TE", 9]], "weekly": [{"week": 12, "total": 380.23, "teams": ["Omarion my wayward son", "Showtime"]}, {"week": 13, "total": 255.04, "teams": ["Flowers For Charlie", "Rock You Like a Burrowcane"]}, {"week": 14, "pending": true}], "rec": {"Chasing Nabors": "10-16", "Flowers For Charlie": "17-9", "Flush It Down": "14-12", "It's Allen The Hips": "5-21", "Jahmyrs For Fears": "12-14", "Omarion my wayward son": "17-9", "Rock You Like a Burrowcane": "22-4", "Showtime": "19-7", "Swap's Team": "8-18", "The Nightman Re-Cometh": "15-11", "XXI": "9-17", "You Give Love A Brad Name": "8-18"}};
+const CUTINFO={"mean": "13.92", "median": "14.0", "mode": "14.0", "dist": [["13.0", "14.4%"], ["13.5", "23.5%"], ["14.0", "33.8%"], ["14.5", "20.0%"], ["15.0", "8.35%"]]};
 
-
-const CF={"Rock You Like a Burrowcane": {"name": "Rock You Like a Burrowcane", "rec": "20-4", "rng": ["20\u201324", "20\u201322", "20\u201321", "20\u201324"], "odds": ["74.2%", "19.1%", "5.86%", "100%"], "oneins": {"1": "1 in 1", "2": "1 in 5", "3": "1 in 17", "6": "1 in 1"}, "seeds": {"1": {"3": [{"f": [], "k": 3, "pool": null, "rem": 8}]}, "2": {"2": [{"f": [], "k": 2, "pool": null, "rem": 8}]}, "3": {"1": [{"f": [], "k": 1, "pool": null, "rem": 8}]}, "6": "clinched"}}, "Showtime": {"name": "Showtime", "rec": "18-6", "rng": ["20\u201322", "18\u201322", "18\u201321", "18\u201322"], "odds": ["17.9%", "41.3%", "25.6%", "100%"], "oneins": {"1": "1 in 6", "2": "1 in 2", "3": "1 in 4", "6": "1 in 1"}, "seeds": {"1": "help", "2": {"4": [{"f": [], "k": 4, "pool": null, "rem": 8}]}, "3": {"3": [{"f": [], "k": 3, "pool": null, "rem": 8}]}, "6": "clinched"}}, "Omarion my wayward son": {"name": "Omarion my wayward son", "rec": "17-7", "rng": ["20\u201321", "18\u201321", "17\u201321", "17\u201321"], "odds": ["5.52%", "26.1%", "34.9%", "100%"], "oneins": {"1": "1 in 18", "2": "1 in 4", "3": "1 in 3", "6": "1 in 1"}, "seeds": {"1": "help", "2": "help", "3": {"4": [{"f": [], "k": 4, "pool": null, "rem": 8}]}, "6": "clinched"}}, "Flowers For Charlie": {"name": "Flowers For Charlie", "rec": "16-8", "rng": ["20 only", "18\u201320", "17\u201320", "16\u201320"], "odds": ["2.42%", "12.5%", "23.5%", "100%"], "oneins": {"1": "1 in 41", "2": "1 in 8", "3": "1 in 4", "6": "1 in 1"}, "seeds": {"1": "help", "2": "help", "3": "help", "6": "clinched"}}, "The Nightman Re-Cometh": {"name": "The Nightman Re-Cometh", "rec": "14-10", "rng": ["\u2014", "18 only", "17\u201318", "14\u201318"], "odds": ["0%", "0.515%", "5.04%", "97.59%"], "oneins": {"2": "1 in 194", "3": "1 in 20", "6": "1 in 1"}, "seeds": {"1": "elim", "2": "help", "3": "help", "6": {"1": [{"f": [], "k": 1, "pool": null, "rem": 8}]}}}, "Flush It Down": {"name": "Flush It Down", "rec": "14-10", "rng": ["\u2014", "18 only", "17\u201318", "14\u201318"], "odds": ["0%", "0.515%", "5.04%", "97.59%"], "oneins": {"2": "1 in 194", "3": "1 in 20", "6": "1 in 1"}, "seeds": {"1": "elim", "2": "help", "3": "help", "6": {"1": [{"f": [], "k": 1, "pool": null, "rem": 8}]}}}, "Jahmyrs For Fears": {"name": "Jahmyrs For Fears", "rec": "10-14", "rng": ["\u2014", "\u2014", "\u2014", "14 only"], "odds": ["0%", "0%", "0%", "4.82%"], "oneins": {"6": "1 in 21"}, "seeds": {"1": "elim", "2": "elim", "3": "elim", "6": "help"}}, "XXI": {"name": "XXI", "rec": "9-15", "rng": ["\u2014", "\u2014", "\u2014", "\u2014"], "odds": ["0%", "0%", "0%", "0%"], "oneins": {}, "seeds": {"1": "elim", "2": "elim", "3": "elim", "6": "elim"}}, "You Give Love A Brad Name": {"name": "You Give Love A Brad Name", "rec": "8-16", "rng": ["\u2014", "\u2014", "\u2014", "\u2014"], "odds": ["0%", "0%", "0%", "0%"], "oneins": {}, "seeds": {"1": "elim", "2": "elim", "3": "elim", "6": "elim"}}, "Chasing Nabors": {"name": "Chasing Nabors", "rec": "8-16", "rng": ["\u2014", "\u2014", "\u2014", "\u2014"], "odds": ["0%", "0%", "0%", "0%"], "oneins": {}, "seeds": {"1": "elim", "2": "elim", "3": "elim", "6": "elim"}}, "Swap's Team": {"name": "Swap's Team", "rec": "7-17", "rng": ["\u2014", "\u2014", "\u2014", "\u2014"], "odds": ["0%", "0%", "0%", "0%"], "oneins": {}, "seeds": {"1": "elim", "2": "elim", "3": "elim", "6": "elim"}}, "It's Allen The Hips": {"name": "It's Allen The Hips", "rec": "3-21", "rng": ["\u2014", "\u2014", "\u2014", "\u2014"], "odds": ["0%", "0%", "0%", "0%"], "oneins": {}, "seeds": {"1": "elim", "2": "elim", "3": "elim", "6": "elim"}}};
-const SEEDLAB={"1":"1 seed","2":"2 seed","3":"3 seed","6":"Playoff berth"};
-document.getElementById("clin").innerHTML=Object.entries(CF).map(([key,v])=>{
- const body=["1","2","3","6"].map((sd,i)=>{
-  const d=v.seeds[sd];
-  const meta=`<div class="smeta"><span><i>Win range</i> ${v.rng[i]}</span>`+
-             `<span><i>Odds</i> <b class="${v.odds[i].length>14?"xct":""}">${v.odds[i]}</b></span></div>`;
-  let ways;
-  if(d&&d.kind==="same"){
-    const nmOf={1:"1 seed",2:"2 seed",3:"3 seed"}[d.of];
-    ways='<p class="nope same">Exactly the same routes as the '+nmOf+' — anything that '+
-         'locks this up locks that up too, so aim there and read those.</p>';
-  }
-  else if(d==="elim")
-    ways='<p class="nope dead">Eliminated — no longer mathematically possible.</p>';
-  else if(d==="help") ways='';
-  else if(d==="clinched") ways='<p class="nope clinch">Clinched — locked up no matter what happens.</p>';
-  else{
-    const ws=Object.keys(d).map(Number).sort((a,b)=>a-b);
-    ways='<p class="glab">Guaranteed by any one of these:</p>'+ws.map(w=>
-      `<div class="wblk"><span class="wn">${w} win${w===1?"":"s"}</span><ul class="ways">`+
-      d[String(w)].map(c=>{
-        const head=c.f.length===4?"win out — all 4":(c.f.length?c.f.join(" + "):"");
-        if(c.k===0) return `<li>${head}</li>`;
-        if(!c.pool){
-          const tail=c.k? (head? `+ any ${c.k} of the remaining ${c.rem}`
-                               : (c.k===4?"win out — all 4":`any ${c.k}`)) : "";
-          return `<li>${[head,tail].filter(Boolean).join(" ")}</li>`;
-        }
-        if(c.pool.length===1)
-          return `<li>${[head,c.pool[0]].filter(Boolean).join(" + ")}</li>`;
-        const lead = c.k===c.pool.length ? "all of these" : `any ${c.k} of these`;
-        return `<li>${head?head+", and ":""}${lead}:`+
-               `<ul class="pool">${c.pool.map(x=>`<li>${x}</li>`).join("")}</ul></li>`;
-      }).join("")+`</ul></div>`).join("");
-  }
-  return `<div class="sblk"><div class="shead">${SEEDLAB[sd]}</div>${meta}${ways}</div>`;
- }).join("");
- return `<div class="row" data-team="${v.name}"><h3>${v.name}<span class="rec">${v.rec}</span></h3>${body}</div>`;
+document.getElementById("stand").innerHTML=S.map((r,i)=>{
+  const o=ODDS[r[0]]||{};
+  let chip="";
+  if(o.lock1) chip=`<span class="chip c">1 seed locked</span>`;
+  else if(o.clinched) chip=`<span class="chip c">clinched playoffs</span>`;
+  else if(o.dead) chip=`<span class="chip e">eliminated from playoff contention</span>`;
+  return `<tr data-team="${r[0]}" class="${i===6?'cut':''}">`+
+    `<td class="team" data-l="Team">${r[0]}${chip}</td>`+
+    `<td class="r" data-l="Seed">${i+1}</td>`+
+    `<td class="r" data-l="W-L">${r[1]}</td>`+
+    `<td class="r" data-l="Tiebreaker">${r[2]||"—"}</td>`+
+    `<td class="r" data-l="Points">${r[3]}</td></tr>`;
 }).join("");
 
-const H=[["Jahmyrs For Fears", "10-14", "", "Needs any 1 of these 2 things to happen:", ["The Nightman Re-Cometh loses all 4 <span class='pc'>16.2%</span>", "Flush It Down loses all 4 <span class='pc'>16.2%</span>"], "Flowers For Charlie, Omarion my wayward son, Rock You Like a Burrowcane, Showtime will finish above them regardless \u2014 nothing can change that, so they'd get in behind them.", "Win out and enough of this falls into place 32.3% of the time."], ["XXI", "9-15", "warn", "Eliminated from playoff contention.", [], "No combination of remaining results can put them in the top six.", ""], ["You Give Love A Brad Name", "8-16", "warn", "Eliminated from playoff contention.", [], "No combination of remaining results can put them in the top six.", ""], ["Chasing Nabors", "8-16", "warn", "Eliminated from playoff contention.", [], "No combination of remaining results can put them in the top six.", ""], ["Swap's Team", "7-17", "warn", "Eliminated from playoff contention.", [], "No combination of remaining results can put them in the top six.", ""], ["It's Allen The Hips", "3-21", "warn", "Eliminated from playoff contention.", [], "No combination of remaining results can put them in the top six.", ""]];
-document.getElementById("help").innerHTML=H.map(([n,r,c,h,items,note,over])=>
- `<div class="card ${c}" data-team="${n}"><h3>${n}<span class="rec">${r}</span></h3>
-  <p><span class="pill ${c==="good"?"in":"out"}">${h}</span></p>
-  <ul class="tight">${items.map(i=>`<li>${i}</li>`).join("")}</ul>
-  ${over?`<p class="lead">${over}</p>`:""}
-  ${note?`<p>${note}</p>`:""}</div>`).join("");
+document.getElementById("scen").innerHTML=Object.keys(SCEN).map(t=>{
+  const d=SCEN[t];
+  const rows=d.rows.map(r=>{
+    const conds=r.conds.length
+      ? `<ul class="conds">`+r.conds.map(c=>
+          `<li><span class="who">${c.team}</span> ${c.text}</li>`).join("")+`</ul>`
+      : "";
+    return `<div class="scenrow"><p class="scenhead">`+
+           `<span class="own">${r.label}</span> — ${r.phrase}</p>${conds}</div>`;
+  }).join("");
+  return `<div class="row" data-team="${t}"><h3>You play ${d.opp}</h3>${rows}</div>`;
+}).join("");
 
-const P=[["Most points \u2014 $100", "Rock You Like a Burrowcane 20-4", ["Rock You Like a Burrowcane \u2014 1592.47", "Omarion my wayward son \u2014 1558.66", "Showtime \u2014 1545.00", "The Nightman Re-Cometh \u2014 1412.24", "You Give Love A Brad Name \u2014 1410.06", "Flowers For Charlie \u2014 1390.10", "Flush It Down \u2014 1382.40", "XXI \u2014 1335.14", "Jahmyrs For Fears \u2014 1309.01", "Chasing Nabors \u2014 1289.08", "It's Allen The Hips \u2014 1168.84", "Swap's Team \u2014 1126.22"], "No tiebreaker needed; every total is distinct."], ["Best worst week \u2014 $50", "Omarion my wayward son 17-7", ["Omarion my wayward son \u2014 97.16 (wk7)", "You Give Love A Brad Name \u2014 92.34 (wk3)", "Rock You Like a Burrowcane \u2014 89.62 (wk10)", "Showtime \u2014 89.20 (wk1)", "XXI \u2014 88.38 (wk4)", "Jahmyrs For Fears \u2014 81.03 (wk4)", "Flush It Down \u2014 77.26 (wk11)", "It's Allen The Hips \u2014 75.30 (wk6)", "Chasing Nabors \u2014 72.78 (wk2)", "The Nightman Re-Cometh \u2014 65.44 (wk11)", "Flowers For Charlie \u2014 65.10 (wk8)", "Swap's Team \u2014 58.22 (wk2)"], "A floor, so it only moves down. Ties break on the second-worst week, then the third. Nobody set a new personal worst in week 12, so this board did not move at all \u2014 the first quiet week it has had in a month."], ["Best week \u2014 $50", "Omarion my wayward son 17-7", ["Omarion my wayward son \u2014 200.89 (wk12)", "You Give Love A Brad Name \u2014 192.80 (wk4)", "Showtime \u2014 179.34 (wk12)", "Rock You Like a Burrowcane \u2014 169.98 (wk7)", "The Nightman Re-Cometh \u2014 163.48 (wk10)", "Jahmyrs For Fears \u2014 149.96 (wk5)", "Flush It Down \u2014 149.06 (wk1)", "XXI \u2014 145.14 (wk5)", "Chasing Nabors \u2014 140.46 (wk10)", "Flowers For Charlie \u2014 139.30 (wk11)", "Swap's Team \u2014 126.96 (wk5)", "It's Allen The Hips \u2014 121.92 (wk4)"], "Ties break on the second-highest week, then the third. <b>Week 12 produced the season's first 200.</b> Omarion my wayward son put up 200.89 to take this away from You Give Love A Brad Name's 192.80, which had led since week 4. Showtime's 179.34 the same week is the third-highest score anyone has managed \u2014 and it lost."], ["Most best weeks \u2014 $50", "Rock You Like a Burrowcane 20-4", ["Rock You Like a Burrowcane \u2014 3 (wk 1, 7, 9) \u00b7 488.68 pts in those weeks", "The Nightman Re-Cometh \u2014 3 (wk 3, 5, 10) \u00b7 469.30 pts in those weeks", "Omarion my wayward son \u2014 2 (wk 2, 12) \u00b7 348.45 pts in those weeks", "Flowers For Charlie \u2014 2 (wk 6, 11) \u00b7 263.41 pts in those weeks", "You Give Love A Brad Name \u2014 1 (wk 4) \u00b7 192.80 pts in those weeks", "Showtime \u2014 1 (wk 8) \u00b7 154.50 pts in those weeks"], "Ties break on points scored in the weeks that earned the point. That same 200.89 moved Omarion my wayward son to two and into third. Rock You Like a Burrowcane and The Nightman Re-Cometh still share the lead at three, with Burrowcane ahead 488.68 to 469.30."], ["Best worst player \u2014 $50", "Showtime 18-6", ["Showtime \u2014 9.50 (Bengals, DEF, wk8)", "You Give Love A Brad Name \u2014 8.90 (Juwan Johnson, TE, wk4)", "XXI \u2014 8.70 (Travis Kelce, TE, wk8)", "Omarion my wayward son \u2014 8.50 (Tyler Bass, K, wk4)", "The Nightman Re-Cometh \u2014 7.90 (Luther Burden III, W/R/T, wk5)", "Rock You Like a Burrowcane \u2014 7.70 (Kenneth Walker III, W/R/T, wk7)", "Flowers For Charlie \u2014 7.50 (Chiefs, DEF, wk11)", "Swap's Team \u2014 7.50 (Bam Knight, RB, wk11)", "Flush It Down \u2014 5.50 (Jaleel McLaughlin, W/R/T, wk6)", "Jahmyrs For Fears \u2014 5.40 (Rico Dowdle, W/R/T, wk11)", "Chasing Nabors \u2014 5.00 (Brandon McManus, K, wk7)", "It's Allen The Hips \u2014 4.20 (Sam LaPorta, TE, wk9)"], "Only weeks where you filled every roster spot count. Ties break on the second-worst player that week."]];
-document.getElementById("prizes").innerHTML=P.map(([t,lead,items,note])=>
- `<div class="card"><h3>${t}</h3>
-  <p class="lead">Leader: <b style="color:var(--ink)">${lead}</b></p>
-  <ol class="rank">${items.map(i=>`<li data-team="${TEAMNAME(i)}">${i}</li>`).join("")}</ol>
-  ${note?`<p>${note}</p>`:""}</div>`).join("");
+document.getElementById("odds").innerHTML=Object.keys(ODDS).map(t=>{
+  const o=ODDS[t];
+  const bars=o.dist.map(d=>
+    `<li><span class="seedn">${d[0]}</span><span class="seedp">${d[1]}</span></li>`
+  ).join("");
+  return `<div class="card" data-team="${t}"><h3>${t}</h3>`+
+    `<p class="big">${o.po}<span> to make the playoffs</span></p>`+
+    `<ul class="seeds">${bars}</ul>`+
+    `<p class="lead">1 seed ${o.s1} · 2 seed ${o.s2} · 3 seed ${o.s3}</p></div>`;
+}).join("");
+
+document.getElementById("cut").innerHTML=
+  `<div class="card"><h3>The playoff cutoff</h3>`+
+  `<p class="big">${CUTINFO.median}<span> wins, typically</span></p>`+
+  `<p>Halfway between sixth and seventh place. Mean ${CUTINFO.mean}, `+
+  `most common ${CUTINFO.mode}.</p>`+
+  `<ul class="seeds">`+CUTINFO.dist.map(d=>
+    `<li><span class="seedn">${d[0]}</span><span class="seedp">${d[1]}</span></li>`
+  ).join("")+`</ul></div>`;
+
+(function(){
+  const P=[];
+  const row=(label,items,note)=>P.push(
+    `<div class="card"><h3>${label}</h3><ol class="rank">`+
+    items.map(x=>`<li data-team="${x[0]}"><span>${x[0]}</span>`+
+      `<b>${x[1]}</b></li>`).join("")+`</ol>`+
+    (note?`<p class="lead">${note}</p>`:"")+`</div>`);
+
+  row("Most points — $100", PZ.pts.map(r=>[r[0], r[1].toFixed(2)]),
+      "Whole-season total.");
+  row("Best worst player — $50", PZ.bwp.map(r=>
+      [r[0], `${r[1].toFixed(2)} · ${r[2]} (wk${r[4]})`]),
+      "Your best single week's lowest-scoring starter. A week with an unfilled "+
+      "roster spot doesn't count.");
+  row("Best worst week — $50", PZ.bworst.map(r=>
+      [r[0], `${r[1].toFixed(2)} (wk${r[2]})`]),
+      "Your lowest-scoring week. Highest floor wins.");
+  row("Best week — $50", PZ.bbest.map(r=>
+      [r[0], `${r[1].toFixed(2)} (wk${r[2]})`]),
+      "Single highest score of the season.");
+  row("Most best weeks — $50", PZ.mbest.map(r=>
+      [r[0], r[1]+(r[2].length?` (wk${r[2].join(", wk")})`:"")]),
+      "One point for topping the league in a week.");
+
+  const wk=PZ.weekly.map(e=>e.pending
+    ? `<li><span>Week ${e.week}</span><b>still to play</b></li>`
+    : `<li><span>Week ${e.week}</span><b>${e.teams.join(" + ")} · ${e.total.toFixed(2)}</b></li>`
+  ).join("");
+  P.push(`<div class="card"><h3>Weekly prizes — $50 each</h3><ol class="rank">${wk}</ol>`+
+    `<p class="lead">Weeks 12 to 14. Both teams in the week's highest-scoring `+
+    `matchup are paid.</p></div>`);
+
+  document.getElementById("prizes").innerHTML=P.join("");
+})();
 
 (function(){
   const sel=document.getElementById("teamsel");
@@ -407,27 +416,19 @@ document.getElementById("prizes").innerHTML=P.map(([t,lead,items,note])=>
     const o=document.createElement("option"); o.value=n; o.textContent=n;
     sel.appendChild(o);
   }
-  const sectionOf=id=>{
-    const e=document.getElementById(id);
-    return e?e.closest("section"):null;
-  };
-  const SEC={clin:sectionOf("clin"), help:sectionOf("help"), prizes:sectionOf("prizes")};
+  const sectionOf=id=>{const e=document.getElementById(id);
+    return e?e.closest("section"):null;};
+  const SEC={scen:sectionOf("scen"), odds:sectionOf("odds")};
   function apply(team){
     document.querySelectorAll("#stand tr").forEach(tr=>
       tr.classList.toggle("sel", !!team && tr.dataset.team===team));
     document.querySelectorAll("#prizes ol.rank li").forEach(li=>
       li.classList.toggle("sel", !!team && li.dataset.team===team));
-    ["#clin .row","#help .card"].forEach(q=>
+    ["#scen .row","#odds .card"].forEach(q=>
       document.querySelectorAll(q).forEach(el=>
         el.classList.toggle("is-hidden", !!team && el.dataset.team!==team)));
-    // nothing chosen yet: standings only
-    for(const k of ["clin","help","prizes"])
+    for(const k of ["scen","odds"])
       if(SEC[k]) SEC[k].classList.toggle("is-hidden", !team);
-    // a team with no elimination card gets no elimination section at all
-    if(team && SEC.help){
-      const any=document.querySelector("#help .card:not(.is-hidden)");
-      SEC.help.classList.toggle("is-hidden", !any);
-    }
   }
   let init="";
   try{ init=new URLSearchParams(location.search).get("team")
@@ -438,11 +439,8 @@ document.getElementById("prizes").innerHTML=P.map(([t,lead,items,note])=>
   function choose(t){
     sel.value=t;
     try{ localStorage.setItem("ffteam",t); }catch(e){}
-    try{
-      const u=new URL(location.href);
-      u.searchParams.set("team",t);
-      history.replaceState(null,"",u);
-    }catch(e){}
+    try{ const u=new URL(location.href); u.searchParams.set("team",t);
+      history.replaceState(null,"",u); }catch(e){}
     apply(t);
   }
   sel.addEventListener("change",()=>choose(sel.value));

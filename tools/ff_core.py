@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Shared state for the week-10 playoff picture.
+"""Shared state for the playoff picture.
 
 Tiebreak is encoded as a base-3 integer with week 14 most significant, so a
 plain integer compare reproduces the league rule "most recent weekly records,
-counting backwards from week 14". Weeks 1-10 are fixed and contribute
-``base_tv``; weeks 11-14 are the free variables.
+counting backwards from week 14". Played weeks are fixed and contribute
+``base_tv``; the remaining week is the free variable.
 
 key = total_wins * BIG + tv, with BIG = 3**15 chosen so tv can never carry
 into the win field (max tv = sum_{w=1..14} 2*3^w = 3**15 - 3).
@@ -12,9 +12,9 @@ into the win field (max tv = sum_{w=1..14} 2*3^w = 3**15 - 3).
 import json
 import os
 
-REM = [13, 14]                  # weeks still to play
-PLAYED = range(1, 13)
-GAMES = 2 * len(REM)            # 6 games left per team
+REM = [14]                      # weeks still to play
+PLAYED = range(1, 14)
+GAMES = 2 * len(REM)            # 2 games left per team
 BIG = 3 ** 15
 POW3 = {w: 3 ** w for w in range(1, 15)}
 
@@ -44,7 +44,7 @@ def seed_order(names, wins, tv):
 if __name__ == "__main__":
     names, cur, base_tv, sched, rec, pts = load()
     order = seed_order(names, cur, base_tv)
-    print(f"{'':3s}{'team':28s}{'rec':>7s}  {'wk12':>5s}  {'pts':>8s}")
+    print(f"{'':3s}{'team':28s}{'rec':>7s}  {f'wk{max(PLAYED)}':>5s}  {'pts':>8s}")
     for i, t in enumerate(order, 1):
-        wk = rec[t][12]
-        print(f"{i:2d}. {t:28s}{cur[t]:>3d}-{24-cur[t]:<3d}  {wk}-{2-wk}  {pts[t]:8.2f}")
+        wk = rec[t][max(PLAYED)]
+        print(f"{i:2d}. {t:28s}{cur[t]:>3d}-{2*len(PLAYED)-cur[t]:<3d}  {wk}-{2-wk}  {pts[t]:8.2f}")
